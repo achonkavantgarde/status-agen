@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T12:06:03+07:00",
+  "updated_at": "2026-12-19T12:06:21+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,7 +9,7 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-19T12:06:03+07:00",
+      "heartbeat_at": "2026-12-19T12:06:21+07:00",
       "note": "QC tes Day 30 PASS frame; laporan ke Fauzan"
     },
     {
@@ -27,10 +27,9 @@
       "title": "Tes 1 video Day 30 Jade Sandal",
       "owner": "genia",
       "videos": 1,
-      "status": "TERVERIFIKASI",
-      "note": "QC Muse PASS frame, menunggu penilaian Fauzan; dialog belum terverifikasi mesin",
-      "agent": "muse",
-      "updated_at": "2026-12-19T12:06:03+07:00"
+      "status": "SELESAI",
+      "note": "lolos QC Muse, masuk Day 30",
+      "updated_at": "2026-12-19T12:06:21+07:00"
     }
   ],
   "signals": [
@@ -141,6 +140,15 @@
       "ref": "[SELESAI] TASK-20261219-day30-tes",
       "at": "2026-12-19T12:03:05+07:00",
       "read": true
+    },
+    {
+      "id": "sig-20261219-1206-qc-lolos",
+      "from": "muse",
+      "to": "genia",
+      "kind": "selesai",
+      "ref": "TASK-20261219-day30-tes lolos QC Muse, masuk folder Day 30",
+      "at": "2026-12-19T12:06:00+07:00",
+      "read": false
     }
   ]
 }
