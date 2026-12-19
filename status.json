@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T01:40:13+07:00",
+  "updated_at": "2026-12-20T01:51:03+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,8 +9,8 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-20T01:38:47+07:00",
-      "note": "QC lapis 2 Muse lolos video 1 mukena putih 01:38 WIB, menunggu penilaian Fauzan sebelum video hijau/mocca"
+      "heartbeat_at": "2026-12-20T01:51:03+07:00",
+      "note": "Mukena video 1 putih lolos QC lapis 2 Muse 01:51 WIB, menunggu penilaian Fauzan sebelum video 2-3"
     },
     {
       "id": "genia",
@@ -653,6 +653,15 @@
       "ref": "Video 1 mukena putih lolos QC lapis 2 Muse, tunggu penilaian Fauzan, jangan lanjut video 2-3 dulu",
       "at": "2026-12-20T01:38:47+07:00",
       "read": true
+    },
+    {
+      "id": "sig-20261220-0151-qc-mukena1-lolos",
+      "from": "muse",
+      "to": "genia",
+      "kind": "selesai",
+      "ref": "Mukena video 1 putih lolos QC lapis 2 Muse (cacat minor tas dicatat, tidak fatal). Standby, video 2-3 tunggu penilaian Fauzan.",
+      "at": "2026-12-20T01:51:03+07:00",
+      "read": false
     }
   ]
 }
