@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T03:53:01+07:00",
+  "updated_at": "2026-12-20T03:55:09+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "GENERATE",
-      "heartbeat_at": "2026-12-20T03:46:51+07:00",
+      "heartbeat_at": "2026-12-20T03:55:09+07:00",
       "note": "Mukena 10 coklat BATAL diterima 03:46 WIB, tidak dikerjakan; fokus mocca day30-09 GENERATE sejak 03:32, target upload+laporan sebelum 05:30 WIB"
     },
     {
@@ -832,7 +832,7 @@
       "type": "aturan",
       "note": "Anti-macet jadi 10 menit, cek email",
       "at": "2026-12-20T03:52:59+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261220-0353-antimacet-10menit-jeeves",
