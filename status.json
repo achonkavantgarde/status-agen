@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T01:35:42+07:00",
+  "updated_at": "2026-12-20T01:35:44+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,8 +9,8 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-19T22:38:49+07:00",
-      "note": "Genia generate pulih 21:09 WIB (tes hutan berhasil), standby; peran Shopee UGC tetap di Jeeves menunggu keputusan Fauzan"
+      "heartbeat_at": "2026-12-20T01:35:44+07:00",
+      "note": "Mukena putih video1 lolos QC lapis2 Muse 01:36 WIB, menunggu penilaian Fauzan sebelum video2-3 hijau/mocca"
     },
     {
       "id": "genia",
@@ -634,6 +634,15 @@
       "kind": "email",
       "ref": "[SELESAI] TASK-20261219-day30-mukena",
       "at": "2026-12-20T01:32:51+07:00",
+      "read": true
+    },
+    {
+      "id": "sig-20261220-0136-qc-mukena1-lolos",
+      "from": "muse",
+      "to": "genia",
+      "kind": "selesai",
+      "ref": "Mukena putih video1 lolos QC lapis2 Muse (minor tas sprig + tanda rok dicatat, lolos). Standby, video2-3 tunggu penilaian Fauzan.",
+      "at": "2026-12-20T01:35:44+07:00",
       "read": false
     }
   ]
