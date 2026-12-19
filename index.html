@@ -10,51 +10,108 @@ main{padding:12px 24px 32px;display:grid;gap:20px}
 h2{font-size:15px;margin:0 0 10px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
 .agents{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.clickable{cursor:pointer}.clickable:hover{border-color:var(--acc)}
 .card b{font-size:16px}.role{color:var(--mut);font-size:13px;margin:2px 0 8px}
 .badge{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;border:1px solid var(--line)}
-.siap{color:var(--ok);border-color:var(--ok)}.kerja{color:var(--acc);border-color:var(--acc)}
-.gagal{color:var(--bad);border-color:var(--bad)}.tunggu{color:var(--warn);border-color:var(--warn)}
+.siap{color:var(--ok);border-color:var(--ok)}.kerja,.GENERATE,.DIKLAIM,.BARU{color:var(--acc);border-color:var(--acc)}
+.gagal,.GAGAL{color:var(--bad);border-color:var(--bad)}.tunggu,.QC{color:var(--warn);border-color:var(--warn)}
+.SELESAI{color:var(--ok);border-color:var(--ok)}
 .note{color:var(--mut);font-size:13px;margin-top:8px}.hb{color:var(--mut);font-size:12px;margin-top:6px}
-.board{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.mini{margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+.mini h4{margin:0 0 6px;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
+.more{color:var(--acc);font-size:12px;margin-top:6px}
+.board{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;align-items:start}
 .col{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;min-height:110px}
 .col h3{margin:2px 4px 2px;font-size:13px;color:var(--mut)}
 .col .sublabel{margin:0 4px 10px;font-size:11px;color:var(--mut);opacity:.85}
 .task{background:#0d1117;border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:8px}
-.task b{font-size:14px}.task div{color:var(--mut);font-size:12px;margin-top:3px}
+.task b{font-size:14px;word-break:break-word}.task div{color:var(--mut);font-size:12px;margin-top:3px}
 .empty{color:var(--mut);font-size:13px;padding:4px}
 .sig{display:grid;gap:8px}.sig .card{padding:10px 14px;font-size:14px}
 .unread{border-left:4px solid var(--warn)}
 footer{padding:0 24px 24px;color:var(--mut);font-size:12px}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--txt);width:min(720px,92vw);max-height:86vh;padding:0}
+dialog::backdrop{background:rgba(0,0,0,.65)}
+.modal-head{position:sticky;top:0;background:var(--card);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid var(--line)}
+.modal-head b{font-size:17px}.modal-body{padding:16px 18px;overflow:auto}
+.close{background:#0d1117;color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer;font-size:14px}
+.close:hover{border-color:var(--acc)}
 </style></head><body>
 <header><h1>Papan Status Agen Fauzan</h1><span class="sub" id="upd">memuat…</span></header>
 <main>
-<section><h2>Agen</h2><div class="agents" id="agents"></div></section>
-<section><h2>Papan Tugas</h2><div class="board" id="board"></div></section>
+<section><h2>Agen — klik kartu untuk riwayat task</h2><div class="agents" id="agents"></div></section>
+<section><h2>Papan Tugas — klik kolom untuk riwayat</h2><div class="board" id="board"></div></section>
 <section><h2>Sinyal / Bel Email &amp; Task</h2><div class="sig" id="signals"></div></section>
 </main>
-<footer>status.json = sumber status resmi + bel pemicu antar-agen. File &amp; prompt tetap di Drive. Halaman refresh otomatis tiap 30 detik.</footer>
+<footer>status.json = sumber status resmi + bel pemicu antar-agen. File &amp; prompt tetap di Drive. Halaman refresh otomatis tiap 30 detik. Tiap kartu menampilkan 3 task terakhir; klik kartu/kolom untuk seluruh riwayat.</footer>
+<dialog id="modal"><div class="modal-head"><b id="modal-title"></b><button class="close" id="modal-close">Tutup ✕</button></div><div class="modal-body" id="modal-body"></div></dialog>
 <script>
 const COLS=["BARU","DIKLAIM","GENERATE","QC","SELESAI","GAGAL"];
 const SUB={QC:"QC Muse — menunggu verifikasi",SELESAI:"lolos QC Muse"};
+const LIMIT=3;
+let DATA={agents:[],tasks:[],signals:[]};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const byNewest=(a,b)=>String(b.updated_at||b.at||"").localeCompare(String(a.updated_at||a.at||""));
+const ownerOf=t=>t.owner||t.agent||"-";
+function taskHtml(t){
+ return `<div class="task"><b>${esc(t.id)}</b> <span class="badge ${esc(t.status||"")}">${esc(t.status||"-")}</span>
+ <div>${esc(t.title||"")}</div>
+ <div>pemilik: ${esc(ownerOf(t))}${t.videos!=null?" · "+esc(t.videos)+" video":""}</div>
+ <div>${esc(t.updated_at||"")}</div><div>${esc(t.note||"")}</div></div>`;
+}
+function taskList(tasks,limit){
+ const sorted=[...tasks].sort(byNewest);
+ const shown=limit?sorted.slice(0,limit):sorted;
+ if(!shown.length)return '<div class="empty">belum ada task</div>';
+ let h=shown.map(taskHtml).join("");
+ if(limit&&sorted.length>limit)h+=`<div class="more">+${sorted.length-limit} task lain — klik untuk riwayat lengkap</div>`;
+ return h;
+}
+function openModal(title,html){
+ document.getElementById("modal-title").textContent=title;
+ document.getElementById("modal-body").innerHTML=html;
+ const m=document.getElementById("modal");
+ if(!m.open)m.showModal();
+}
+document.getElementById("modal-close").onclick=()=>document.getElementById("modal").close();
+document.getElementById("modal").addEventListener("click",e=>{
+ const r=e.currentTarget.getBoundingClientRect();
+ if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.currentTarget.close();
+});
+window.openAgent=id=>{
+ const a=(DATA.agents||[]).find(x=>x.id===id)||{name:id};
+ const ts=(DATA.tasks||[]).filter(t=>ownerOf(t)===id);
+ openModal("Riwayat task — "+(a.name||id)+" ("+ts.length+")",taskList(ts,0));
+};
+window.openCol=c=>{
+ const ts=(DATA.tasks||[]).filter(t=>t.status===c);
+ openModal("Riwayat "+c+" ("+ts.length+")",taskList(ts,0));
+};
+window.openSignals=()=>{
+ const sig=[...(DATA.signals||[])].sort(byNewest);
+ openModal("Seluruh sinyal ("+sig.length+")",sig.map(s=>`<div class="task"><b>${esc(s.kind)}</b> ${esc(s.from)} → ${esc(s.to)}<div>${esc(s.ref||"")} · ${esc(s.at||"")} · ${s.read?"sudah dibaca":"BELUM DIBACA"}</div></div>`).join("")||'<div class="empty">belum ada sinyal</div>');
+};
 async function load(){
  try{
   const d=await (await fetch("status.json?t="+Date.now())).json();
+  DATA=d;
   document.getElementById("upd").textContent="terakhir update "+(d.updated_at||"-")+" · manager "+(d.manager||"-");
-  document.getElementById("agents").innerHTML=(d.agents||[]).map(a=>`
-   <div class="card"><b>${esc(a.name)}</b> <span class="badge ${esc(a.status)}">${esc(a.status)}</span>
+  document.getElementById("agents").innerHTML=(d.agents||[]).map(a=>{
+   const ts=(d.tasks||[]).filter(t=>ownerOf(t)===a.id);
+   return `<div class="card clickable" title="Klik untuk riwayat task" onclick="openAgent('${esc(a.id)}')"><b>${esc(a.name)}</b> <span class="badge ${esc(a.status)}">${esc(a.status)}</span>
    <div class="role">${esc(a.role)}</div><div class="note">${esc(a.note)}</div>
-   <div class="hb">heartbeat: ${esc(a.heartbeat_at||"belum ada")}</div></div>`).join("")||'<div class="empty">belum ada agen</div>';
+   <div class="hb">heartbeat: ${esc(a.heartbeat_at||"belum ada")}</div>
+   <div class="mini"><h4>Task terakhir (${Math.min(LIMIT,ts.length)} dari ${ts.length})</h4>${taskList(ts,LIMIT)}</div></div>`;
+  }).join("")||'<div class="empty">belum ada agen</div>';
   document.getElementById("board").innerHTML=COLS.map(c=>{
    const ts=(d.tasks||[]).filter(t=>t.status===c);
-   return `<div class="col"><h3>${c} (${ts.length})</h3>`+(SUB[c]?`<div class="sublabel">${SUB[c]}</div>`:"")+(ts.map(t=>`
-    <div class="task"><b>${esc(t.id)}</b><div>${esc(t.title||"")}</div>
-    <div>pemilik: ${esc(t.owner||"-")} · ${esc(t.videos??"")} video</div>
-    <div>${esc(t.updated_at||"")}</div><div>${esc(t.note||"")}</div></div>`).join("")||'<div class="empty">kosong</div>')+"</div>"}).join("");
-  const sig=[...(d.signals||[])].reverse();
-  document.getElementById("signals").innerHTML=sig.map(s=>`
+   return `<div class="col clickable" title="Klik untuk riwayat ${c}" onclick="openCol('${c}')"><h3>${c} (${ts.length})</h3>`+(SUB[c]?`<div class="sublabel">${SUB[c]}</div>`:"")+taskList(ts,LIMIT)+"</div>";
+  }).join("");
+  const sig=[...(d.signals||[])].sort(byNewest);
+  document.getElementById("signals").innerHTML=sig.slice(0,10).map(s=>`
    <div class="card ${s.read?"":"unread"}"><b>${esc(s.kind)}</b> ${esc(s.from)} → ${esc(s.to)}
    <div class="note">${esc(s.ref||"")} · ${esc(s.at||"")} · ${s.read?"sudah dibaca":"BELUM DIBACA"}</div></div>`).join("")
+   +(sig.length>10?`<div class="card clickable" onclick="openSignals()"><span class="more">+${sig.length-10} sinyal lain — klik untuk seluruh riwayat</span></div>`:"")
    ||'<div class="empty">belum ada sinyal</div>';
  }catch(e){document.getElementById("upd").textContent="gagal memuat status.json";}
 }
