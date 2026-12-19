@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T03:06:42+07:00",
+  "updated_at": "2026-12-20T03:06:45+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,8 +17,8 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "GENERATE",
-      "heartbeat_at": "2026-12-20T03:06:42+07:00",
-      "note": "Mukena lanjut diterima 02:55 WIB, mulai video 2 hijau lalu 3 mocca satu per satu"
+      "heartbeat_at": "2026-12-20T03:06:45+07:00",
+      "note": "Evaluasi jeda diterima 03:06 WIB, dijawab bersama laporan video hijau. Hijau MP4 jadi 02:58 WIB, langkah transkripsi QC tertahan approval lalu timeout 03:04 WIB, QC/upload dilanjutkan sekarang, target upload segera"
     },
     {
       "id": "jeeves",
@@ -689,6 +689,15 @@
       "ref": "[EVALUASI] Jeda mukena putih — jawab kronologi persis + aturan anti-ulang, cek email",
       "at": "2026-12-20T03:06:00+07:00",
       "read": true
+    },
+    {
+      "id": "sig-20261220-030645-genia",
+      "from": "genia",
+      "to": "muse",
+      "kind": "pertanyaan",
+      "ref": "Evaluasi jeda diterima; hijau MP4 02:58, approval transkripsi QC timeout 03:04, QC/upload dilanjutkan",
+      "at": "2026-12-20T03:06:45+07:00",
+      "read": false
     }
   ]
 }
