@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T03:52:59+07:00",
+  "updated_at": "2026-12-20T03:53:01+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -832,6 +832,14 @@
       "type": "aturan",
       "note": "Anti-macet jadi 10 menit, cek email",
       "at": "2026-12-20T03:52:59+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261220-0353-antimacet-10menit-jeeves",
+      "to": "jeeves",
+      "type": "aturan",
+      "note": "Anti-macet jadi 10 menit, cek email",
+      "at": "2026-12-20T03:53:01+07:00",
       "read": false
     }
   ]
