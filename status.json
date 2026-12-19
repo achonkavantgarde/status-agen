@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T13:41:31+07:00",
+  "updated_at": "2026-12-19T14:15:33+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -33,12 +33,9 @@
     },
     {
       "id": "TASK-20261219-day30-tes2",
-      "title": "Tes 2 satu video produk baru",
-      "owner": "genia",
-      "videos": 1,
       "status": "SELESAI",
-      "note": "lolos QC Muse frame, menunggu penilaian Fauzan",
-      "updated_at": "2026-12-19T13:39:32+07:00"
+      "note": "lolos QC Muse, disetujui Fauzan, masuk Day 30 sebagai day30-02",
+      "updated_at": "2026-12-19T14:15:33+07:00"
     }
   ],
   "signals": [
