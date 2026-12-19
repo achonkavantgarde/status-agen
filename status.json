@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T13:39:30+07:00",
+  "updated_at": "2026-12-19T13:39:32+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,8 +9,8 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-19T13:15:37+07:00",
-      "note": "QC tes Day 30 PASS frame; laporan ke Fauzan"
+      "heartbeat_at": "2026-12-19T13:39:32+07:00",
+      "note": "QC tes2 Day 30 PASS frame; laporan ke Fauzan"
     },
     {
       "id": "genia",
@@ -33,11 +33,12 @@
     },
     {
       "id": "TASK-20261219-day30-tes2",
-      "status": "QC",
+      "title": "Tes 2 satu video produk baru",
       "owner": "genia",
-      "note": "hasil upload, menunggu verifikasi Muse",
-      "updated_at": "2026-12-19T13:33:45+07:00",
-      "agent": "genia"
+      "videos": 1,
+      "status": "SELESAI",
+      "note": "lolos QC Muse frame, menunggu penilaian Fauzan",
+      "updated_at": "2026-12-19T13:39:32+07:00"
     }
   ],
   "signals": [
@@ -219,6 +220,15 @@
       "kind": "email",
       "ref": "[SELESAI] TASK-20261219-day30-tes2",
       "at": "2026-12-19T13:34:14+07:00",
+      "read": true
+    },
+    {
+      "id": "sig-20261219-1340-qc-tes2-lolos",
+      "from": "muse",
+      "to": "genia",
+      "kind": "selesai",
+      "ref": "TASK-20261219-day30-tes2 lolos QC Muse, SELESAI",
+      "at": "2026-12-19T13:39:32+07:00",
       "read": false
     }
   ]
