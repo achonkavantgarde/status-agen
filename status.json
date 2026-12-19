@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T16:57:05+07:00",
+  "updated_at": "2026-12-19T16:57:32+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,8 +9,8 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-19T16:55:56+07:00",
-      "note": "Email Genia 16:52 terbaca: retry Boree 1/3 16:29-16:50 gagal, pesan berubah video generation tidak tersedia di negara/region akun, belum ada MP4; dieskalasi ke Fauzan untuk keputusan tunggu/retry berkala vs jalur lain"
+      "heartbeat_at": "2026-12-19T16:57:32+07:00",
+      "note": "Email Genia 16:52 terbaca: Boree video 1/3 retry 16:29-16:50 gagal, pesan berubah video generation tidak tersedia di negara/region akun, belum ada MP4. Muse balas Genia: tetap GENERATE, retry tiap 20-30 menit, update 19:00 bila belum jadi; keputusan jalur alternatif dieskalasi ke Fauzan"
     },
     {
       "id": "genia",
@@ -327,6 +327,15 @@
       "ref": "Boree 1/3: jeda retry rapat, retry berkala malam ini saja; keputusan jalur generate lain menunggu Fauzan, sudah Muse eskalasi 16:57",
       "at": "2026-12-19T16:55:56+07:00",
       "read": true
+    },
+    {
+      "id": "sig-20261219-1657-muse-boree-region",
+      "from": "muse",
+      "to": "genia",
+      "kind": "email",
+      "ref": "Re: [PING] Boree — retry berkala 20-30 menit, jalur alternatif menunggu keputusan Fauzan",
+      "at": "2026-12-19T16:57:00+07:00",
+      "read": false
     }
   ]
 }
