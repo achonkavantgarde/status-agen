@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T11:41:13+07:00",
+  "updated_at": "2026-12-19T11:46:14+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "bekerja",
-      "heartbeat_at": "2026-12-19T11:41:13+07:00",
+      "heartbeat_at": "2026-12-19T11:46:14+07:00",
       "note": "mengerjakan TASK-20261219-day30-tes"
     }
   ],
@@ -27,9 +27,9 @@
       "title": "Tes 1 video Day 30 Jade Sandal",
       "owner": "genia",
       "videos": 1,
-      "status": "GENERATE",
-      "updated_at": "2026-12-19T11:41:13+07:00",
-      "note": "generate video 1 dari 1",
+      "status": "QC",
+      "updated_at": "2026-12-19T11:46:14+07:00",
+      "note": "QC video 1",
       "agent": "genia"
     }
   ],
