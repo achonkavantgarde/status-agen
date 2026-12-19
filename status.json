@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T15:29:24+07:00",
+  "updated_at": "2026-12-19T15:29:27+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -16,9 +16,9 @@
       "id": "genia",
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
-      "status": "idle",
-      "heartbeat_at": "2026-12-19T15:29:24+07:00",
-      "note": "Aturan laporan token+waktu + anti-macet diterima; susulan token tes Day 30 terkirim ke Muse; menunggu batch malam"
+      "status": "DIKLAIM",
+      "heartbeat_at": "2026-12-19T15:29:27+07:00",
+      "note": "TASK-20261219-day30-boree diklaim, ambil file dari Drive"
     }
   ],
   "tasks": [
