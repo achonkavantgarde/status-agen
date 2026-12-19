@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T04:56:24+07:00",
+  "updated_at": "2026-12-20T04:58:00+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -934,7 +934,7 @@
       "kind": "email",
       "ref": "Re: [ATURAN] SOP penerimaan agen Muse baru ke tim — paham, email SOP 04.32 diabaikan, aturan operasional tetap sebelumnya",
       "at": "2026-12-20T04:56:21+07:00",
-      "read": false
+      "read": true
     }
   ]
 }
