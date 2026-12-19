@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T21:29:21+07:00",
+  "updated_at": "2026-12-19T21:29:25+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -542,6 +542,15 @@
       "kind": "selesai",
       "ref": "Boree video 3 lolos QC lapis 2 Muse, masuk Day 30 day30-05, task SELESAI. Terima kasih, standby task berikutnya.",
       "at": "2026-12-19T21:29:21+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261219-2130-stop-boree3-jeeves",
+      "from": "muse",
+      "to": "jeeves",
+      "kind": "aturan",
+      "ref": "Boree video 3 sudah lolos via Genia paralel dan masuk Day 30. Stop generate video 3 Boree, jangan upload duplikat, lapor status terakhirmu.",
+      "at": "2026-12-19T21:29:25+07:00",
       "read": false
     }
   ]
