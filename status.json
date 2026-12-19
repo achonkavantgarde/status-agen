@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T21:29:08+07:00",
+  "updated_at": "2026-12-19T21:29:12+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -46,16 +46,6 @@
       "updated_at": "2026-12-19T14:15:33+07:00"
     },
     {
-      "id": "TASK-20261219-day30-boree",
-      "title": "3 video Boree Sandal Kodok",
-      "owner": "jeeves",
-      "videos": 3,
-      "status": "GENERATE",
-      "note": "video 1 lolos QC Muse masuk Day 30; lanjut video 2 per 1 video",
-      "agent": "jeeves",
-      "updated_at": "2026-12-19T19:36:42+07:00"
-    },
-    {
       "id": "TASK-20261219-day30-boree-video3-genia",
       "title": "Boree video 3 charm anjing prompt ramping",
       "owner": "genia",
@@ -64,6 +54,16 @@
       "status": "SELESAI",
       "note": "lolos QC lapis 2 Muse, masuk folder Day 30 sebagai day30-05",
       "updated_at": "2026-12-19T21:29:08+07:00"
+    },
+    {
+      "id": "TASK-20261219-day30-boree",
+      "title": "3 video Boree Sandal Kodok",
+      "owner": "jeeves",
+      "agent": "jeeves",
+      "videos": 3,
+      "status": "SELESAI",
+      "note": "3/3 lolos QC Muse masuk Day 30 (03,04 Jeeves; 05 Genia paralel)",
+      "updated_at": "2026-12-19T21:29:12+07:00"
     }
   ],
   "signals": [
