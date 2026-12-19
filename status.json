@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T01:52:54+07:00",
+  "updated_at": "2026-12-20T02:53:26+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -70,9 +70,9 @@
       "title": "Day 30 Mukena Arabella 3 video fashion tanpa VO",
       "owner": "genia",
       "agent": "genia",
-      "status": "QC",
-      "note": "Video 1 putih day30-07 lolos QC lapis 2 Muse 20 Des 01:38 WIB (minor: sprig kecil di tas, tanda samar rok awal); video 2-3 hijau/mocca tunggu penilaian Fauzan",
-      "updated_at": "2026-12-20T01:38:47+07:00"
+      "status": "GENERATE",
+      "note": "Video 1 putih cocok kata Fauzan 02.52, lanjut video 2 hijau lalu 3 mocca satu per satu, deadline sebelum caption 05.30",
+      "updated_at": "2026-12-20T02:53:26+07:00"
     }
   ],
   "signals": [
@@ -662,6 +662,15 @@
       "ref": "Mukena video 1 putih lolos QC lapis 2 Muse (cacat minor tas dicatat, tidak fatal). Standby, video 2-3 tunggu penilaian Fauzan.",
       "at": "2026-12-20T01:51:03+07:00",
       "read": true
+    },
+    {
+      "id": "sig-20261220-0255-mukena-lanjut",
+      "from": "muse",
+      "to": "genia",
+      "kind": "task",
+      "ref": "Mukena putih cocok kata Fauzan, lanjut hijau lalu mocca satu per satu, upload+laporan per video sebelum 05.30, plus evaluasi keterlambatan upload video 1. Detail email.",
+      "at": "2026-12-20T02:55:00+07:00",
+      "read": false
     }
   ]
 }
