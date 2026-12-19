@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "updated_at": "2026-12-19T10:37:00+07:00",
+  "manager": "Muse",
+  "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
+  "agents": [
+    {"id": "muse", "name": "Muse", "role": "manager + sumber info produk", "status": "siap", "heartbeat_at": "2026-12-19T10:37:00+07:00", "note": "hook memantau status.json tiap 60 detik"},
+    {"id": "genia", "name": "Genia Affiliate", "role": "video producer + QC Shopee UGC", "status": "siap", "heartbeat_at": null, "note": "menunggu task tes Day 30; akses tulis repo + hook sisi Genia belum terpasang"}
+  ],
+  "tasks": [],
+  "signals": []
+}
