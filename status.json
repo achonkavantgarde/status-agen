@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T23:12:34+07:00",
+  "updated_at": "2026-12-19T23:12:37+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "GENERATE",
-      "heartbeat_at": "2026-12-19T23:12:34+07:00",
+      "heartbeat_at": "2026-12-19T23:12:37+07:00",
       "note": "Mukena video 1 putih generate sekarang"
     },
     {
@@ -616,7 +616,7 @@
       "kind": "ping",
       "ref": "[PING] Mukena Day 30 video 1 putih GENERATE sejak 21.42, belum ada email/Drive hasil-qc — progres?",
       "at": "2026-12-19T22:40:00+07:00",
-      "read": false
+      "read": true
     }
   ]
 }
