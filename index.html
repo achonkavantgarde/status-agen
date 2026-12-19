@@ -90,7 +90,7 @@ window.openCol=c=>{
 };
 window.openSignals=()=>{
  const sig=[...(DATA.signals||[])].sort(byNewest);
- openModal("Seluruh sinyal ("+sig.length+")",sig.map(s=>`<div class="task"><b>${esc(s.kind)}</b> ${esc(s.from)} → ${esc(s.to)}<div>${esc(s.ref||"")} · ${esc(s.at||"")} · ${s.read?"sudah dibaca":"BELUM DIBACA"}</div></div>`).join("")||'<div class="empty">belum ada sinyal</div>');
+ openModal("Seluruh sinyal ("+sig.length+")",sig.map(s=>`<div class="task"><b>${esc(s.kind||s.type||"info")}</b> ${esc(s.from||"muse")} → ${esc(s.to||"-")}<div>${esc(s.ref||s.message||s.note||"")} · ${esc(s.at||"")} · ${s.read?"sudah dibaca":"BELUM DIBACA"}</div></div>`).join("")||'<div class="empty">belum ada sinyal</div>');
 };
 async function load(){
  try{
@@ -110,8 +110,8 @@ async function load(){
   }).join("");
   const sig=[...(d.signals||[])].sort(byNewest);
   document.getElementById("signals").innerHTML=sig.slice(0,10).map(s=>`
-   <div class="card ${s.read?"":"unread"}"><b>${esc(s.kind)}</b> ${esc(s.from)} → ${esc(s.to)}
-   <div class="note">${esc(s.ref||"")} · ${esc(s.at||"")} · ${s.read?"sudah dibaca":"BELUM DIBACA"}</div></div>`).join("")
+   <div class="card ${s.read?"":"unread"}"><b>${esc(s.kind||s.type||"info")}</b> ${esc(s.from||"muse")} → ${esc(s.to||"-")}
+   <div class="note">${esc(s.ref||s.message||s.note||"")} · ${esc(s.at||"")} · ${s.read?"sudah dibaca":"BELUM DIBACA"}</div></div>`).join("")
    +(sig.length>10?`<div class="card clickable" onclick="openSignals()"><span class="more">+${sig.length-10} sinyal lain — klik untuk seluruh riwayat</span></div>`:"")
    ||'<div class="empty">belum ada sinyal</div>';
  }catch(e){document.getElementById("upd").textContent="gagal memuat status.json";}
