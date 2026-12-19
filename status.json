@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T03:29:29+07:00",
+  "updated_at": "2026-12-20T03:31:13+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "GENERATE",
-      "heartbeat_at": "2026-12-20T03:27:21+07:00",
+      "heartbeat_at": "2026-12-20T03:31:13+07:00",
       "note": "Mukena hijau QC visual PASS 03:27 WIB tanpa whisper, upload MP4 ke 03-hasil-qc mulai 03:27, laporan menyusul, lalu mocca"
     },
     {
@@ -742,7 +742,7 @@
       "kind": "selesai",
       "ref": "Mukena hijau video 2 lolos QC lapis 2 Muse, masuk Day 30 nomor 08. Lanjut mocca satu video, upload+laporan per video sebelum 05:30, laporan hijau (waktu+token) tetap kirim.",
       "at": "2026-12-20T03:29:29+07:00",
-      "read": false
+      "read": true
     }
   ]
 }
