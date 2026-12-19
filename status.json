@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T04:56:21+07:00",
+  "updated_at": "2026-12-20T04:56:24+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,8 +17,8 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "siap",
-      "heartbeat_at": "2026-12-20T04:56:21+07:00",
-      "note": "Mocca day30-09 lolos QC lapis 2 Muse 04:13 WIB, SELESAI masuk Day 30; Day 30 lengkap 9 video. Genia standby task berikutnya."
+      "heartbeat_at": "2026-12-20T04:56:24+07:00",
+      "note": "Konfirmasi paham abaikan email SOP 04.32 terkirim via email 04:56 WIB; aturan operasional tetap sebelumnya; Genia standby task berikutnya."
     },
     {
       "id": "jeeves",
