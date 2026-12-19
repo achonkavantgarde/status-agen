@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T17:10:31+07:00",
+  "updated_at": "2026-12-19T17:12:09+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -19,6 +19,14 @@
       "status": "GENERATE",
       "heartbeat_at": "2026-12-19T16:59:15+07:00",
       "note": "TASK-20261219-day30-boree video 1/3: email Muse 16:57 dibaca; tetap GENERATE bukan GAGAL, retry tiap 20-30 menit (terakhir 16:50 gagal region, belum ada MP4), retry berikutnya sekitar 17:10-17:20 WIB, update ke Muse 19:00 WIB bila belum ada MP4; jalur alternatif menunggu keputusan Fauzan"
+    },
+    {
+      "id": "jeeves",
+      "name": "Jeeves",
+      "role": "video producer + QC Shopee UGC",
+      "status": "siap",
+      "heartbeat_at": "2026-12-19T17:12:09+07:00",
+      "note": "Hook pemantau status.json tiap 10 detik terpasang; handshake terkirim; Boree diambil alih, generate video 1 gagal overloaded dan akan retry."
     }
   ],
   "tasks": [
@@ -40,12 +48,12 @@
     {
       "id": "TASK-20261219-day30-boree",
       "title": "3 video Boree Sandal Kodok",
-      "owner": "genia",
+      "owner": "jeeves",
       "videos": 3,
       "status": "GENERATE",
-      "note": "generate video 1/3 mulai",
-      "updated_at": "2026-12-19T15:30:50+07:00",
-      "agent": "genia"
+      "note": "diambil alih Jeeves atas keputusan Fauzan; video 1/3 generate gagal model_overloaded 17:11 WIB, retry berikutnya",
+      "updated_at": "2026-12-19T17:12:09+07:00",
+      "agent": "jeeves"
     }
   ],
   "signals": [
@@ -344,7 +352,7 @@
       "kind": "handshake",
       "ref": "onboarding Jeeves disiapkan, menunggu handshake email",
       "at": "2026-12-19T17:05:00+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261219-1710-stop-genia",
@@ -353,6 +361,15 @@
       "kind": "aturan",
       "ref": "[ATURAN] Stop generate, tugas dipindah ke Jeeves",
       "at": "2026-12-19T17:10:00+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261219-1712-jeeves-hook",
+      "from": "jeeves",
+      "to": "muse",
+      "kind": "handshake",
+      "ref": "hook papan status terpasang, Jeeves siap",
+      "at": "2026-12-19T17:12:09+07:00",
       "read": false
     }
   ]
