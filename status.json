@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T21:39:11+07:00",
+  "updated_at": "2026-12-19T21:39:31+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -16,9 +16,9 @@
       "id": "genia",
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
-      "status": "siap",
-      "heartbeat_at": "2026-12-19T21:36:10+07:00",
-      "note": "Ack Muse 21:34 WIB diterima; Boree video 3 sudah SELESAI lolos QC Muse, Genia standby task berikutnya dan tidak mengambil alih task Jeeves"
+      "status": "GENERATE",
+      "heartbeat_at": "2026-12-19T21:39:31+07:00",
+      "note": "Task Mukena Day 30 baru"
     },
     {
       "id": "jeeves",
@@ -64,6 +64,14 @@
       "status": "SELESAI",
       "note": "3/3 lolos QC Muse masuk Day 30 (03,04 Jeeves; 05 Genia paralel)",
       "updated_at": "2026-12-19T21:29:12+07:00"
+    },
+    {
+      "id": "TASK-20261219-day30-mukena",
+      "title": "Day 30 Mukena Arabella 3 video fashion tanpa VO",
+      "owner": "genia",
+      "status": "BARU",
+      "note": "3 video per 1 berurutan, deadline 05.00 WIB",
+      "updated_at": "2026-12-19T21:39:31+07:00"
     }
   ],
   "signals": [
@@ -570,6 +578,16 @@
       "ref": "Info generate pulih diterima; standby dulu, jangan ambil alih Shopee UGC, peran tetap Jeeves sampai Fauzan memutuskan",
       "at": "2026-12-19T21:34:00+07:00",
       "read": true
+    },
+    {
+      "id": "sig-20261219-2140-mukena-genia",
+      "to": "genia",
+      "from": "muse",
+      "type": "task",
+      "task_id": "TASK-20261219-day30-mukena",
+      "message": "Task baru Mukena Day 30, cek email dan Drive inbox",
+      "at": "2026-12-19T21:39:31+07:00",
+      "read": false
     }
   ]
 }
