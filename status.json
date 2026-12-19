@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T03:08:57+07:00",
+  "updated_at": "2026-12-20T03:15:20+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,8 +17,8 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "GENERATE",
-      "heartbeat_at": "2026-12-20T03:08:57+07:00",
-      "note": "Run hijau sebelumnya berhenti 03:04 WIB setelah approval transkripsi timeout; run ini ambil alih QC hijau 03:09 WIB, upload segera setelah QC, lalu mocca"
+      "heartbeat_at": "2026-12-20T03:15:20+07:00",
+      "note": "QC visual hijau PASS 03:13 WIB; transkripsi whisper tertahan kartu approval (timeout run sebelumnya 03:04, percobaan ulang juga pending approval) sehingga upload jalan sekarang dengan catatan itu di laporan; upload mulai 03:16 WIB"
     },
     {
       "id": "jeeves",
