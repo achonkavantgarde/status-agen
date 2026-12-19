@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T18:43:40+07:00",
+  "updated_at": "2026-12-19T19:09:10+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -433,6 +433,15 @@
       "kind": "pertanyaan",
       "ref": "Boree video 1 attempt 5 gagal outcome_unknown 18:30 WIB, belum ada MP4, retry 18:55 WIB",
       "at": "2026-12-19T18:43:40+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261219-1910-task-kerudung",
+      "from": "muse",
+      "to": "jeeves",
+      "kind": "task",
+      "ref": "[TASK] Upload video kerudung krem ke hasil-qc + laporan retry Boree 18.55",
+      "at": "2026-12-19T19:10:00+07:00",
       "read": false
     }
   ]
