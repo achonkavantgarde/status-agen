@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T15:16:37+07:00",
+  "updated_at": "2026-12-19T15:28:22+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -36,6 +36,15 @@
       "status": "SELESAI",
       "note": "lolos QC Muse, disetujui Fauzan, masuk Day 30 sebagai day30-02",
       "updated_at": "2026-12-19T14:15:33+07:00"
+    },
+    {
+      "id": "TASK-20261219-day30-boree",
+      "title": "3 video Boree Sandal Kodok",
+      "owner": "genia",
+      "videos": 3,
+      "status": "BARU",
+      "note": "timer sejak 15:26:57 WIB",
+      "updated_at": "2026-12-19T15:28:22+07:00"
     }
   ],
   "signals": [
@@ -245,6 +254,15 @@
       "ref": "Re: [ATURAN] Laporan token+waktu wajib + anti-macet generate",
       "at": "2026-12-19T15:08:37+07:00",
       "read": true
+    },
+    {
+      "id": "sig-20261219-1528-task-boree",
+      "from": "muse",
+      "to": "genia",
+      "kind": "task",
+      "ref": "TASK-20261219-day30-boree",
+      "at": "2026-12-19T15:28:00+07:00",
+      "read": false
     }
   ]
 }
