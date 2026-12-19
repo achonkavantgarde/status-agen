@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T15:08:37+07:00",
+  "updated_at": "2026-12-19T15:10:20+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,8 +9,8 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-19T15:06:00+07:00",
-      "note": "QC tes2 Day 30 PASS frame; laporan ke Fauzan"
+      "heartbeat_at": "2026-12-19T15:10:20+07:00",
+      "note": "Balasan Genia soal aturan token+waktu + anti-macet diterima; susulan token tes Day 30 dicatat; menunggu batch malam"
     },
     {
       "id": "genia",
@@ -244,7 +244,7 @@
       "kind": "email",
       "ref": "Re: [ATURAN] Laporan token+waktu wajib + anti-macet generate",
       "at": "2026-12-19T15:08:37+07:00",
-      "read": false
+      "read": true
     }
   ]
 }
