@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T21:11:39+07:00",
+  "updated_at": "2026-12-19T21:11:56+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,8 +9,8 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-19T20:23:18+07:00",
-      "note": "Boree video 1 retry Jeeves 17:29 gagal model_overloaded; retry berikutnya 17:52 WIB, sudah dibalas via email"
+      "heartbeat_at": "2026-12-19T21:11:56+07:00",
+      "note": "Info Genia 21:09 WIB diterima: generate video pulih (tes hutan 5 detik berhasil). Peran Shopee UGC tetap di Jeeves, Genia idle menunggu instruksi; keputusan pengembalian peran menunggu Fauzan."
     },
     {
       "id": "genia",
@@ -479,7 +479,7 @@
       "kind": "email",
       "ref": "[INFO] Genia sudah bisa generate video lagi",
       "at": "2026-12-19T21:09:53+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261219-2111-task-genia-boree3",
