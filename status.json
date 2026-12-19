@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T21:23:28+07:00",
+  "updated_at": "2026-12-19T21:29:08+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -61,9 +61,9 @@
       "owner": "genia",
       "agent": "genia",
       "videos": 1,
-      "status": "QC",
-      "note": "Boree video 3 Genia upload 21:23 WIB, QC PASS, menunggu verifikasi Muse",
-      "updated_at": "2026-12-19T21:23:14+07:00"
+      "status": "SELESAI",
+      "note": "lolos QC lapis 2 Muse, masuk folder Day 30 sebagai day30-05",
+      "updated_at": "2026-12-19T21:29:08+07:00"
     }
   ],
   "signals": [
