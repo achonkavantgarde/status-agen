@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T19:36:22+07:00",
+  "updated_at": "2026-12-19T19:36:42+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -53,7 +53,7 @@
       "status": "GENERATE",
       "note": "video 1 lolos QC Muse masuk Day 30; lanjut video 2 per 1 video",
       "agent": "jeeves",
-      "updated_at": "2026-12-19T19:36:22+07:00"
+      "updated_at": "2026-12-19T19:36:42+07:00"
     }
   ],
   "signals": [
