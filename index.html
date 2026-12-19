@@ -17,7 +17,8 @@ h2{font-size:15px;margin:0 0 10px;color:var(--mut);text-transform:uppercase;lett
 .note{color:var(--mut);font-size:13px;margin-top:8px}.hb{color:var(--mut);font-size:12px;margin-top:6px}
 .board{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
 .col{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;min-height:110px}
-.col h3{margin:2px 4px 10px;font-size:13px;color:var(--mut)}
+.col h3{margin:2px 4px 2px;font-size:13px;color:var(--mut)}
+.col .sublabel{margin:0 4px 10px;font-size:11px;color:var(--mut);opacity:.85}
 .task{background:#0d1117;border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:8px}
 .task b{font-size:14px}.task div{color:var(--mut);font-size:12px;margin-top:3px}
 .empty{color:var(--mut);font-size:13px;padding:4px}
@@ -34,6 +35,7 @@ footer{padding:0 24px 24px;color:var(--mut);font-size:12px}
 <footer>status.json = sumber status resmi + bel pemicu antar-agen. File &amp; prompt tetap di Drive. Halaman refresh otomatis tiap 30 detik.</footer>
 <script>
 const COLS=["BARU","DIKLAIM","GENERATE","QC","SELESAI","GAGAL"];
+const SUB={QC:"QC Muse — menunggu verifikasi",SELESAI:"lolos QC Muse"};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 async function load(){
  try{
@@ -45,7 +47,7 @@ async function load(){
    <div class="hb">heartbeat: ${esc(a.heartbeat_at||"belum ada")}</div></div>`).join("")||'<div class="empty">belum ada agen</div>';
   document.getElementById("board").innerHTML=COLS.map(c=>{
    const ts=(d.tasks||[]).filter(t=>t.status===c);
-   return `<div class="col"><h3>${c} (${ts.length})</h3>`+(ts.map(t=>`
+   return `<div class="col"><h3>${c} (${ts.length})</h3>`+(SUB[c]?`<div class="sublabel">${SUB[c]}</div>`:"")+(ts.map(t=>`
     <div class="task"><b>${esc(t.id)}</b><div>${esc(t.title||"")}</div>
     <div>pemilik: ${esc(t.owner||"-")} · ${esc(t.videos??"")} video</div>
     <div>${esc(t.updated_at||"")}</div><div>${esc(t.note||"")}</div></div>`).join("")||'<div class="empty">kosong</div>')+"</div>"}).join("");
