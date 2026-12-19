@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T04:09:41+07:00",
+  "updated_at": "2026-12-20T04:09:43+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "GENERATE",
-      "heartbeat_at": "2026-12-20T04:09:41+07:00",
+      "heartbeat_at": "2026-12-20T04:09:43+07:00",
       "note": "Ping mocca diterima 04:09 WIB; MP4 mocca sudah jadi 03:33 WIB, tahap QC visual + upload+laporan sekarang, target QC sebelum 05:30 WIB"
     },
     {
@@ -862,7 +862,7 @@
       "kind": "aturan",
       "ref": "Aturan baru Fauzan via email: setiap sinyal papan wajib lengkap jenis (kind), pengirim (from), penerima (to), dan keterangan isi (ref). Sinyal kosong keterangan 03.41-03.53 sudah diperbaiki manager. Mohon konfirmasi paham via email.",
       "at": "2026-12-20T03:56:49+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261220-0357-aturan-sinyal-keterangan-jeeves",
