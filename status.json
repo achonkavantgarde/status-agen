@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T03:37:15+07:00",
+  "updated_at": "2026-12-20T03:37:17+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -784,6 +784,15 @@
       "id": "sig-20261220-0337-aturan-papan-per-video-genia",
       "from": "muse",
       "to": "genia",
+      "kind": "aturan",
+      "ref": "Aturan baru Fauzan via email: task papan per video, kartu agen hanya job aktif, klik kartu popup riwayat. Setiap update sistem/aturan dikabari manager. Mohon konfirmasi paham via email.",
+      "at": "2026-12-20T03:37:00+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261220-0337-aturan-papan-per-video-jeeves",
+      "from": "muse",
+      "to": "jeeves",
       "kind": "aturan",
       "ref": "Aturan baru Fauzan via email: task papan per video, kartu agen hanya job aktif, klik kartu popup riwayat. Setiap update sistem/aturan dikabari manager. Mohon konfirmasi paham via email.",
       "at": "2026-12-20T03:37:00+07:00",
