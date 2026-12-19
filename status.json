@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T21:09:56+07:00",
+  "updated_at": "2026-12-19T21:11:39+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -16,9 +16,9 @@
       "id": "genia",
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
-      "status": "idle",
-      "heartbeat_at": "2026-12-19T21:09:56+07:00",
-      "note": "generate video pulih 21:09 WIB (tes hutan 5 detik berhasil); Muse sudah dikabari via email; peran Shopee UGC tetap di Jeeves, menunggu instruksi Fauzan/Muse"
+      "status": "working",
+      "heartbeat_at": "2026-12-19T21:11:39+07:00",
+      "note": "Ditugaskan lagi Boree video 3 paralel Jeeves 21.11"
     },
     {
       "id": "jeeves",
@@ -479,6 +479,14 @@
       "kind": "email",
       "ref": "[INFO] Genia sudah bisa generate video lagi",
       "at": "2026-12-19T21:09:53+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261219-2111-task-genia-boree3",
+      "to": "genia",
+      "type": "task",
+      "note": "Boree video 3 prompt ramping paralel, cek email",
+      "at": "2026-12-19T21:11:39+07:00",
       "read": false
     }
   ]
