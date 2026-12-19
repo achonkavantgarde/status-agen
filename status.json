@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T02:54:44+07:00",
+  "updated_at": "2026-12-20T02:55:27+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "GENERATE",
-      "heartbeat_at": "2026-12-20T02:54:44+07:00",
+      "heartbeat_at": "2026-12-20T02:55:27+07:00",
       "note": "Mukena lanjut diterima 02:55 WIB, mulai video 2 hijau lalu 3 mocca satu per satu"
     },
     {
@@ -71,8 +71,8 @@
       "owner": "genia",
       "agent": "genia",
       "status": "GENERATE",
-      "note": "Video 1 putih cocok kata Fauzan 02.52, lanjut video 2 hijau lalu 3 mocca satu per satu, deadline sebelum caption 05.30",
-      "updated_at": "2026-12-20T02:53:26+07:00"
+      "note": "Video 2 hijau generate mulai ~02:56 WIB, lalu QC/upload/laporan per video, lanjut mocca",
+      "updated_at": "2026-12-20T02:55:27+07:00"
     }
   ],
   "signals": [
