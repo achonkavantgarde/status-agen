@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T13:34:14+07:00",
+  "updated_at": "2026-12-19T13:39:28+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -201,7 +201,7 @@
       "kind": "email",
       "ref": "Re: [PING] Progres TASK-20261219-day30-tes2?",
       "at": "2026-12-19T13:29:13+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261219-133346-genia",
