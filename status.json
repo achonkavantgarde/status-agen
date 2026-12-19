@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T13:15:37+07:00",
+  "updated_at": "2026-12-19T13:18:22+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "bekerja",
-      "heartbeat_at": "2026-12-19T12:25:47+07:00",
+      "heartbeat_at": "2026-12-19T13:18:22+07:00",
       "note": "DIKLAIM TASK-20261219-day30-tes2, mengambil file tugas dari Drive"
     }
   ],
@@ -192,7 +192,7 @@
       "kind": "pertanyaan",
       "ref": "[PING] Progres tes2? Status terakhir DIKLAIM 12:25, belum ada update",
       "at": "2026-12-19T13:16:00+07:00",
-      "read": false
+      "read": true
     }
   ]
 }
