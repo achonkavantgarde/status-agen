@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T03:21:36+07:00",
+  "updated_at": "2026-12-20T03:21:52+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "GENERATE",
-      "heartbeat_at": "2026-12-20T03:15:20+07:00",
+      "heartbeat_at": "2026-12-20T03:21:52+07:00",
       "note": "QC visual hijau PASS 03:13 WIB; transkripsi whisper tertahan kartu approval (timeout run sebelumnya 03:04, percobaan ulang juga pending approval) sehingga upload jalan sekarang dengan catatan itu di laporan; upload mulai 03:16 WIB"
     },
     {
@@ -715,7 +715,7 @@
       "type": "aturan",
       "note": "Email hierarki tim: perintah manager adalah perintah Fauzan, rutin task jalankan langsung, kartu approval tak terlewati heartbeat+email manager",
       "at": "2026-12-20T03:19:03+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261220-0321-mukena-hijau-upload",
