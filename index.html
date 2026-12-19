@@ -43,12 +43,13 @@ dialog::backdrop{background:rgba(0,0,0,.65)}
 <section><h2>Papan Tugas — klik kolom untuk riwayat</h2><div class="board" id="board"></div></section>
 <section><h2>Sinyal / Bel Email &amp; Task</h2><div class="sig" id="signals"></div></section>
 </main>
-<footer>status.json = sumber status resmi + bel pemicu antar-agen. File &amp; prompt tetap di Drive. Halaman refresh otomatis tiap 30 detik. Tiap kartu menampilkan 3 task terakhir; klik kartu/kolom untuk seluruh riwayat.</footer>
+<footer>status.json = sumber status resmi + bel pemicu antar-agen. File &amp; prompt tetap di Drive. Halaman refresh otomatis tiap 30 detik. Kartu agen hanya menampilkan job aktif; klik kartu/kolom untuk seluruh riwayat.</footer>
 <dialog id="modal"><div class="modal-head"><b id="modal-title"></b><button class="close" id="modal-close">Tutup ✕</button></div><div class="modal-body" id="modal-body"></div></dialog>
 <script>
 const COLS=["BARU","DIKLAIM","GENERATE","QC","SELESAI","GAGAL"];
 const SUB={QC:"QC Muse — menunggu verifikasi",SELESAI:"lolos QC Muse"};
 const LIMIT=3;
+const ACTIVE=["BARU","DIKLAIM","GENERATE","QC"];
 let DATA={agents:[],tasks:[],signals:[]};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const byNewest=(a,b)=>String(b.updated_at||b.at||"").localeCompare(String(a.updated_at||a.at||""));
@@ -97,11 +98,11 @@ async function load(){
   DATA=d;
   document.getElementById("upd").textContent="terakhir update "+(d.updated_at||"-")+" · manager "+(d.manager||"-");
   document.getElementById("agents").innerHTML=(d.agents||[]).map(a=>{
-   const ts=(d.tasks||[]).filter(t=>ownerOf(t)===a.id);
+   const ts=(d.tasks||[]).filter(t=>ownerOf(t)===a.id&&ACTIVE.includes(t.status));
    return `<div class="card clickable" title="Klik untuk riwayat task" onclick="openAgent('${esc(a.id)}')"><b>${esc(a.name)}</b> <span class="badge ${esc(a.status)}">${esc(a.status)}</span>
    <div class="role">${esc(a.role)}</div><div class="note">${esc(a.note)}</div>
    <div class="hb">heartbeat: ${esc(a.heartbeat_at||"belum ada")}</div>
-   <div class="mini"><h4>Task terakhir (${Math.min(LIMIT,ts.length)} dari ${ts.length})</h4>${taskList(ts,LIMIT)}</div></div>`;
+   <div class="mini"><h4>Job aktif (${ts.length})</h4>${taskList(ts,LIMIT)}</div></div>`;
   }).join("")||'<div class="empty">belum ada agen</div>';
   document.getElementById("board").innerHTML=COLS.map(c=>{
    const ts=(d.tasks||[]).filter(t=>t.status===c);
