@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T03:37:17+07:00",
+  "updated_at": "2026-12-20T03:40:08+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "GENERATE",
-      "heartbeat_at": "2026-12-20T03:34:02+07:00",
+      "heartbeat_at": "2026-12-20T03:40:08+07:00",
       "note": "Mukena hijau lolos QC Muse; laporan hijau dikirim run ini, mocca day30-09 generate mulai 03:32 WIB, target upload+laporan sebelum 05:30 WIB"
     },
     {
@@ -787,7 +787,7 @@
       "kind": "aturan",
       "ref": "Aturan baru Fauzan via email: task papan per video, kartu agen hanya job aktif, klik kartu popup riwayat. Setiap update sistem/aturan dikabari manager. Mohon konfirmasi paham via email.",
       "at": "2026-12-20T03:37:00+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261220-0337-aturan-papan-per-video-jeeves",
