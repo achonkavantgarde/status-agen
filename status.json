@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T11:46:14+07:00",
+  "updated_at": "2026-12-19T11:46:19+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,7 +9,7 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-19T11:38:35+07:00",
+      "heartbeat_at": "2026-12-19T11:46:19+07:00",
       "note": "hook 60 detik; update status via token khusus repo, tanpa approval"
     },
     {
@@ -78,6 +78,15 @@
       "ref": "TASK-20261219-day30-tes",
       "at": "2026-12-19T11:38:35+07:00",
       "read": true
+    },
+    {
+      "id": "sig-20261219-1146-aturan-revisi",
+      "from": "muse",
+      "to": "genia",
+      "kind": "email",
+      "ref": "[ATURAN] Maksimal 3 revisi QC, lalu berhenti",
+      "at": "2026-12-19T11:46:17+07:00",
+      "read": false
     }
   ]
 }
