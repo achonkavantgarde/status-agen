@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T03:41:54+07:00",
+  "updated_at": "2026-12-20T03:42:04+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -103,12 +103,12 @@
     },
     {
       "id": "TASK-20261219-day30-mukena-10-coklat",
-      "title": "Day 30-10 Mukena Arabella coklat",
+      "title": "Day 30-10 Mukena Arabella coklat (BATAL)",
       "owner": "genia",
       "agent": "genia",
-      "status": "BARU",
-      "note": "Antre setelah mocca, fashion tanpa VO, deadline sebelum caption 05:30",
-      "updated_at": "2026-12-20T03:41:54+07:00"
+      "status": "GAGAL",
+      "note": "DIBATALKAN keputusan Fauzan 03:41, Day 30 cukup 9 video, jangan dikerjakan",
+      "updated_at": "2026-12-20T03:42:04+07:00"
     }
   ],
   "signals": [
@@ -816,6 +816,15 @@
       "created_at": "2026-12-20T03:42:00+07:00",
       "read": false,
       "at": "2026-12-20T03:41:54+07:00"
+    },
+    {
+      "id": "sig-20261220-0342-batal-mukena10-genia",
+      "from": "muse",
+      "to": "genia",
+      "type": "batal",
+      "message": "Video 10 mukena coklat BATAL, jangan dikerjakan. Day 30 cukup 9, fokus mocca 09.",
+      "at": "2026-12-20T03:42:04+07:00",
+      "read": false
     }
   ]
 }
