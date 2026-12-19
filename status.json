@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T21:41:02+07:00",
+  "updated_at": "2026-12-19T21:41:24+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "DIKLAIM",
-      "heartbeat_at": "2026-12-19T21:41:02+07:00",
+      "heartbeat_at": "2026-12-19T21:41:24+07:00",
       "note": "Mukena video 1 putih diklaim, mulai sekarang"
     },
     {
@@ -69,9 +69,9 @@
       "id": "TASK-20261219-day30-mukena",
       "title": "Day 30 Mukena Arabella 3 video fashion tanpa VO",
       "owner": "genia",
-      "status": "DIKLAIM",
-      "note": "Genia klaim 21:41 WIB, video 1 putih dulu",
-      "updated_at": "2026-12-19T21:40:56+07:00",
+      "status": "GENERATE",
+      "note": "Video 1 putih generate mulai 21:42 WIB, 1 video dulu",
+      "updated_at": "2026-12-19T21:41:24+07:00",
       "agent": "genia"
     }
   ],
