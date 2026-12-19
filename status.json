@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T16:19:15+07:00",
+  "updated_at": "2026-12-19T16:28:27+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,8 +17,8 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "GENERATE",
-      "heartbeat_at": "2026-12-19T16:19:15+07:00",
-      "note": "TASK-20261219-day30-boree video 1/3 retry lagi 16:19 setelah overloaded 16:15"
+      "heartbeat_at": "2026-12-19T16:28:27+07:00",
+      "note": "TASK-20261219-day30-boree video 1/3: generate berulang gagal model overloaded sejak 15:31, belum ada MP4; retry dimulai lagi 16:28 WIB, perkiraan 3 video+QC+upload 45-75 menit bila model pulih"
     }
   ],
   "tasks": [
