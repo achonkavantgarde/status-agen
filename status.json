@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T12:03:05+07:00",
+  "updated_at": "2026-12-19T12:05:56+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,7 +9,7 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-19T11:56:34+07:00",
+      "heartbeat_at": "2026-12-19T12:05:56+07:00",
       "note": "hook 60 detik; update status via token khusus repo, tanpa approval"
     },
     {
@@ -122,7 +122,7 @@
       "kind": "email",
       "ref": "Re: [ATURAN] Penyelarasan batas QC: 2x internal Genia, 3x revisi Muse",
       "at": "2026-12-19T11:58:10+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261219-120258-genia",
