@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T11:49:42+07:00",
+  "updated_at": "2026-12-19T11:50:31+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,7 +9,7 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-19T11:46:19+07:00",
+      "heartbeat_at": "2026-12-19T11:50:31+07:00",
       "note": "hook 60 detik; update status via token khusus repo, tanpa approval"
     },
     {
@@ -95,7 +95,7 @@
       "kind": "email",
       "ref": "[KEBIJAKAN QC] Regenerate hanya cacat fatal, minor lolos",
       "at": "2026-12-19T11:48:25+07:00",
-      "read": false
+      "read": true
     }
   ]
 }
