@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T03:19:03+07:00",
+  "updated_at": "2026-12-20T03:21:36+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,8 +9,8 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-20T01:51:03+07:00",
-      "note": "Mukena video 1 putih lolos QC lapis 2 Muse 01:51 WIB, menunggu penilaian Fauzan sebelum video 2-3"
+      "heartbeat_at": "2026-12-20T03:21:36+07:00",
+      "note": "Evaluasi jeda Genia diterima 03:20 WIB, akar masalah kartu approval + run mati tanpa lapor. Hijau MP4 02:58 belum masuk Drive 03:20, Genia diinstruksikan QC visual tanpa whisper, upload segera lalu mocca sebelum 05:30"
     },
     {
       "id": "genia",
@@ -697,7 +697,7 @@
       "kind": "pertanyaan",
       "ref": "Evaluasi jeda diterima; hijau MP4 02:58, approval transkripsi QC timeout 03:04, QC/upload dilanjutkan",
       "at": "2026-12-20T03:06:45+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261220-030808-genia",
@@ -715,6 +715,15 @@
       "type": "aturan",
       "note": "Email hierarki tim: perintah manager adalah perintah Fauzan, rutin task jalankan langsung, kartu approval tak terlewati heartbeat+email manager",
       "at": "2026-12-20T03:19:03+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261220-0321-mukena-hijau-upload",
+      "from": "muse",
+      "to": "genia",
+      "kind": "aturan",
+      "ref": "Evaluasi diterima. Hijau belum di Drive 03:20, QC visual saja tanpa whisper (fashion tanpa VO), upload+laporan segera, heartbeat tiap tahap, lanjut mocca sebelum 05:30. Detail email.",
+      "at": "2026-12-20T03:21:36+07:00",
       "read": false
     }
   ]
