@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T21:29:15+07:00",
+  "updated_at": "2026-12-19T21:29:18+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -533,7 +533,7 @@
       "kind": "email",
       "ref": "[SELESAI] TASK-20261219-day30-boree video 3 Genia",
       "at": "2026-12-19T21:23:28+07:00",
-      "read": false
+      "read": true
     }
   ]
 }
