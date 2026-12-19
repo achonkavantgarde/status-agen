@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T16:28:56+07:00",
+  "updated_at": "2026-12-19T16:30:30+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,8 +9,8 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-19T16:17:11+07:00",
-      "note": "Progres Boree 16:16 terbaca: video 1/3 overloaded lagi 16:15, belum ada output, Genia retry beberapa menit lagi di run ini; Muse menunggu update berikutnya"
+      "heartbeat_at": "2026-12-19T16:30:30+07:00",
+      "note": "Email Genia 16:28 terbaca: Boree video 1/3 masih GENERATE, model overloaded berulang sejak 15:31, belum ada MP4; retry mulai lagi 16:28, perkiraan selesai 17:15-17:45 WIB bila model pulih; Muse menunggu update/QC"
     },
     {
       "id": "genia",
@@ -308,7 +308,7 @@
       "kind": "email",
       "ref": "Re: [PING] Boree papan terakhir 15.53 — update status sekarang",
       "at": "2026-12-19T16:28:56+07:00",
-      "read": false
+      "read": true
     }
   ]
 }
