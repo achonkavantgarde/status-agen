@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T21:39:31+07:00",
+  "updated_at": "2026-12-19T21:40:31+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,8 +17,8 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "GENERATE",
-      "heartbeat_at": "2026-12-19T21:39:31+07:00",
-      "note": "Task Mukena Day 30 baru"
+      "heartbeat_at": "2026-12-19T21:40:31+07:00",
+      "note": "Mukena video 1 putih sekarang, 1 video dulu"
     },
     {
       "id": "jeeves",
@@ -587,6 +587,16 @@
       "task_id": "TASK-20261219-day30-mukena",
       "message": "Task baru Mukena Day 30, cek email dan Drive inbox",
       "at": "2026-12-19T21:39:31+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261219-2140-mukena-video1-genia",
+      "from": "muse",
+      "to": "genia",
+      "type": "task",
+      "task_id": "TASK-20261219-day30-mukena",
+      "note": "Kerjakan video 1 putih sekarang, 1 video dulu, berhenti tunggu penilaian Fauzan sebelum video 2-3. Detail email.",
+      "at": "2026-12-19T21:40:31+07:00",
       "read": false
     }
   ]
