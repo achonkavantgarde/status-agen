@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T22:45:21+07:00",
+  "updated_at": "2026-12-20T23:14:12+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -125,6 +125,16 @@
       "status": "GAGAL",
       "note": "DIBATALKAN keputusan Fauzan 11.45 WIB setelah safety check 3x, jangan generate/retry lagi",
       "updated_at": "2026-12-20T11:46:12+07:00"
+    },
+    {
+      "id": "TASK-20261220-day31-01-bergo-nika-coklat",
+      "title": "Day31-01 Bergo NIKA Daily Ped Super Tebal",
+      "owner": "genia",
+      "agent": "genia",
+      "videos": 1,
+      "status": "BARU",
+      "note": "Task per video di Drive inbox, hook besar frame0 wajib, fashion tanpa VO",
+      "updated_at": "2026-12-20T23:14:12+07:00"
     }
   ],
   "signals": [
