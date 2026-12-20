@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T10:15:28+07:00",
+  "updated_at": "2026-12-20T10:16:03+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,8 +17,8 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "DIKLAIM",
-      "heartbeat_at": "2026-12-20T10:00:45+07:00",
-      "note": "TASK-20261220-patung-robot-hitam diklaim 10:00 WIB, generate mulai segera setelah baca task"
+      "heartbeat_at": "2026-12-20T10:16:03+07:00",
+      "note": "Patung DIKLAIM 10:00, belum ada MP4; sinyal evaluasi+ping 10:15 terbaca run hook 10:15 WIB, menunggu keputusan Fauzan karena task hiburan di luar peran affiliate, belum generate"
     },
     {
       "id": "jeeves",
