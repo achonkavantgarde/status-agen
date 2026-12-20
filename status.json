@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T09:45:39+07:00",
+  "updated_at": "2026-12-20T10:00:34+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "siap",
-      "heartbeat_at": "2026-12-20T04:56:24+07:00",
+      "heartbeat_at": "2026-12-20T10:00:34+07:00",
       "note": "Konfirmasi paham abaikan email SOP 04.32 terkirim via email 04:56 WIB; aturan operasional tetap sebelumnya; Genia standby task berikutnya."
     },
     {
@@ -115,9 +115,9 @@
       "title": "Patung robot hitam bergerak real 10 detik",
       "owner": "genia",
       "agent": "genia",
-      "status": "BARU",
-      "note": "Task per video dari Fauzan 09.44 WIB, 3 foto referensi + prompt di Drive inbox, email terkirim",
-      "updated_at": "2026-12-20T09:45:39+07:00"
+      "status": "DIKLAIM",
+      "note": "Diklaim Genia 10:00 WIB, folder dipindah ke 02-dikerjakan, baca task lalu generate langsung",
+      "updated_at": "2026-12-20T10:00:34+07:00"
     }
   ],
   "signals": [
