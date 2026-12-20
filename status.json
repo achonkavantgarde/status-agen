@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T23:24:47+07:00",
+  "updated_at": "2026-12-20T23:24:49+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,8 +17,8 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "GAGAL",
-      "heartbeat_at": "2026-12-20T23:24:47+07:00",
-      "note": "Day31 bloker 403 dilaporkan email manager 23:21 WIB, menunggu keputusan, 02-10 BARU belum dimulai"
+      "heartbeat_at": "2026-12-20T23:24:49+07:00",
+      "note": "Keputusan manager diterima 23:24 WIB: berhenti generate/retry Day31 01-10, standby keputusan Fauzan, brief disimpan"
     },
     {
       "id": "jeeves",
