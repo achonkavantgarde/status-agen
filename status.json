@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T09:45:21+07:00",
+  "updated_at": "2026-12-20T09:45:39+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -109,6 +109,15 @@
       "status": "SELESAI",
       "note": "Lolos QC lapis 2 Muse 04:13, masuk Day 30",
       "updated_at": "2026-12-20T04:12:27+07:00"
+    },
+    {
+      "id": "TASK-20261220-patung-robot-hitam",
+      "title": "Patung robot hitam bergerak real 10 detik",
+      "owner": "genia",
+      "agent": "genia",
+      "status": "BARU",
+      "note": "Task per video dari Fauzan 09.44 WIB, 3 foto referensi + prompt di Drive inbox, email terkirim",
+      "updated_at": "2026-12-20T09:45:39+07:00"
     }
   ],
   "signals": [
@@ -944,6 +953,15 @@
       "ref": "Task patung bergerak 10 detik: hiburan saja bukan affiliate, tanpa caption jualan dan tanpa pop-up produk. Klarifikasi via email, konfirmasi paham diminta.",
       "at": "2026-12-20T09:45:00+07:00",
       "read": false
+    },
+    {
+      "id": "sig-20261220-0946-task-patung-genia",
+      "kind": "task",
+      "from": "muse",
+      "to": "genia",
+      "ref": "Task baru TASK-20261220-patung-robot-hitam: animasikan patung robot hitam dari 3 foto jadi bergerak real 10 detik vertikal, prompt+referensi di Drive inbox, upload hasil+laporan maks 10 menit setelah MP4 jadi",
+      "read": false,
+      "at": "2026-12-20T09:45:39+07:00"
     }
   ]
 }
