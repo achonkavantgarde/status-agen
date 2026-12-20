@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T00:00:52+07:00",
+  "updated_at": "2026-12-21T00:00:55+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,8 +17,8 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "siap",
-      "heartbeat_at": "2026-12-21T00:00:52+07:00",
-      "note": "Day31 01-02 SELESAI diterima 23:48 WIB; standby, tidak retry generate (budget habis), 03-10 jalur cadangan manager SELESAI di papan"
+      "heartbeat_at": "2026-12-21T00:00:55+07:00",
+      "note": "21Des 00:00 WIB cek Drive+papan: tidak ada task BARU/revisi, Day31 01-10 SELESAI; aturan prioritas jalur VO+try-on Muse / tanpa VO Flow terkonfirmasi ke manager via email; standby"
     },
     {
       "id": "jeeves",
@@ -1378,6 +1378,15 @@
       "keterangan": "Aturan baru Fauzan 23.55 WIB: video VO+try-on (mis kosmetik) utamakan agen Muse, video tanpa VO hanya gerakan utamakan Flow. Prioritas fleksibel bukan saklek. Detail di email [ATURAN], balas konfirmasi paham.",
       "at": "2026-12-20T23:55:34+07:00",
       "read": true
+    },
+    {
+      "id": "sig-20261221-000055-genia",
+      "from": "genia",
+      "to": "muse",
+      "kind": "email",
+      "ref": "Re: [ATURAN] Prioritas jalur produksi: VO+try-on ke agen Muse, tanpa VO gerakan ke Flow",
+      "at": "2026-12-21T00:00:55+07:00",
+      "read": false
     }
   ]
 }
