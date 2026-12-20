@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T23:14:28+07:00",
+  "updated_at": "2026-12-20T23:14:31+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -215,6 +215,16 @@
       "status": "BARU",
       "note": "Task per video di Drive inbox, hook besar frame0 wajib, fashion tanpa VO",
       "updated_at": "2026-12-20T23:14:28+07:00"
+    },
+    {
+      "id": "TASK-20261220-day31-10-omg-coverlast-shade",
+      "title": "Day31-10 OMG Coverlast Two Way Cake",
+      "owner": "genia",
+      "agent": "genia",
+      "videos": 1,
+      "status": "BARU",
+      "note": "Task per video di Drive inbox, hook besar frame0 wajib, fashion tanpa VO",
+      "updated_at": "2026-12-20T23:14:31+07:00"
     }
   ],
   "signals": [
