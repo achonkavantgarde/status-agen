@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T23:39:15+07:00",
+  "updated_at": "2026-12-20T23:39:23+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -127,16 +127,6 @@
       "updated_at": "2026-12-20T11:46:12+07:00"
     },
     {
-      "id": "TASK-20261220-day31-02-bergo-nika-pink",
-      "title": "Day31-02 Bergo NIKA Daily Ped Super Tebal",
-      "owner": "genia",
-      "agent": "genia",
-      "videos": 1,
-      "status": "QC",
-      "note": "video 02 FAIL frame0 hook, file terbaik terupload, regenerate ditolak budget habis",
-      "updated_at": "2026-12-20T23:37:31+07:00"
-    },
-    {
       "id": "TASK-20261220-day31-03-bergo-nika-hitam",
       "title": "Day31-03 Bergo NIKA Daily Ped Super Tebal",
       "owner": "genia",
@@ -225,6 +215,16 @@
       "status": "SELESAI",
       "note": "Lolos QC lapis 2 Muse 23:38 WIB: hook besar frame 0 persis, 6 pop-up persis, fashion tanpa VO, 720x1280 10 detik",
       "updated_at": "2026-12-20T23:39:15+07:00"
+    },
+    {
+      "id": "TASK-20261220-day31-02-bergo-nika-pink",
+      "title": "Day31-02 Bergo NIKA Daily Ped Super Tebal",
+      "owner": "genia",
+      "agent": "genia",
+      "videos": 1,
+      "status": "QC",
+      "note": "FAIL QC lapis 2 Muse 23:39 WIB: hook belum tampil frame 0 (animasi masuk, penuh ±0,5 dtk). Revisi pasca-QC 1/3 diminta via email+sinyal, hook statis penuh sejak frame 0",
+      "updated_at": "2026-12-20T23:39:23+07:00"
     }
   ],
   "signals": [
