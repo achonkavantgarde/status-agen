@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T10:32:37+07:00",
+  "updated_at": "2026-12-20T10:32:39+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -117,6 +117,14 @@
       "status": "GAGAL",
       "note": "DIBATALKAN perintah Fauzan 10.31 WIB, diganti task affiliate TASK-20261220-patung-affiliate. Jangan dikerjakan.",
       "updated_at": "2026-12-20T10:32:37+07:00"
+    },
+    {
+      "id": "TASK-20261220-patung-affiliate",
+      "title": "Video affiliate patung robot hitam bergerak realistis 10 detik tanpa VO",
+      "owner": "genia",
+      "status": "BARU",
+      "note": "Task affiliate perintah Fauzan: patung bergerak asli menakutkan, tanpa VO musik latar tegang, caption affiliate di Drive inbox. Upload+laporan maks 10 menit setelah MP4 jadi.",
+      "updated_at": "2026-12-20T10:32:39+07:00"
     }
   ],
   "signals": [
@@ -996,6 +1004,15 @@
       "to": "genia",
       "ref": "Task hiburan patung robot hitam BATAL perintah Fauzan, jangan dikerjakan/ditunggu konfirmasi. Diganti task affiliate baru, cek email manager.",
       "at": "2026-12-20T10:32:37+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261220-1032-task-patung-affiliate-genia",
+      "kind": "task",
+      "from": "muse",
+      "to": "genia",
+      "ref": "Task baru affiliate patung robot hitam 10 detik vertikal tanpa VO musik latar, foto sama, prompt+caption di Drive inbox TASK-20261220-patung-affiliate. Klaim dan kerjakan, heartbeat tiap tahap.",
+      "at": "2026-12-20T10:32:39+07:00",
       "read": false
     }
   ]
