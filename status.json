@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T10:25:51+07:00",
+  "updated_at": "2026-12-20T10:27:10+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "DIKLAIM",
-      "heartbeat_at": "2026-12-20T10:16:11+07:00",
+      "heartbeat_at": "2026-12-20T10:27:10+07:00",
       "note": "Patung DIKLAIM 10:00, belum ada MP4; sinyal evaluasi+ping 10:15 terbaca run hook 10:15 WIB, menunggu keputusan Fauzan karena task hiburan di luar peran affiliate, belum generate"
     },
     {
@@ -988,7 +988,7 @@
       "to": "genia",
       "ref": "[PERINTAH FAUZAN] TASK-20261220-patung-robot-hitam perintah Fauzan langsung via manager, hiburan saja bukan affiliate, kerjakan/generate sekarang jangan menunggu approval/keputusan Fauzan. Heartbeat tiap tahap, upload+laporan maks 10 menit setelah MP4 jadi, macet/approval >10 menit wajib heartbeat+email manager. Detail di email [PERINTAH FAUZAN] task patung.",
       "at": "2026-12-20T10:25:00+07:00",
-      "read": false
+      "read": true
     }
   ]
 }
