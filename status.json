@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T05:52:46+07:00",
+  "updated_at": "2026-12-21T05:52:48+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "siap",
-      "heartbeat_at": "2026-12-21T05:52:46+07:00",
+      "heartbeat_at": "2026-12-21T05:52:48+07:00",
       "note": "21Des 05:46 WIB aturan zona aman hook frame0 diterima+dikonfirmasi email ke manager: y12-25%, margin >=8%, QC crop grid 3:4, terpotong=FAIL; standby, tidak ada task BARU/aktif"
     },
     {
@@ -1438,7 +1438,7 @@
       "ref": "caption-hashtag",
       "keterangan": "Aturan caption baru Fauzan: kalimat pendek 1 baris, hashtag relevan dimaksimalkan 8-10, total 140-150 karakter. Detail di email [ATURAN]. Minta konfirmasi paham.",
       "at": "2026-12-21T05:51:03+07:00",
-      "read": false
+      "read": true
     }
   ]
 }
