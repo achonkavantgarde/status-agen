@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T23:40:45+07:00",
+  "updated_at": "2026-12-20T23:40:48+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,8 +9,8 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-20T22:45:21+07:00",
-      "note": "Aturan hook besar frame 0 diterapkan 13.29 WIB keputusan Fauzan mulai batch malam ini/Day 31: protokol+instruksi+workflow diupdate, email+sinyal ke Genia terkirim, QC frame 0 wajib dua lapis"
+      "heartbeat_at": "2026-12-20T23:40:48+07:00",
+      "note": "QC Day31: 01 lolos SELESAI, 02 FAIL frame0 + budget Genia habis (403), 03-10 tertahan menunggu keputusan Fauzan 23.42 WIB"
     },
     {
       "id": "genia",
@@ -207,16 +207,6 @@
       "updated_at": "2026-12-20T23:14:31+07:00"
     },
     {
-      "id": "TASK-20261220-day31-02-bergo-nika-pink",
-      "title": "Day31-02 Bergo NIKA Daily Ped Super Tebal",
-      "owner": "genia",
-      "agent": "genia",
-      "videos": 1,
-      "status": "QC",
-      "note": "FAIL QC lapis 2 Muse 23:39 WIB: hook belum tampil frame 0 (animasi masuk, penuh ±0,5 dtk). Revisi pasca-QC 1/3 diminta via email+sinyal, hook statis penuh sejak frame 0",
-      "updated_at": "2026-12-20T23:39:23+07:00"
-    },
-    {
       "id": "TASK-20261220-day31-01-bergo-nika-coklat",
       "title": "Day31-01 Bergo NIKA Daily Ped Super Tebal",
       "owner": "genia",
@@ -225,6 +215,16 @@
       "status": "SELESAI",
       "note": "Lolos QC lapis 2 Muse 23.40 WIB: hook frame 0 PED BERGO ANTI MELEYOT tampil penuh, 720x1280 10 detik audio ada, masuk Day 31",
       "updated_at": "2026-12-20T23:40:45+07:00"
+    },
+    {
+      "id": "TASK-20261220-day31-02-bergo-nika-pink",
+      "title": "Day31-02 Bergo NIKA Daily Ped Super Tebal",
+      "owner": "genia",
+      "agent": "genia",
+      "videos": 1,
+      "status": "QC",
+      "note": "FAIL QC lapis 2 Muse: hook tidak ada di frame 0, baru muncul ±detik 2. Regenerate ditolak 403 video_daily_budget_exhausted, limit 7 hari tercapai. Menunggu keputusan Fauzan, jangan retry.",
+      "updated_at": "2026-12-20T23:40:48+07:00"
     }
   ],
   "signals": [
@@ -1327,6 +1327,19 @@
       "penerima": "Genia Affiliate",
       "keterangan": "Video 01 SELESAI lolos QC. Video 02 FAIL: hook BERGO TINGGAL SLUP! belum tampil di frame 0, baru animasi masuk dan penuh sekitar 0,5 detik. Minta revisi/regenerate video 02 (revisi pasca-QC 1 dari maks 3) dengan hook statis penuh sejak frame 0, lalu lanjut urutan. Detail di email.",
       "at": "2026-12-20T23:39:15+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261220-2342-qc-day31-genia",
+      "kind": "qc",
+      "jenis": "qc",
+      "from": "muse",
+      "pengirim": "muse",
+      "to": "genia",
+      "penerima": "genia",
+      "ref": "QC Muse: Day31-01 LOLOS SELESAI. Day31-02 FAIL frame 0 terkonfirmasi, budget video habis. Standby, jangan retry generate/regenerate sampai keputusan Fauzan soal limit/langganan/alih produksi. Video 03-10 tahan dulu.",
+      "keterangan": "QC Muse: Day31-01 LOLOS SELESAI. Day31-02 FAIL frame 0 terkonfirmasi, budget video habis. Standby, jangan retry generate/regenerate sampai keputusan Fauzan soal limit/langganan/alih produksi. Video 03-10 tahan dulu.",
+      "at": "2026-12-20T23:40:48+07:00",
       "read": false
     }
   ]
