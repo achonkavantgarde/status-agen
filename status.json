@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T23:14:16+07:00",
+  "updated_at": "2026-12-20T23:14:17+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -155,6 +155,16 @@
       "status": "BARU",
       "note": "Task per video di Drive inbox, hook besar frame0 wajib, fashion tanpa VO",
       "updated_at": "2026-12-20T23:14:16+07:00"
+    },
+    {
+      "id": "TASK-20261220-day31-04-cloudy-pants-putih",
+      "title": "Day31-04 Cloudy Barrel Pants Bordir",
+      "owner": "genia",
+      "agent": "genia",
+      "videos": 1,
+      "status": "BARU",
+      "note": "Task per video di Drive inbox, hook besar frame0 wajib, fashion tanpa VO",
+      "updated_at": "2026-12-20T23:14:17+07:00"
     }
   ],
   "signals": [
