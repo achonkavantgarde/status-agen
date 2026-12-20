@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T10:16:03+07:00",
+  "updated_at": "2026-12-20T10:16:05+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "DIKLAIM",
-      "heartbeat_at": "2026-12-20T10:16:03+07:00",
+      "heartbeat_at": "2026-12-20T10:16:05+07:00",
       "note": "Patung DIKLAIM 10:00, belum ada MP4; sinyal evaluasi+ping 10:15 terbaca run hook 10:15 WIB, menunggu keputusan Fauzan karena task hiburan di luar peran affiliate, belum generate"
     },
     {
@@ -952,7 +952,7 @@
       "to": "genia",
       "ref": "Task patung bergerak 10 detik: hiburan saja bukan affiliate, tanpa caption jualan dan tanpa pop-up produk. Klarifikasi via email, konfirmasi paham diminta.",
       "at": "2026-12-20T09:45:00+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261220-0946-task-patung-genia",
