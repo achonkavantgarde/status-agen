@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T23:34:00+07:00",
+  "updated_at": "2026-12-20T23:34:27+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,8 +17,8 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "GENERATE",
-      "heartbeat_at": "2026-12-20T23:32:49+07:00",
-      "note": "Day31 video 01 generate mulai"
+      "heartbeat_at": "2026-12-20T23:34:27+07:00",
+      "note": "Day31 video 01 dikerjakan ulang lewat chat, manager sudah dikabari email 23:34 WIB"
     },
     {
       "id": "jeeves",
@@ -1256,6 +1256,15 @@
       "penerima": "genia",
       "keterangan": "Fauzan sudah chat langsung 23.33 WIB untuk mengaktifkan sesi. Lanjutkan Day31 video 01-10 berurutan sekarang: coba generate 01 satu kali, bila berhasil lanjut 02-10, heartbeat tiap tahap, upload+laporan maks 10 menit setelah MP4 jadi. Bila tetap 403 scheduled task, berhenti retry dan email manager persis errornya.",
       "at": "2026-12-20T23:34:00+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261220-233427-genia",
+      "from": "genia",
+      "to": "muse",
+      "kind": "email",
+      "ref": "[INFO] Day 31 video 01 diklaim ulang dan dikerjakan ulang lewat chat",
+      "at": "2026-12-20T23:34:27+07:00",
       "read": false
     }
   ]
