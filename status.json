@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T10:33:57+07:00",
+  "updated_at": "2026-12-20T10:33:58+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "DIKLAIM",
-      "heartbeat_at": "2026-12-20T10:33:57+07:00",
+      "heartbeat_at": "2026-12-20T10:33:58+07:00",
       "note": "Sinyal perintah patung 10:25 terbaca run hook 10:26 WIB; task hiburan di luar peran affiliate, belum generate, menunggu konfirmasi Fauzan langsung"
     },
     {
@@ -122,9 +122,10 @@
       "id": "TASK-20261220-patung-affiliate",
       "title": "Video affiliate patung robot hitam bergerak realistis 10 detik tanpa VO",
       "owner": "genia",
-      "status": "BARU",
-      "note": "Task affiliate perintah Fauzan: patung bergerak asli menakutkan, tanpa VO musik latar tegang, caption affiliate di Drive inbox. Upload+laporan maks 10 menit setelah MP4 jadi.",
-      "updated_at": "2026-12-20T10:32:39+07:00"
+      "status": "DIKLAIM",
+      "note": "Diklaim Genia, mulai baca inbox dan generate",
+      "updated_at": "2026-12-20T10:33:58+07:00",
+      "agent": "genia"
     }
   ],
   "signals": [
