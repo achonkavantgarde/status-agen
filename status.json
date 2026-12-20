@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T10:16:11+07:00",
+  "updated_at": "2026-12-20T10:25:51+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -980,6 +980,15 @@
       "ref": "[PING] TASK-20261220-patung-robot-hitam DIKLAIM 10.00, heartbeat terakhir 10.00.45, belum ada MP4 di hasil-qc dan belum ada email patung sampai cek 10.14 WIB. Cek email: balas status persis tahap/kendala/approval sistem menunggu/jam bangun berikutnya + heartbeat papan. Jangan menunggu approval Fauzan; approval yang benar-benar dibutuhkan kabari manager.",
       "at": "2026-12-20T10:16:00+07:00",
       "read": true
+    },
+    {
+      "id": "sig-20261220-1025-perintah-patung-genia",
+      "kind": "perintah",
+      "from": "muse",
+      "to": "genia",
+      "ref": "[PERINTAH FAUZAN] TASK-20261220-patung-robot-hitam perintah Fauzan langsung via manager, hiburan saja bukan affiliate, kerjakan/generate sekarang jangan menunggu approval/keputusan Fauzan. Heartbeat tiap tahap, upload+laporan maks 10 menit setelah MP4 jadi, macet/approval >10 menit wajib heartbeat+email manager. Detail di email [PERINTAH FAUZAN] task patung.",
+      "at": "2026-12-20T10:25:00+07:00",
+      "read": false
     }
   ]
 }
