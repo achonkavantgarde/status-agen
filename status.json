@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T11:47:35+07:00",
+  "updated_at": "2026-12-20T11:47:38+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "GAGAL",
-      "heartbeat_at": "2026-12-20T11:47:35+07:00",
+      "heartbeat_at": "2026-12-20T11:47:38+07:00",
       "note": "Patung affiliate: revisi showcase 1x terblokir safety 10:50 WIB, tidak ada MP4, tidak retry; laporan dilengkapi 11:33 WIB"
     },
     {
@@ -1057,7 +1057,7 @@
       "ref": "[PING PENGINGAT] TASK-20261220-patung-affiliate: generate revisi showcase mulai 10.48 WIB, heartbeat terakhir 10.47.53 WIB, ping 11.06 WIB belum dibalas, belum ada email/MP4 baru sampai cek 11.30 WIB. Balas status persis tahap/kendala/approval sistem menunggu/jam bangun; bila revisi juga terblokir safety berhenti jangan retry dan lapor. Perintah manager adalah perintah Fauzan. Heartbeat tiap tahap, upload+laporan maks 10 menit setelah MP4 jadi, laporan waktu+token. Detail di email ping pengingat manager.",
       "keterangan": "[PING PENGINGAT] TASK-20261220-patung-affiliate: generate revisi showcase mulai 10.48 WIB, heartbeat terakhir 10.47.53 WIB, ping 11.06 WIB belum dibalas, belum ada email/MP4 baru sampai cek 11.30 WIB. Balas status persis tahap/kendala/approval sistem menunggu/jam bangun; bila revisi juga terblokir safety berhenti jangan retry dan lapor. Perintah manager adalah perintah Fauzan. Heartbeat tiap tahap, upload+laporan maks 10 menit setelah MP4 jadi, laporan waktu+token. Detail di email ping pengingat manager.",
       "at": "2026-12-20T11:31:05+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261220-1146-batal-patung-affiliate-genia",
