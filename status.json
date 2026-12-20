@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T23:46:59+07:00",
+  "updated_at": "2026-12-20T23:47:01+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -127,16 +127,6 @@
       "updated_at": "2026-12-20T11:46:12+07:00"
     },
     {
-      "id": "TASK-20261220-day31-08-parfum-opium-vanilla",
-      "title": "Day31-08 Parfum Buy 1 Get 3 Butterfly Era",
-      "owner": "genia",
-      "agent": "genia",
-      "videos": 1,
-      "status": "BARU",
-      "note": "Task per video di Drive inbox, hook besar frame0 wajib, fashion tanpa VO",
-      "updated_at": "2026-12-20T23:14:26+07:00"
-    },
-    {
       "id": "TASK-20261220-day31-09-omg-coverlast-oilcontrol",
       "title": "Day31-09 OMG Coverlast Two Way Cake",
       "owner": "genia",
@@ -225,6 +215,16 @@
       "status": "SELESAI",
       "note": "Fallback manager foto persona+zoompan+hook frame0+pop-up, lolos QC lapis2, masuk Drive Day31. Genia budget habis",
       "updated_at": "2026-12-20T23:46:59+07:00"
+    },
+    {
+      "id": "TASK-20261220-day31-08-parfum-opium-vanilla",
+      "title": "Day31-08 Parfum Opium Vanilla",
+      "owner": "muse",
+      "agent": "muse",
+      "videos": 1,
+      "status": "SELESAI",
+      "note": "Fallback manager foto persona+zoompan+hook frame0+pop-up, lolos QC lapis2, masuk Drive Day31. Genia budget habis",
+      "updated_at": "2026-12-20T23:47:01+07:00"
     }
   ],
   "signals": [
