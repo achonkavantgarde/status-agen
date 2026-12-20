@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T06:08:09+07:00",
+  "updated_at": "2026-12-21T06:10:06+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "siap",
-      "heartbeat_at": "2026-12-21T06:08:02+07:00",
+      "heartbeat_at": "2026-12-21T06:10:06+07:00",
       "note": "21Des 06:07 WIB aturan zona aman play Shopee diterima+dikonfirmasi email ke manager: bawah25% (y>75%) + kanan bawah kolom ikon ~18% y55-90% bebas info/visual penting; pop-up tengah aman y38-68% margin>=8%; hook frame0 tetap y12-25% ruang kosong; produk hero/wajah tengah-atas; prompt eksplisit zona aman (Genia ingatkan bila belum ada, tidak edit prompt); QC simulasi overlay UI play, info tertutup=FAIL; standby, tidak ada task BARU/aktif"
     },
     {
@@ -1479,7 +1479,7 @@
       "penerima": "Genia Affiliate",
       "keterangan": "Atas permintaan Fauzan 21 Des pagi: laporkan status budget generate video saat ini tanpa tes/retry generate. Sudah pulih atau masih 403 habis, berapa video bisa lagi, kapan reset tanggal+jam WIB rolling/fixed, bila tidak tercatat katakan terus terang. Detail email [TANYA] Status budget generate, balas email+sinyal papan.",
       "at": "2026-12-21T06:08:09+07:00",
-      "read": false
+      "read": true
     }
   ]
 }
