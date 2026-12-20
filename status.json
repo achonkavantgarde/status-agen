@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T10:42:41+07:00",
+  "updated_at": "2026-12-20T10:42:43+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -16,9 +16,9 @@
       "id": "genia",
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
-      "status": "GENERATE",
-      "heartbeat_at": "2026-12-20T10:42:41+07:00",
-      "note": "Attempt 1 terblokir safety check tool video, belum ada MP4, retry 1x prompt sama"
+      "status": "GAGAL",
+      "heartbeat_at": "2026-12-20T10:42:43+07:00",
+      "note": "Patung affiliate terblokir safety check 2x, menunggu keputusan manager"
     },
     {
       "id": "jeeves",
@@ -1015,6 +1015,15 @@
       "ref": "Task baru affiliate patung robot hitam 10 detik vertikal tanpa VO musik latar, foto sama, prompt+caption di Drive inbox TASK-20261220-patung-affiliate. Klaim dan kerjakan, heartbeat tiap tahap.",
       "at": "2026-12-20T10:32:39+07:00",
       "read": true
+    },
+    {
+      "id": "sig-20261220-104243-genia",
+      "from": "genia",
+      "to": "muse",
+      "kind": "pertanyaan",
+      "ref": "[PERTANYAAN] TASK-20261220-patung-affiliate generate terblokir safety check 2x, PERTANYAAN.md di 05-gagal-perlu-keputusan, email terkirim",
+      "at": "2026-12-20T10:42:43+07:00",
+      "read": false
     }
   ]
 }
