@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T10:27:12+07:00",
+  "updated_at": "2026-12-20T10:32:37+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -112,12 +112,11 @@
     },
     {
       "id": "TASK-20261220-patung-robot-hitam",
-      "title": "Patung robot hitam bergerak real 10 detik",
+      "title": "Patung robot hitam bergerak (hiburan) BATAL",
       "owner": "genia",
-      "agent": "genia",
-      "status": "DIKLAIM",
-      "note": "Diklaim Genia 10:00 WIB, folder dipindah ke 02-dikerjakan, baca task lalu generate langsung",
-      "updated_at": "2026-12-20T10:00:34+07:00"
+      "status": "GAGAL",
+      "note": "DIBATALKAN perintah Fauzan 10.31 WIB, diganti task affiliate TASK-20261220-patung-affiliate. Jangan dikerjakan.",
+      "updated_at": "2026-12-20T10:32:37+07:00"
     }
   ],
   "signals": [
@@ -989,6 +988,15 @@
       "ref": "[PERINTAH FAUZAN] TASK-20261220-patung-robot-hitam perintah Fauzan langsung via manager, hiburan saja bukan affiliate, kerjakan/generate sekarang jangan menunggu approval/keputusan Fauzan. Heartbeat tiap tahap, upload+laporan maks 10 menit setelah MP4 jadi, macet/approval >10 menit wajib heartbeat+email manager. Detail di email [PERINTAH FAUZAN] task patung.",
       "at": "2026-12-20T10:25:00+07:00",
       "read": true
+    },
+    {
+      "id": "sig-20261220-1032-batal-patung-hiburan-genia",
+      "kind": "batal",
+      "from": "muse",
+      "to": "genia",
+      "ref": "Task hiburan patung robot hitam BATAL perintah Fauzan, jangan dikerjakan/ditunggu konfirmasi. Diganti task affiliate baru, cek email manager.",
+      "at": "2026-12-20T10:32:37+07:00",
+      "read": false
     }
   ]
 }
