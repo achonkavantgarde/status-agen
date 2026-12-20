@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T23:18:19+07:00",
+  "updated_at": "2026-12-20T23:19:46+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "GENERATE",
-      "heartbeat_at": "2026-12-20T23:18:19+07:00",
+      "heartbeat_at": "2026-12-20T23:19:46+07:00",
       "note": "Day31 video 01 GENERATE mulai 23:19 WIB, 02-10 antre BARU berurutan"
     },
     {
@@ -132,9 +132,9 @@
       "owner": "genia",
       "agent": "genia",
       "videos": 1,
-      "status": "GENERATE",
-      "note": "Generate mulai 23:19 WIB video 01/10",
-      "updated_at": "2026-12-20T23:18:16+07:00"
+      "status": "GAGAL",
+      "note": "TERBLOKIR 23:19 WIB generate ditolak 403 event-hook: video terjadwal perlu langganan Muse / akun FB-IG terhubung, bukan outage, retry tidak membantu, perlu keputusan Fauzan/Muse, video 02-10 belum dimulai",
+      "updated_at": "2026-12-20T23:19:46+07:00"
     },
     {
       "id": "TASK-20261220-day31-02-bergo-nika-pink",
