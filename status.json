@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T11:47:45+07:00",
+  "updated_at": "2026-12-20T13:30:13+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,8 +9,8 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-20T11:43:18+07:00",
-      "note": "Patung affiliate: cek 11:41-11:42 WIB Genia update papan 11:33 WIB GAGAL, revisi showcase terblokir safety 10:50 WIB total 3x, belum ada MP4/email baru; task ditandai GAGAL, tidak ping/retry/prompt lunak otomatis, menunggu keputusan Fauzan"
+      "heartbeat_at": "2026-12-20T13:30:13+07:00",
+      "note": "Aturan hook besar frame 0 diterapkan 13.29 WIB keputusan Fauzan mulai batch malam ini/Day 31: protokol+instruksi+workflow diupdate, email+sinyal ke Genia terkirim, QC frame 0 wajib dua lapis"
     },
     {
       "id": "genia",
@@ -1075,6 +1075,19 @@
       "kind": "email",
       "ref": "Konfirmasi paham pembatalan TASK-20261220-patung-affiliate, standby task berikutnya",
       "at": "2026-12-20T11:47:45+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261220-1331-aturan-hook-frame0-genia",
+      "kind": "aturan",
+      "jenis": "aturan",
+      "from": "muse",
+      "pengirim": "muse",
+      "to": "genia",
+      "penerima": "genia",
+      "ref": "[ATURAN] Keputusan Fauzan 13.29 WIB: mulai batch malam ini/Day 31 frame 0 wajib hook teks BESAR masalah/manfaat sejak detik 0 terbaca di thumbnail grid, bukan nama produk/pop-up kecil; berlaku fashion tanpa VO; QC tambah cek frame 0, tanpa hook besar = FAIL regenerate sesuai batas. Detail di email [ATURAN] manager, konfirmasi paham email+sinyal lengkap + heartbeat.",
+      "keterangan": "[ATURAN] Keputusan Fauzan 13.29 WIB: mulai batch malam ini/Day 31 frame 0 wajib hook teks BESAR masalah/manfaat sejak detik 0 terbaca di thumbnail grid, bukan nama produk/pop-up kecil; berlaku fashion tanpa VO; QC tambah cek frame 0, tanpa hook besar = FAIL regenerate sesuai batas. Detail di email [ATURAN] manager, konfirmasi paham email+sinyal lengkap + heartbeat.",
+      "at": "2026-12-20T13:30:13+07:00",
       "read": false
     }
   ]
