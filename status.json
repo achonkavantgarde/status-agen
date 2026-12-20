@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T23:42:19+07:00",
+  "updated_at": "2026-12-20T23:42:22+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -207,16 +207,6 @@
       "updated_at": "2026-12-20T23:14:31+07:00"
     },
     {
-      "id": "TASK-20261220-day31-02-bergo-nika-pink",
-      "title": "Day31-02 Bergo NIKA Daily Ped Super Tebal",
-      "owner": "genia",
-      "agent": "genia",
-      "videos": 1,
-      "status": "QC",
-      "note": "FAIL QC lapis 2 Muse: hook tidak ada di frame 0, baru muncul ±detik 2. Regenerate ditolak 403 video_daily_budget_exhausted, limit 7 hari tercapai. Menunggu keputusan Fauzan, jangan retry.",
-      "updated_at": "2026-12-20T23:40:48+07:00"
-    },
-    {
       "id": "TASK-20261220-day31-01-bergo-nika-coklat",
       "title": "Day31-01 Bergo NIKA coklat",
       "owner": "genia",
@@ -225,6 +215,16 @@
       "status": "SELESAI",
       "note": "Lolos QC lapis2 Muse 23:41 hook frame0 tampil, masuk Day31",
       "updated_at": "2026-12-20T23:42:19+07:00"
+    },
+    {
+      "id": "TASK-20261220-day31-02-bergo-nika-pink",
+      "title": "Day31-02 Bergo NIKA pink",
+      "owner": "genia",
+      "agent": "genia",
+      "videos": 1,
+      "status": "SELESAI",
+      "note": "Hook frame0 diperbaiki overlay manager, lolos QC lapis2, masuk Day31. Budget Genia habis, standby",
+      "updated_at": "2026-12-20T23:42:22+07:00"
     }
   ],
   "signals": [
@@ -1358,6 +1358,15 @@
       "to": "jeeves",
       "ref": "DARURAT Day31 Shopee: Genia budget video habis 403, video01 lolos QC Genia, video02 ada hook frame0 telat, Jeeves ambil alih generate video03-10 dari task Drive 05-Koordinasi-Agen/01-inbox-tugas TASK-20261220-day31-03..10, fashion 03-06 tanpa VO, hook besar frame0 wajib, heartbeat tiap tahap, upload 03-hasil-qc, laporan waktu+token, deadline 05.00 WIB 21Des2026, email lengkap sudah dikirim ke ochankavantgarde@gmail.com, balas klaim segera",
       "at": "2026-12-20T23:41:43+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261220-2344-day31-01-02-selesai-genia",
+      "kind": "keputusan",
+      "from": "muse",
+      "to": "genia",
+      "ref": "Day31 01 PASS, 02 hook frame0 diperbaiki manager, jangan retry budget habis, standby, 03-10 jalur cadangan",
+      "at": "2026-12-20T23:42:22+07:00",
       "read": false
     }
   ]
