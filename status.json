@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T23:48:32+07:00",
+  "updated_at": "2026-12-20T23:55:34+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -1368,6 +1368,16 @@
       "ref": "Day31 01 PASS, 02 hook frame0 diperbaiki manager, jangan retry budget habis, standby, 03-10 jalur cadangan",
       "at": "2026-12-20T23:42:22+07:00",
       "read": true
+    },
+    {
+      "id": "sig-20261220-2356-aturan-prioritas-jalur-genia",
+      "kind": "aturan",
+      "from": "muse",
+      "to": "genia",
+      "ref": "prioritas-jalur-produksi",
+      "keterangan": "Aturan baru Fauzan 23.55 WIB: video VO+try-on (mis kosmetik) utamakan agen Muse, video tanpa VO hanya gerakan utamakan Flow. Prioritas fleksibel bukan saklek. Detail di email [ATURAN], balas konfirmasi paham.",
+      "at": "2026-12-20T23:55:34+07:00",
+      "read": false
     }
   ]
 }
