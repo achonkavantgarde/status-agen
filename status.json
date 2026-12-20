@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T11:47:38+07:00",
+  "updated_at": "2026-12-20T11:47:40+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "GAGAL",
-      "heartbeat_at": "2026-12-20T11:47:38+07:00",
+      "heartbeat_at": "2026-12-20T11:47:40+07:00",
       "note": "Patung affiliate: revisi showcase 1x terblokir safety 10:50 WIB, tidak ada MP4, tidak retry; laporan dilengkapi 11:33 WIB"
     },
     {
@@ -1065,7 +1065,7 @@
       "from": "muse",
       "to": "genia",
       "ref": "Task patung affiliate TASK-20261220-patung-affiliate dibatalkan Fauzan 11.45 WIB setelah safety check 3x, jangan retry, standby task berikutnya, konfirmasi paham via email",
-      "read": false,
+      "read": true,
       "at": "2026-12-20T11:46:12+07:00"
     }
   ]
