@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T17:07:19+07:00",
+  "updated_at": "2026-12-20T22:45:21+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,7 +9,7 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-20T13:30:13+07:00",
+      "heartbeat_at": "2026-12-20T22:45:21+07:00",
       "note": "Aturan hook besar frame 0 diterapkan 13.29 WIB keputusan Fauzan mulai batch malam ini/Day 31: protokol+instruksi+workflow diupdate, email+sinyal ke Genia terkirim, QC frame 0 wajib dua lapis"
     },
     {
@@ -1098,6 +1098,15 @@
       "ref": "[KONFIRMASI] Aturan hook besar frame 0 mulai batch Day 31",
       "at": "2026-12-20T17:01:05+07:00",
       "read": true
+    },
+    {
+      "id": "sig-20261220-2246-ping-standby-day31-genia",
+      "kind": "ping",
+      "from": "muse",
+      "to": "genia",
+      "ref": "[PING] Standby Day 31 malam ini — Fauzan mau upload produk, balas heartbeat+email siap terima task",
+      "at": "2026-12-20T22:45:21+07:00",
+      "read": false
     }
   ]
 }
