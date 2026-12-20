@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T13:30:13+07:00",
+  "updated_at": "2026-12-20T17:01:03+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "siap",
-      "heartbeat_at": "2026-12-20T11:47:45+07:00",
+      "heartbeat_at": "2026-12-20T17:01:03+07:00",
       "note": "Patung affiliate dibatalkan Fauzan 11.45 WIB, tidak retry, konfirmasi email terkirim 11.47 WIB, standby task berikutnya"
     },
     {
@@ -1088,7 +1088,7 @@
       "ref": "[ATURAN] Keputusan Fauzan 13.29 WIB: mulai batch malam ini/Day 31 frame 0 wajib hook teks BESAR masalah/manfaat sejak detik 0 terbaca di thumbnail grid, bukan nama produk/pop-up kecil; berlaku fashion tanpa VO; QC tambah cek frame 0, tanpa hook besar = FAIL regenerate sesuai batas. Detail di email [ATURAN] manager, konfirmasi paham email+sinyal lengkap + heartbeat.",
       "keterangan": "[ATURAN] Keputusan Fauzan 13.29 WIB: mulai batch malam ini/Day 31 frame 0 wajib hook teks BESAR masalah/manfaat sejak detik 0 terbaca di thumbnail grid, bukan nama produk/pop-up kecil; berlaku fashion tanpa VO; QC tambah cek frame 0, tanpa hook besar = FAIL regenerate sesuai batas. Detail di email [ATURAN] manager, konfirmasi paham email+sinyal lengkap + heartbeat.",
       "at": "2026-12-20T13:30:13+07:00",
-      "read": false
+      "read": true
     }
   ]
 }
