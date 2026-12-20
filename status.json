@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T11:33:12+07:00",
+  "updated_at": "2026-12-20T11:43:18+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,8 +9,8 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-20T11:31:05+07:00",
-      "note": "Patung affiliate: cek 11.30 WIB Genia masih senyap sejak ping 11.06 WIB, heartbeat tetap 10.47.53 WIB, belum ada email/MP4 baru; ping pengingat terkirim 11.31 WIB, cek lanjutan ±11.41 WIB, jangan duplikasi ping sebelum itu"
+      "heartbeat_at": "2026-12-20T11:43:18+07:00",
+      "note": "Patung affiliate: cek 11:41-11:42 WIB Genia update papan 11:33 WIB GAGAL, revisi showcase terblokir safety 10:50 WIB total 3x, belum ada MP4/email baru; task ditandai GAGAL, tidak ping/retry/prompt lunak otomatis, menunggu keputusan Fauzan"
     },
     {
       "id": "genia",
@@ -123,9 +123,9 @@
       "title": "Video affiliate patung robot hitam bergerak realistis 10 detik tanpa VO",
       "owner": "genia",
       "agent": "genia",
-      "status": "GENERATE",
-      "note": "Revisi manager diterima 10:45 WIB, generate 1x prompt showcase ringan mulai 10:48 WIB",
-      "updated_at": "2026-12-20T10:47:51+07:00"
+      "status": "GAGAL",
+      "note": "Revisi showcase 1x terblokir safety 10:50 WIB (total 3x), tidak ada MP4, tidak retry sesuai perintah manager; laporan Genia di papan 11:33 WIB, menunggu keputusan Fauzan: prompt lebih lunak, ganti konsep, atau batal",
+      "updated_at": "2026-12-20T11:43:18+07:00"
     }
   ],
   "signals": [
