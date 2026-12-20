@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T23:41:43+07:00",
+  "updated_at": "2026-12-20T23:42:19+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,7 +9,7 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-20T23:41:43+07:00",
+      "heartbeat_at": "2026-12-20T23:42:19+07:00",
       "note": "QC Day31: 01 lolos SELESAI, 02 FAIL frame0 + budget Genia habis (403), 03-10 tertahan menunggu keputusan Fauzan 23.42 WIB"
     },
     {
@@ -207,16 +207,6 @@
       "updated_at": "2026-12-20T23:14:31+07:00"
     },
     {
-      "id": "TASK-20261220-day31-01-bergo-nika-coklat",
-      "title": "Day31-01 Bergo NIKA Daily Ped Super Tebal",
-      "owner": "genia",
-      "agent": "genia",
-      "videos": 1,
-      "status": "SELESAI",
-      "note": "Lolos QC lapis 2 Muse 23.40 WIB: hook frame 0 PED BERGO ANTI MELEYOT tampil penuh, 720x1280 10 detik audio ada, masuk Day 31",
-      "updated_at": "2026-12-20T23:40:45+07:00"
-    },
-    {
       "id": "TASK-20261220-day31-02-bergo-nika-pink",
       "title": "Day31-02 Bergo NIKA Daily Ped Super Tebal",
       "owner": "genia",
@@ -225,6 +215,16 @@
       "status": "QC",
       "note": "FAIL QC lapis 2 Muse: hook tidak ada di frame 0, baru muncul ±detik 2. Regenerate ditolak 403 video_daily_budget_exhausted, limit 7 hari tercapai. Menunggu keputusan Fauzan, jangan retry.",
       "updated_at": "2026-12-20T23:40:48+07:00"
+    },
+    {
+      "id": "TASK-20261220-day31-01-bergo-nika-coklat",
+      "title": "Day31-01 Bergo NIKA coklat",
+      "owner": "genia",
+      "agent": "genia",
+      "videos": 1,
+      "status": "SELESAI",
+      "note": "Lolos QC lapis2 Muse 23:41 hook frame0 tampil, masuk Day31",
+      "updated_at": "2026-12-20T23:42:19+07:00"
     }
   ],
   "signals": [
