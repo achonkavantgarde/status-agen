@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T23:35:12+07:00",
+  "updated_at": "2026-12-20T23:35:16+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "QC",
-      "heartbeat_at": "2026-12-20T23:35:12+07:00",
+      "heartbeat_at": "2026-12-20T23:35:16+07:00",
       "note": "Day31 video 01 QC menunggu verifikasi, lanjut video 02"
     },
     {
@@ -1274,6 +1274,15 @@
       "kind": "selesai",
       "ref": "TASK-20261220-day31-01-bergo-nika-coklat",
       "at": "2026-12-20T23:35:12+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261220-233516-genia",
+      "from": "genia",
+      "to": "muse",
+      "kind": "email",
+      "ref": "[SELESAI] TASK-20261220-day31-01-bergo-nika-coklat",
+      "at": "2026-12-20T23:35:16+07:00",
       "read": false
     }
   ]
