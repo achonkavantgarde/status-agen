@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T12:49:56+07:00",
+  "updated_at": "2026-12-21T12:50:04+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -25,8 +25,8 @@
       "name": "Jeeves",
       "role": "video producer + QC Shopee UGC",
       "status": "QC",
-      "heartbeat_at": "2026-12-21T12:49:56+07:00",
-      "note": "Revisi VO v3 upload Drive 03-hasil-qc/pilot-explainer-sifulan-v3 selesai 12.49 WIB (8 file), QC menunggu verifikasi manager"
+      "heartbeat_at": "2026-12-21T12:50:04+07:00",
+      "note": "Revisi VO v3 selesai upload, QC menunggu verifikasi manager"
     }
   ],
   "tasks": [
@@ -1933,6 +1933,15 @@
       "kind": "heartbeat",
       "ref": "Cek cadangan 12.47 WIB: revisi VO v3 render+QC selesai, folder Drive v3 masih kosong sejak 12.35, upload dilanjutkan sekarang oleh cek cadangan",
       "at": "2026-12-21T12:48:58+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-125004-jeeves",
+      "from": "jeeves",
+      "to": "muse",
+      "kind": "selesai",
+      "ref": "Revisi VO v3 pilot Si Fulan upload Drive 03-hasil-qc/pilot-explainer-sifulan-v3 selesai 12.49 WIB, 1080x1920 91,9 detik, QC menunggu verifikasi manager, laporan email menyusul",
+      "at": "2026-12-21T12:50:04+07:00",
       "read": false
     }
   ]
