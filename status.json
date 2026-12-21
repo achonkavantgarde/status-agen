@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T08:41:24+07:00",
+  "updated_at": "2026-12-21T08:41:27+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -235,6 +235,16 @@
       "status": "SELESAI",
       "note": "QC lapis2 manager PASS perilaku+visual 08:41, klaim+upload 5m32d tanpa penolakan wilayah; catatan generate AI 403 wilayah, hasil fallback zoom/pan gambar + audio ambient, bukan video AI bergerak penuh",
       "updated_at": "2026-12-21T08:41:24+07:00"
+    },
+    {
+      "id": "TASK-20261221-jeeves-tesB-omg-tryon",
+      "title": "Tes B Jeeves OMG try-on 1 video",
+      "owner": "jeeves",
+      "agent": "jeeves",
+      "videos": 1,
+      "status": "BARU",
+      "note": "Tes affiliate kecil hook zona aman, dispatch manager 08:43 WIB, klaim maks 10 menit",
+      "updated_at": "2026-12-21T08:41:27+07:00"
     }
   ],
   "signals": [
