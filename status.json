@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T19:36:48+07:00",
+  "updated_at": "2026-12-21T19:36:57+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -297,14 +297,6 @@
       "updated_at": "2026-12-21T17:57:17+07:00"
     },
     {
-      "id": "TASK-20261221-jeeves-litfin-03",
-      "title": "Literasi finansial 03 - Paylater jebakan",
-      "agent": "jeeves",
-      "status": "QC",
-      "note": "Litfin 03 upload lengkap Drive 03-hasil-qc, QC menunggu verifikasi manager",
-      "updated_at": "2026-12-21T19:33:45+07:00"
-    },
-    {
       "id": "TASK-20261221-jeeves-litfin-04",
       "title": "Literasi finansial 04 - Aturan 50/30/20",
       "agent": "jeeves",
@@ -375,6 +367,14 @@
       "status": "SELESAI",
       "note": "QC lapis 2 manager PASS 19.37 WIB: MP4 1080x1920 80,9 dtk, grid frame teks utama utuh, F0 median 109,4 Hz, audio mean -16,5/max -0,8 dB. Tidak publish/jadwal, menunggu batch lengkap.",
       "updated_at": "2026-12-21T19:36:48+07:00"
+    },
+    {
+      "id": "TASK-20261221-jeeves-litfin-03",
+      "title": "Literasi finansial 03 - Paylater jebakan",
+      "agent": "jeeves",
+      "status": "SELESAI",
+      "note": "QC lapis 2 manager PASS 19.37 WIB: MP4 1080x1920 84,9 dtk, grid frame teks utama utuh, F0 median 109,3 Hz, audio mean -17,4/max -0,2 dB. Tidak publish/jadwal, menunggu batch lengkap.",
+      "updated_at": "2026-12-21T19:36:57+07:00"
     }
   ],
   "signals": [
@@ -2512,6 +2512,15 @@
       "to": "jeeves",
       "ref": "Litfin 02 QC lapis 2 PASS, SELESAI, tidak publish/jadwal",
       "at": "2026-12-21T19:36:48+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-1937-qc-litfin03-selesai-jeeves",
+      "kind": "selesai",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "Litfin 03 QC lapis 2 PASS, SELESAI, tidak publish/jadwal",
+      "at": "2026-12-21T19:36:57+07:00",
       "read": false
     }
   ]
