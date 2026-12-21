@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T19:55:21+07:00",
+  "updated_at": "2026-12-21T19:55:24+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -297,14 +297,6 @@
       "updated_at": "2026-12-21T17:57:17+07:00"
     },
     {
-      "id": "TASK-20261221-jeeves-litfin-05",
-      "title": "Literasi finansial 05 - Satu income rapuh",
-      "agent": "jeeves",
-      "status": "QC",
-      "note": "Litfin 05 upload lengkap Drive 03-hasil-qc, QC menunggu verifikasi manager",
-      "updated_at": "2026-12-21T19:42:20+07:00"
-    },
-    {
       "id": "TASK-20261221-jeeves-litfin-06",
       "title": "Literasi finansial 06 - Asuransi bukan investasi",
       "agent": "jeeves",
@@ -375,6 +367,14 @@
       "status": "SELESAI",
       "note": "QC lapis 2 manager PASS: MP4 asli 1080x1920 78,9 dtk, contact sheet headline/subtitle/teks utuh, audio AAC ada, F0 laporan Jeeves 107,7 Hz. Tidak publish/jadwal, menunggu batch lengkap.",
       "updated_at": "2026-12-21T19:55:21+07:00"
+    },
+    {
+      "id": "TASK-20261221-jeeves-litfin-05",
+      "title": "Literasi finansial 05 - Satu income rapuh",
+      "agent": "jeeves",
+      "status": "SELESAI",
+      "note": "QC lapis 2 manager PASS: MP4 asli 1080x1920 79,0 dtk, contact sheet headline/subtitle/teks utuh, audio AAC ada, F0 laporan Jeeves 108,2 Hz. Tidak publish/jadwal, menunggu batch lengkap.",
+      "updated_at": "2026-12-21T19:55:24+07:00"
     }
   ],
   "signals": [
