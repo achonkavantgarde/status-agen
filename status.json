@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T13:32:38+07:00",
+  "updated_at": "2026-12-21T13:34:56+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -25,8 +25,8 @@
       "name": "Jeeves",
       "role": "video producer + QC Shopee UGC",
       "status": "QC",
-      "heartbeat_at": "2026-12-21T13:32:38+07:00",
-      "note": "Revisi VO v5 diklaim Jeeves, target median F0 90-140Hz bukti ukur wajib, mulai uji suara rendah"
+      "heartbeat_at": "2026-12-21T13:34:56+07:00",
+      "note": "Revisi VO v5: akar cempreng ketemu, raw TTS 24000Hz tapi script lama asetrate 44100 jadi pitch naik 1,84x; raw voice Sample1 terukur median 108,5Hz. Generate ulang v5 pitch benar target 90-140Hz"
     }
   ],
   "tasks": [
@@ -270,9 +270,9 @@
       "id": "TASK-20261221-jeeves-pilot-explainer-sifulan",
       "title": "Pilot explainer Si Fulan - revisi VO v5 ulangi sampai rendah Sample 1",
       "agent": "jeeves",
-      "status": "DIKLAIM",
-      "note": "Revisi VO v5 diklaim Jeeves, target median F0 90-140Hz bukti ukur wajib, mulai uji suara rendah",
-      "updated_at": "2026-12-21T13:32:38+07:00"
+      "status": "GENERATE",
+      "note": "Revisi VO v5: akar cempreng ketemu, raw TTS 24000Hz tapi script lama asetrate 44100 jadi pitch naik 1,84x; raw voice Sample1 terukur median 108,5Hz. Generate ulang v5 pitch benar target 90-140Hz",
+      "updated_at": "2026-12-21T13:34:56+07:00"
     }
   ],
   "signals": [
