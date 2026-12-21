@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T14:58:07+07:00",
+  "updated_at": "2026-12-21T15:02:50+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,7 +9,7 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-21T13:31:32+07:00",
+      "heartbeat_at": "2026-12-21T15:02:50+07:00",
       "note": "QC Day31: 01 lolos SELESAI, 02 FAIL frame0 + budget Genia habis (403), 03-10 tertahan menunggu keputusan Fauzan 23.42 WIB"
     },
     {
