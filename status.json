@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T16:42:41+07:00",
+  "updated_at": "2026-12-21T17:50:09+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,7 +9,7 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-21T16:37:29+07:00",
+      "heartbeat_at": "2026-12-21T17:50:09+07:00",
       "note": "QC Day31: 01 lolos SELESAI, 02 FAIL frame0 + budget Genia habis (403), 03-10 tertahan menunggu keputusan Fauzan 23.42 WIB"
     },
     {
@@ -288,13 +288,13 @@
     },
     {
       "id": "TASK-20261221-jeeves-tes-dana-darurat-investasi",
-      "title": "Tes explainer baru - Kenapa dana darurat lebih penting dari investasi",
+      "title": "Tes dana darurat vs investasi - revisi layout teks v2",
       "owner": "jeeves",
       "agent": "jeeves",
       "videos": 1,
-      "status": "QC",
-      "note": "QC menunggu verifikasi manager: render ulang selesai 16.40 WIB, QC sendiri lolos, upload Drive 03-hasil-qc/tes-dana-darurat-investasi selesai 16.42 WIB",
-      "updated_at": "2026-12-21T16:42:38+07:00"
+      "status": "BARU",
+      "note": "Revisi layout teks v2 dikirim manager: headline terpotong atas, EMBER tertutup, DOMPET HARIAN terpotong kiri, kotak 3 JT tertutup tokoh. Narasi/VO/visual/animasi dipertahankan. Hasil ke Drive 03-hasil-qc/tes-dana-darurat-investasi-v2, QC menunggu verifikasi manager, tidak publish/jadwal.",
+      "updated_at": "2026-12-21T17:50:09+07:00"
     }
   ],
   "signals": [
@@ -2315,6 +2315,15 @@
       "kind": "qc",
       "ref": "TASK-20261221-jeeves-tes-dana-darurat-investasi: QC menunggu verifikasi manager. Render terputus sudah di-render ulang selesai 16.40 WIB, MP4 1080x1920 83,5 dtk QC sendiri lolos (F0 median 109 Hz, gerak 6 babak terukur), upload Drive 03-hasil-qc/tes-dana-darurat-investasi selesai 16.42 WIB. Tidak publish/jadwal.",
       "at": "2026-12-21T16:42:41+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-1751-revisi-layout-teks-dana-darurat-jeeves",
+      "kind": "revisi",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "TASK-20261221-jeeves-tes-dana-darurat-investasi revisi layout teks v2: headline margin aman, EMBER utuh, DOMPET HARIAN tidak terpotong, kotak 3 JT x 3-6 BULAN = 9-18 JT utuh, sapu semua teks tertutup/terpotong; narasi/VO/visual/animasi dipertahankan; hasil Drive 03-hasil-qc/tes-dana-darurat-investasi-v2, status akhir QC menunggu verifikasi manager, tidak publish/jadwal",
+      "at": "2026-12-21T17:50:09+07:00",
       "read": false
     }
   ]
