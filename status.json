@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T11:08:59+07:00",
+  "updated_at": "2026-12-21T11:09:06+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -24,9 +24,9 @@
       "id": "jeeves",
       "name": "Jeeves",
       "role": "video producer + QC Shopee UGC",
-      "status": "diklaim",
-      "heartbeat_at": "2026-12-21T11:08:59+07:00",
-      "note": "TASK-20261221-jeeves-training-revisi-ep8v2 claimed, waiting for Fauzan confirmation before production; TASK-20261221-jeeves-pilot-explainer-sifulan queued after v2"
+      "status": "siap",
+      "heartbeat_at": "2026-12-21T11:09:06+07:00",
+      "note": "V2 upload Drive 03-hasil-qc/tes-jeeves-kampung-ep8-v2, QC menunggu verifikasi manager"
     }
   ],
   "tasks": [
@@ -252,9 +252,9 @@
       "owner": "jeeves",
       "agent": "jeeves",
       "videos": 1,
-      "status": "GENERATE",
-      "note": "Benchmark dipelajari, mulai render v2 visual naik kelas",
-      "updated_at": "2026-12-21T11:02:35+07:00"
+      "status": "QC",
+      "note": "V2 upload Drive 03-hasil-qc/tes-jeeves-kampung-ep8-v2, QC menunggu verifikasi manager",
+      "updated_at": "2026-12-21T11:09:06+07:00"
     },
     {
       "id": "TASK-20261221-jeeves-pilot-explainer-sifulan",
