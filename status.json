@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T08:41:27+07:00",
+  "updated_at": "2026-12-21T08:54:07+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -1545,6 +1545,15 @@
       "to": "jeeves",
       "ref": "TASK-20261221-jeeves-tesB-omg-tryon Tes B affiliate 1 video OMG try-on hook frame0 zona aman, task+referensi di Drive inbox, heartbeat tiap tahap, upload 03-hasil-qc, lapor waktu+token",
       "at": "2026-12-21T08:41:24+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-0855-board-jeeves",
+      "kind": "ATURAN",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "Akses board Jeeves disiapkan manager: kartu agen jeeves sudah ada, prompt setup aman siap ditempel Fauzan ke chat Jeeves, token hanya via halaman aman Secure Vault jangan pernah lewat chat, heartbeat pertama Jeeves ditunggu sebagai bukti terhubung",
+      "at": "2026-12-21T08:54:07+07:00",
       "read": false
     }
   ]
