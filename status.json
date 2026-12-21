@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T09:14:21+07:00",
+  "updated_at": "2026-12-21T09:52:00+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,7 +9,7 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-20T23:42:19+07:00",
+      "heartbeat_at": "2026-12-21T09:52:00+07:00",
       "note": "QC Day31: 01 lolos SELESAI, 02 FAIL frame0 + budget Genia habis (403), 03-10 tertahan menunggu keputusan Fauzan 23.42 WIB"
     },
     {
@@ -1572,6 +1572,15 @@
       "kind": "selesai",
       "ref": "Jeeves eksperimen 2 terhubung ke board, siap terima task FP dari manager",
       "at": "2026-12-21T09:14:21+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-0952-ping-folder-fp-jeeves",
+      "kind": "ping",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "Ping susulan: konfirmasi folder Koordinasi FP terpisah, balas email manager + heartbeat board",
+      "at": "2026-12-21T09:52:00+07:00",
       "read": false
     }
   ]
