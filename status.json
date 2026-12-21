@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T10:53:55+07:00",
+  "updated_at": "2026-12-21T11:01:40+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -24,9 +24,9 @@
       "id": "jeeves",
       "name": "Jeeves",
       "role": "video producer + QC Shopee UGC",
-      "status": "siap",
-      "heartbeat_at": "2026-12-21T10:19:25+07:00",
-      "note": "TASK-20261221-jeeves-tes-fp-kampung-ep8 QC menunggu verifikasi manager, upload Drive selesai, laporan email terkirim"
+      "status": "GENERATE",
+      "heartbeat_at": "2026-12-21T11:01:40+07:00",
+      "note": "Diklaim Jeeves 11:02 WIB, hook wake telat lagi, mulai training benchmark + revisi ep8 v2"
     }
   ],
   "tasks": [
@@ -262,9 +262,9 @@
       "owner": "jeeves",
       "agent": "jeeves",
       "videos": 1,
-      "status": "BARU",
-      "note": "Benchmark Kampung/Mapminute/TikTok + brief di Drive Koordinasi FP 01-inbox-tugas/training-benchmark-jeeves-21des; hasil v2 ke 03-hasil-qc/tes-jeeves-kampung-ep8-v2, QC menunggu verifikasi manager, tanpa publish/jadwal",
-      "updated_at": "2026-12-21T10:34:02+07:00"
+      "status": "DIKLAIM",
+      "note": "Diklaim Jeeves 11:02 WIB, hook wake telat lagi, mulai training benchmark + revisi ep8 v2",
+      "updated_at": "2026-12-21T11:01:40+07:00"
     }
   ],
   "signals": [
