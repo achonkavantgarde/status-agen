@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T13:18:09+07:00",
+  "updated_at": "2026-12-21T13:18:36+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -25,7 +25,7 @@
       "name": "Jeeves",
       "role": "video producer + QC Shopee UGC",
       "status": "QC",
-      "heartbeat_at": "2026-12-21T12:50:04+07:00",
+      "heartbeat_at": "2026-12-21T13:18:36+07:00",
       "note": "Revisi VO v3 selesai upload, QC menunggu verifikasi manager"
     }
   ],
@@ -1951,7 +1951,7 @@
       "to": "jeeves",
       "ref": "Revisi VO v4 pilot Si Fulan: Fauzan menilai narasi+intonasi v3 bagus tapi nada cempreng, pakai profil audio Sample 1 rendah/dalam voice ID avocado_v2:vd2_r8_rep1k_0363_v068_28k_g5k (sample terlampir email sebagai acuan dengar, jangan pakai ulang audio sample/benchmark), visual+narasi+intonasi dipertahankan, hasil Drive 03-hasil-qc/pilot-explainer-sifulan-v4, klaim+heartbeat, anti-macet 10 menit",
       "at": "2026-12-21T13:18:09+07:00",
-      "read": false
+      "read": true
     }
   ]
 }
