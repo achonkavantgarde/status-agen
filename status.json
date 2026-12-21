@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T20:12:09+07:00",
+  "updated_at": "2026-12-21T20:12:15+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -287,14 +287,6 @@
       "updated_at": "2026-12-21T16:05:50+07:00"
     },
     {
-      "id": "TASK-20261221-jeeves-litfin-10",
-      "title": "Literasi finansial 10 - Angka bebas finansial",
-      "agent": "jeeves",
-      "status": "QC",
-      "note": "Litfin 10 upload lengkap Drive 03-hasil-qc, QC menunggu verifikasi manager",
-      "updated_at": "2026-12-21T20:09:16+07:00"
-    },
-    {
       "id": "TASK-20261221-jeeves-litfin-01",
       "title": "Literasi finansial 01 - Gaji numpang lewat",
       "agent": "jeeves",
@@ -375,6 +367,14 @@
       "status": "SELESAI",
       "note": "PASS QC lapis 2 manager: MP4 1080x1920 83,6 dtk H264+AAC, teks headline/subtitle utuh, F0 median 105,6 Hz, visual lubang tanpa dasar beda konsep, animasi hidup gerak 5,9-12,1 persen per 0,5 dtk. Belum publish/jadwal, menunggu batch lengkap.",
       "updated_at": "2026-12-21T20:12:09+07:00"
+    },
+    {
+      "id": "TASK-20261221-jeeves-litfin-10",
+      "title": "Literasi finansial 10 - Angka bebas finansial",
+      "agent": "jeeves",
+      "status": "SELESAI",
+      "note": "QC lapis 2 manager PASS: MP4 asli 1080x1920 84,9 dtk, contact sheet headline/subtitle/teks utuh tidak terpotong, audio AAC mean -17,6/max -0,3 dB, F0 laporan Jeeves 107,9 Hz. Tidak publish/jadwal, batch 01-10 lengkap.",
+      "updated_at": "2026-12-21T20:12:15+07:00"
     }
   ],
   "signals": [
@@ -2683,7 +2683,7 @@
       "kind": "qc",
       "ref": "Batch litfin 01-10 upload lengkap, 09-10 QC menunggu verifikasi manager, laporan akhir email terkirim",
       "at": "2026-12-21T20:09:41+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261221-2012-qc-litfin09-selesai-jeeves",
@@ -2693,6 +2693,15 @@
       "ref": "Litfin 09 minimum kartu kredit PASS QC lapis 2 SELESAI, lanjut 10, belum publish/jadwal",
       "at": "2026-12-21T20:12:09+07:00",
       "read": false
+    },
+    {
+      "id": "sig-20261221-2012-muse-litfin09-10-qc",
+      "kind": "qc",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "Litfin 09-10 QC lapis 2 manager PASS, SELESAI. Batch 01-10 lengkap, tidak publish/jadwal menunggu keputusan Fauzan.",
+      "at": "2026-12-21T20:12:04+07:00",
+      "read": true
     }
   ]
 }
