@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T14:10:35+07:00",
+  "updated_at": "2026-12-21T14:15:15+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -276,13 +276,11 @@
     },
     {
       "id": "TASK-20261221-jeeves-ori-anti-utang-konsumtif",
-      "title": "Video ori anti-utang konsumtif gaya Si Fulan",
-      "owner": "jeeves",
+      "title": "Ori anti-utang konsumtif - revisi variasi visual v2 anti AI slop",
       "agent": "jeeves",
-      "videos": 1,
-      "status": "QC",
-      "note": "Ori anti-utang QC menunggu verifikasi manager, upload Drive lengkap, laporan email menyusul",
-      "updated_at": "2026-12-21T14:10:35+07:00"
+      "status": "BARU",
+      "note": "Revisi visual v2: narasi ori dan VO Sample 1 dipertahankan, bahasa visual berubah total per brief email manager, hasil ke Drive 03-hasil-qc/ori-anti-utang-konsumtif-v2, QC menunggu verifikasi manager, tidak publish/jadwal",
+      "updated_at": "2026-12-21T14:15:15+07:00"
     }
   ],
   "signals": [
@@ -2069,6 +2067,15 @@
       "kind": "heartbeat",
       "ref": "Video ori anti-utang jadi dan QC sendiri lolos, upload Drive dimulai",
       "at": "2026-12-21T14:09:50+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-1416-revisi-variasi-visual-anti-utang-jeeves",
+      "kind": "revisi",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "Fauzan menilai visual ori anti-utang v1 monoton sama seperti video 1, perintahkan variasi visual v2 biar tidak AI slop, brief lengkap via email manager, klaim dan heartbeat, anti-macet 10 menit",
+      "at": "2026-12-21T14:15:15+07:00",
       "read": false
     }
   ]
