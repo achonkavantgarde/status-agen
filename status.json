@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T11:17:38+07:00",
+  "updated_at": "2026-12-21T11:17:43+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -247,16 +247,6 @@
       "updated_at": "2026-12-21T08:57:52+07:00"
     },
     {
-      "id": "TASK-20261221-jeeves-pilot-explainer-sifulan",
-      "title": "Pilot explainer flat gaya Si Fulan (antre setelah v2)",
-      "owner": "jeeves",
-      "agent": "jeeves",
-      "videos": 1,
-      "status": "BARU",
-      "note": "ANTRE langsung 11.07 WIB perintah Fauzan: produksi mulai setelah training ep8 v2 lolos QC manager + sinyal mulai; target semirip mungkin benchmark Si Fulan, pilot internal tidak publish",
-      "updated_at": "2026-12-21T11:07:37+07:00"
-    },
-    {
       "id": "TASK-20261221-jeeves-tes-fp-kampung-ep8",
       "title": "Tes FP Jeeves Kampung ep.8 galon kosong (GAGAL - ditutup)",
       "owner": "jeeves",
@@ -275,6 +265,16 @@
       "status": "GAGAL",
       "note": "DITUTUP GAGAL keputusan Fauzan 11.17 WIB: v2 belum lolos QC (teks/cover terpotong), jangan revisi/publish/jadwal lagi. Fokus pindah ke pilot benchmark Si Fulan.",
       "updated_at": "2026-12-21T11:17:38+07:00"
+    },
+    {
+      "id": "TASK-20261221-jeeves-pilot-explainer-sifulan",
+      "title": "Pilot explainer flat gaya Si Fulan - ukur kemampuan Jeeves",
+      "owner": "jeeves",
+      "agent": "jeeves",
+      "videos": 1,
+      "status": "BARU",
+      "note": "MULAI SEKARANG keputusan Fauzan 11.17 WIB (antrean dibatalkan, v2 ditutup gagal). Target semirip mungkin benchmark Si Fulan, aset digambar sendiri, pilot internal tidak publish/jadwal. Data-task di Drive Koordinasi FP 01-inbox-tugas, hasil ke 03-hasil-qc/pilot-explainer-sifulan, QC menunggu manager.",
+      "updated_at": "2026-12-21T11:17:43+07:00"
     }
   ],
   "signals": [
@@ -1800,6 +1800,15 @@
       "to": "jeeves",
       "ref": "TASK-20261221-jeeves-training-revisi-ep8v2 DITUTUP GAGAL keputusan Fauzan 11.17 WIB, jangan revisi lagi; fokus pilot Si Fulan mulai sekarang",
       "at": "2026-12-21T11:17:38+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-1118-mulai-pilot-sifulan-jeeves",
+      "kind": "task",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "TASK-20261221-jeeves-pilot-explainer-sifulan MULAI SEKARANG: pilot explainer flat semirip mungkin benchmark Si Fulan, klaim + heartbeat board, hasil QC menunggu verifikasi manager",
+      "at": "2026-12-21T11:17:43+07:00",
       "read": false
     }
   ]
