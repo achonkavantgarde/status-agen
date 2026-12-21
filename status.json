@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T20:09:41+07:00",
+  "updated_at": "2026-12-21T20:12:04+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -287,14 +287,6 @@
       "updated_at": "2026-12-21T16:05:50+07:00"
     },
     {
-      "id": "TASK-20261221-jeeves-litfin-09",
-      "title": "Literasi finansial 09 - Minimum kartu kredit",
-      "agent": "jeeves",
-      "status": "QC",
-      "note": "Litfin 09 upload lengkap Drive 03-hasil-qc, QC menunggu verifikasi manager",
-      "updated_at": "2026-12-21T20:04:49+07:00"
-    },
-    {
       "id": "TASK-20261221-jeeves-litfin-10",
       "title": "Literasi finansial 10 - Angka bebas finansial",
       "agent": "jeeves",
@@ -375,6 +367,14 @@
       "status": "SELESAI",
       "note": "QC lapis 2 manager PASS: MP4 asli 1080x1920 84,6 dtk, contact sheet headline/subtitle/teks utama utuh, audio AAC ada, F0 laporan Jeeves 104,4 Hz; catatan minor label KOPI tertutup sebagian di frame akhir. Tidak publish/jadwal, menunggu batch lengkap.",
       "updated_at": "2026-12-21T20:05:33+07:00"
+    },
+    {
+      "id": "TASK-20261221-jeeves-litfin-09",
+      "title": "Literasi finansial 09 - Minimum kartu kredit",
+      "agent": "jeeves",
+      "status": "SELESAI",
+      "note": "QC lapis 2 manager PASS: MP4 asli 1080x1920 83,6 dtk, contact sheet headline/subtitle/teks utuh tidak terpotong, audio AAC mean -17,2/max -0,0 dB, F0 laporan Jeeves 105,6 Hz. Tidak publish/jadwal, batch 01-10 lengkap.",
+      "updated_at": "2026-12-21T20:12:04+07:00"
     }
   ],
   "signals": [
