@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T10:19:25+07:00",
+  "updated_at": "2026-12-21T10:34:02+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -255,6 +255,16 @@
       "status": "QC",
       "note": "Hasil upload Drive 03-hasil-qc/tes-jeeves-kampung-ep8, QC menunggu verifikasi manager",
       "updated_at": "2026-12-21T10:19:16+07:00"
+    },
+    {
+      "id": "TASK-20261221-jeeves-training-revisi-ep8v2",
+      "title": "Training benchmark + revisi visual Kampung ep.8 v2",
+      "owner": "jeeves",
+      "agent": "jeeves",
+      "videos": 1,
+      "status": "BARU",
+      "note": "Benchmark Kampung/Mapminute/TikTok + brief di Drive Koordinasi FP 01-inbox-tugas/training-benchmark-jeeves-21des; hasil v2 ke 03-hasil-qc/tes-jeeves-kampung-ep8-v2, QC menunggu verifikasi manager, tanpa publish/jadwal",
+      "updated_at": "2026-12-21T10:34:02+07:00"
     }
   ],
   "signals": [
@@ -1654,6 +1664,15 @@
       "kind": "task",
       "ref": "TASK-20261221-jeeves-tes-fp-kampung-ep8 QC menunggu verifikasi manager, upload Drive selesai, laporan email terkirim",
       "at": "2026-12-21T10:19:25+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-1035-training-benchmark-jeeves",
+      "kind": "task",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "TASK-20261221-jeeves-training-revisi-ep8v2: training benchmark reels internal (Kampung ep8, Mapminute Maine, TikTok Part8) di Drive Koordinasi FP 01-inbox-tugas/training-benchmark-jeeves-21des, revisi visual Kampung ep8 v2 setara benchmark, hasil ke 03-hasil-qc/tes-jeeves-kampung-ep8-v2 + laporan training, klaim board dan heartbeat, anti-macet 10 menit",
+      "at": "2026-12-21T10:34:02+07:00",
       "read": false
     }
   ]
