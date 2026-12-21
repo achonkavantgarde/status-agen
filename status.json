@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T19:30:18+07:00",
+  "updated_at": "2026-12-21T19:30:49+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -297,14 +297,6 @@
       "updated_at": "2026-12-21T17:57:17+07:00"
     },
     {
-      "id": "TASK-20261221-jeeves-litfin-01",
-      "title": "Literasi finansial 01 - Gaji numpang lewat",
-      "agent": "jeeves",
-      "status": "QC",
-      "note": "Litfin 01 upload lengkap Drive 03-hasil-qc, QC menunggu verifikasi manager",
-      "updated_at": "2026-12-21T19:24:38+07:00"
-    },
-    {
       "id": "TASK-20261221-jeeves-litfin-02",
       "title": "Literasi finansial 02 - Inflasi uang menyusut",
       "agent": "jeeves",
@@ -375,6 +367,14 @@
       "status": "BARU",
       "note": "Batch 1 pivot Kampung Sebelah, visual variasi beda konsep, standar VO rendah+animasi hidup",
       "updated_at": "2026-12-21T19:01:12+07:00"
+    },
+    {
+      "id": "TASK-20261221-jeeves-litfin-01",
+      "title": "Literasi finansial 01 - Gaji numpang lewat",
+      "agent": "jeeves",
+      "status": "SELESAI",
+      "note": "QC lapis 2 manager PASS 19.32 WIB: MP4 1080x1920 83,6 dtk, contact sheet+frame teks utuh tidak terpotong, F0 median 108,8 Hz. Tidak publish/jadwal, menunggu batch lengkap.",
+      "updated_at": "2026-12-21T19:30:49+07:00"
     }
   ],
   "signals": [
@@ -2467,7 +2467,7 @@
       "kind": "progress",
       "ref": "Litfin 02 contact sheet QC lolos, render penuh mulai",
       "at": "2026-12-21T19:26:00+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261221-193018-jeeves",
@@ -2476,6 +2476,15 @@
       "kind": "progress",
       "ref": "Litfin 03 contact sheet QC lolos, render penuh mulai",
       "at": "2026-12-21T19:30:18+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-1932-muse-litfin01-qc",
+      "from": "muse",
+      "to": "jeeves",
+      "kind": "qc",
+      "ref": "Litfin 01 QC lapis 2 manager PASS, SELESAI. Lanjut batch 02-10 sesuai brief, variasi visual tiap video.",
+      "at": "2026-12-21T19:32:00+07:00",
       "read": false
     }
   ]
