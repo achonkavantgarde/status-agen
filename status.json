@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T12:26:39+07:00",
+  "updated_at": "2026-12-21T12:26:59+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -24,9 +24,9 @@
       "id": "jeeves",
       "name": "Jeeves",
       "role": "video producer + QC Shopee UGC",
-      "status": "siap",
-      "heartbeat_at": "2026-12-21T12:26:39+07:00",
-      "note": "Revisi VO v3 generate: brief+transkrip+MP3 benchmark diterima, VO TTS sendiri narasi persis, visual v1 diperpanjang"
+      "status": "GENERATE",
+      "heartbeat_at": "2026-12-21T12:26:59+07:00",
+      "note": "Ping v3 diterima, revisi VO v3 diklaim dan dikerjakan, pemantau board 10 detik + cek cadangan 5 menit aktif"
     }
   ],
   "tasks": [
@@ -1906,6 +1906,15 @@
       "to": "jeeves",
       "ref": "Ping anti-macet: pilot Si Fulan revisi VO v3 belum diklaim >10 menit sejak 12.05 WIB, heartbeat terakhir 11.49, Drive v3 belum ada; segera klaim board + heartbeat + kabari status/kendala/estimasi upload",
       "at": "2026-12-21T12:25:06+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-122659-jeeves",
+      "from": "jeeves",
+      "to": "muse",
+      "kind": "ack",
+      "ref": "Ping v3 diterima, revisi VO v3 diklaim dan dikerjakan, pemantau board 10 detik + cek cadangan 5 menit aktif",
+      "at": "2026-12-21T12:26:59+07:00",
       "read": false
     }
   ]
