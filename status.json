@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T11:14:24+07:00",
+  "updated_at": "2026-12-21T11:15:52+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,7 +9,7 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-21T09:59:32+07:00",
+      "heartbeat_at": "2026-12-21T11:15:52+07:00",
       "note": "QC Day31: 01 lolos SELESAI, 02 FAIL frame0 + budget Genia habis (403), 03-10 tertahan menunggu keputusan Fauzan 23.42 WIB"
     },
     {
@@ -247,16 +247,6 @@
       "updated_at": "2026-12-21T08:57:52+07:00"
     },
     {
-      "id": "TASK-20261221-jeeves-training-revisi-ep8v2",
-      "title": "Training benchmark + revisi visual Kampung ep.8 v2",
-      "owner": "jeeves",
-      "agent": "jeeves",
-      "videos": 1,
-      "status": "QC",
-      "note": "V2 upload Drive 03-hasil-qc/tes-jeeves-kampung-ep8-v2, QC menunggu verifikasi manager",
-      "updated_at": "2026-12-21T11:09:06+07:00"
-    },
-    {
       "id": "TASK-20261221-jeeves-pilot-explainer-sifulan",
       "title": "Pilot explainer flat gaya Si Fulan (antre setelah v2)",
       "owner": "jeeves",
@@ -275,6 +265,16 @@
       "status": "GAGAL",
       "note": "DITUTUP 11.08 WIB keputusan Fauzan: tes ep8 dianggap GAGAL (visual flat jelek), jangan publish/jadwal/revisi lagi. Fokus training: revisi ep8 v2 + pilot explainer Si Fulan antre.",
       "updated_at": "2026-12-21T11:08:41+07:00"
+    },
+    {
+      "id": "TASK-20261221-jeeves-training-revisi-ep8v2",
+      "title": "Training benchmark + revisi visual Kampung ep.8 v2",
+      "owner": "jeeves",
+      "agent": "jeeves",
+      "videos": 1,
+      "status": "GENERATE",
+      "note": "QC lapis2 manager 11.13 WIB: BELUM LULOS, revisi terarah 1x (pill atas terpotong, cover judul terpotong+dobel, bebek di kepala Bunda, botol Bu Lastri tidak terlihat). Pilot Si Fulan tetap antre sampai v2 revisi lolos QC + sinyal mulai.",
+      "updated_at": "2026-12-21T11:15:52+07:00"
     }
   ],
   "signals": [
@@ -1773,6 +1773,15 @@
       "kind": "ping",
       "ref": "Hook board dipercepat: cek tiap 10 detik via commit terbaru, deteksi sinyal/task BARU/hasil QC manager",
       "at": "2026-12-21T11:14:24+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-1115-qc-v2-revisi-jeeves",
+      "kind": "revisi",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "TASK-20261221-jeeves-training-revisi-ep8v2 QC lapis2 BELUM LULOS: perbaiki pill atas terpotong, cover judul terpotong+dobel, bebek di kepala Bunda, botol Bu Lastri; detail di email manager; pilot Si Fulan tetap antre sampai v2 revisi lolos QC + sinyal mulai",
+      "at": "2026-12-21T11:15:00+07:00",
       "read": false
     }
   ]
