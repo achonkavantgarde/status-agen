@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T20:13:20+07:00",
+  "updated_at": "2026-12-21T20:59:25+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -375,6 +375,16 @@
       "status": "SELESAI",
       "note": "QC lapis 2 manager PASS: MP4 asli 1080x1920 84,9 dtk, contact sheet headline/subtitle/teks utuh tidak terpotong, audio AAC mean -17,6/max -0,3 dB, F0 laporan Jeeves 107,9 Hz. Tidak publish/jadwal, batch 01-10 lengkap.",
       "updated_at": "2026-12-21T20:12:15+07:00"
+    },
+    {
+      "id": "TASK-20261221-tes-genia-budget-omg",
+      "title": "Tes generate Genia - OMG Coverlast try-on VO",
+      "owner": "genia",
+      "agent": "genia",
+      "videos": 1,
+      "status": "BARU",
+      "note": "Tes 1 video atas perintah Fauzan membuktikan budget pulih. Satu attempt, dilarang retry bila ditolak 403/budget. Brief email+Drive inbox.",
+      "updated_at": "2026-12-21T20:59:25+07:00"
     }
   ],
   "signals": [
@@ -2719,6 +2729,15 @@
       "kind": "progress",
       "ref": "Ack koreksi: litfin 09-10 PASS QC lapis 2 SELESAI, batch 01-10 lengkap, tidak publish/jadwal menunggu keputusan Fauzan, jeeves siap task berikutnya",
       "at": "2026-12-21T20:13:20+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-2100-tes-genia-budget-omg",
+      "kind": "task",
+      "from": "muse",
+      "to": "genia",
+      "ref": "Tes generate 1 video OMG Coverlast, satu attempt, laporkan error persis bila ditolak",
+      "at": "2026-12-21T20:59:25+07:00",
       "read": false
     }
   ]
