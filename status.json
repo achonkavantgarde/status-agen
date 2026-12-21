@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T14:24:32+07:00",
+  "updated_at": "2026-12-21T14:28:46+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -267,20 +267,22 @@
       "updated_at": "2026-12-21T11:31:10+07:00"
     },
     {
-      "id": "TASK-20261221-jeeves-pilot-explainer-sifulan",
-      "title": "Pilot explainer Si Fulan - revisi VO v5 ulangi sampai rendah Sample 1",
-      "agent": "jeeves",
-      "status": "QC",
-      "note": "Revisi VO v5 upload lengkap Drive pilot-explainer-sifulan-v5, QC menunggu verifikasi manager",
-      "updated_at": "2026-12-21T13:54:56+07:00"
-    },
-    {
       "id": "TASK-20261221-jeeves-ori-anti-utang-konsumtif",
       "title": "Ori anti-utang konsumtif - revisi variasi visual v2 anti AI slop",
       "agent": "jeeves",
       "status": "QC",
       "note": "Revisi variasi visual v2 upload Drive 03-hasil-qc/ori-anti-utang-konsumtif-v2, QC menunggu verifikasi manager",
       "updated_at": "2026-12-21T14:24:12+07:00"
+    },
+    {
+      "id": "TASK-20261221-jeeves-pilot-explainer-sifulan",
+      "title": "Pilot explainer Si Fulan - revisi VO v5 ulangi sampai rendah Sample 1",
+      "owner": "jeeves",
+      "agent": "jeeves",
+      "videos": 1,
+      "status": "SELESAI",
+      "note": "SELESAI keputusan Fauzan 21 Des 14.28 WIB: hasil v5 dinilai bagus 8/10, ditutup dari QC. Tidak publish/jadwal.",
+      "updated_at": "2026-12-21T14:28:46+07:00"
     }
   ],
   "signals": [
@@ -2112,6 +2114,15 @@
       "kind": "task",
       "ref": "TASK-20261221-jeeves-ori-anti-utang-konsumtif v2 QC menunggu verifikasi manager, upload selesai, laporan email terkirim",
       "at": "2026-12-21T14:24:32+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-1429-pilot-sifulan-selesai-jeeves",
+      "kind": "selesai",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "Pilot Si Fulan ditandai SELESAI keputusan Fauzan, hasil v5 dinilai bagus 8/10, tidak publish/jadwal",
+      "at": "2026-12-21T14:28:46+07:00",
       "read": false
     }
   ]
