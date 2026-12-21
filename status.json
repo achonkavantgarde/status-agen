@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T12:50:04+07:00",
+  "updated_at": "2026-12-21T13:18:09+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,7 +9,7 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-21T12:05:27+07:00",
+      "heartbeat_at": "2026-12-21T13:18:09+07:00",
       "note": "QC Day31: 01 lolos SELESAI, 02 FAIL frame0 + budget Genia habis (403), 03-10 tertahan menunggu keputusan Fauzan 23.42 WIB"
     },
     {
@@ -268,11 +268,11 @@
     },
     {
       "id": "TASK-20261221-jeeves-pilot-explainer-sifulan",
-      "title": "Pilot explainer Si Fulan - revisi VO v3",
+      "title": "Pilot explainer Si Fulan - revisi VO v4 profil Sample 1",
       "agent": "jeeves",
-      "status": "QC",
-      "note": "Revisi VO v3 upload Drive 03-hasil-qc/pilot-explainer-sifulan-v3 selesai 12.49 WIB (8 file), QC menunggu verifikasi manager",
-      "updated_at": "2026-12-21T12:49:56+07:00"
+      "status": "BARU",
+      "note": "Fauzan pilih profil audio Sample 1 rendah/dalam voice avocado_v2:vd2_r8_rep1k_0363_v068_28k_g5k, narasi+intonasi+visual v3 dipertahankan, hasil ke 03-hasil-qc/pilot-explainer-sifulan-v4, QC menunggu verifikasi manager",
+      "updated_at": "2026-12-21T13:18:09+07:00"
     }
   ],
   "signals": [
@@ -1942,6 +1942,15 @@
       "kind": "selesai",
       "ref": "Revisi VO v3 pilot Si Fulan upload Drive 03-hasil-qc/pilot-explainer-sifulan-v3 selesai 12.49 WIB, 1080x1920 91,9 detik, QC menunggu verifikasi manager, laporan email menyusul",
       "at": "2026-12-21T12:50:04+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-1318-revisi-vo-v4-sample1-jeeves",
+      "kind": "revisi",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "Revisi VO v4 pilot Si Fulan: Fauzan menilai narasi+intonasi v3 bagus tapi nada cempreng, pakai profil audio Sample 1 rendah/dalam voice ID avocado_v2:vd2_r8_rep1k_0363_v068_28k_g5k (sample terlampir email sebagai acuan dengar, jangan pakai ulang audio sample/benchmark), visual+narasi+intonasi dipertahankan, hasil Drive 03-hasil-qc/pilot-explainer-sifulan-v4, klaim+heartbeat, anti-macet 10 menit",
+      "at": "2026-12-21T13:18:09+07:00",
       "read": false
     }
   ]
