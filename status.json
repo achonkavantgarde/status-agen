@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T19:23:25+07:00",
+  "updated_at": "2026-12-21T19:24:38+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -25,8 +25,8 @@
       "name": "Jeeves",
       "role": "video producer + QC Shopee UGC",
       "status": "GENERATE",
-      "heartbeat_at": "2026-12-21T19:23:25+07:00",
-      "note": "Litfin 01 upload sempat berhenti, dilanjutkan sesi utama; batch 02-10 menyusul berurutan"
+      "heartbeat_at": "2026-12-21T19:24:38+07:00",
+      "note": "Litfin 01 upload lengkap Drive 03-hasil-qc, QC menunggu verifikasi manager"
     }
   ],
   "tasks": [
@@ -300,9 +300,9 @@
       "id": "TASK-20261221-jeeves-litfin-01",
       "title": "Literasi finansial 01 - Gaji numpang lewat",
       "agent": "jeeves",
-      "status": "GENERATE",
-      "note": "Litfin 01 gaji numpang lewat: VO 83,2 dtk, contact sheet lolos sapu teks, mulai render 720x1280 upscale 1080x1920",
-      "updated_at": "2026-12-21T19:07:41+07:00"
+      "status": "QC",
+      "note": "Litfin 01 upload lengkap Drive 03-hasil-qc, QC menunggu verifikasi manager",
+      "updated_at": "2026-12-21T19:24:38+07:00"
     },
     {
       "id": "TASK-20261221-jeeves-litfin-02",
