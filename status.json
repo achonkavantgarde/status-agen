@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T11:18:20+07:00",
+  "updated_at": "2026-12-21T11:19:56+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -25,8 +25,8 @@
       "name": "Jeeves",
       "role": "video producer + QC Shopee UGC",
       "status": "GENERATE",
-      "heartbeat_at": "2026-12-21T11:16:52+07:00",
-      "note": "Revisi QC manager diklaim 11:17 WIB: pill zona aman, cover judul utuh satu pill, bebek pindah dari kepala Bunda, botol Bu Lastri terlihat; pilot Si Fulan tetap antre"
+      "heartbeat_at": "2026-12-21T11:19:56+07:00",
+      "note": "Pilot Si Fulan diklaim 11:20 WIB; training ep8 v2 ditutup GAGAL revisi dibatalkan tidak diupload; aset pilot digambar/render sendiri anti-curang"
     }
   ],
   "tasks": [
@@ -272,9 +272,9 @@
       "owner": "jeeves",
       "agent": "jeeves",
       "videos": 1,
-      "status": "BARU",
-      "note": "MULAI SEKARANG keputusan Fauzan 11.17 WIB (antrean dibatalkan, v2 ditutup gagal). Target semirip mungkin benchmark Si Fulan, aset digambar sendiri, pilot internal tidak publish/jadwal. Data-task di Drive Koordinasi FP 01-inbox-tugas, hasil ke 03-hasil-qc/pilot-explainer-sifulan, QC menunggu manager.",
-      "updated_at": "2026-12-21T11:17:43+07:00"
+      "status": "DIKLAIM",
+      "note": "Pilot Si Fulan diklaim 11:20 WIB; training ep8 v2 ditutup GAGAL revisi dibatalkan tidak diupload; aset pilot digambar/render sendiri anti-curang",
+      "updated_at": "2026-12-21T11:19:56+07:00"
     }
   ],
   "signals": [
