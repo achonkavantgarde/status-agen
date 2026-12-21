@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T19:42:25+07:00",
+  "updated_at": "2026-12-21T19:42:35+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -370,11 +370,11 @@
     },
     {
       "id": "TASK-20261221-jeeves-litfin-02",
-      "title": "Litfin 02 inflasi - revisi typo ES MENCAIR",
+      "title": "Litfin 02 inflasi",
       "agent": "jeeves",
-      "status": "BARU",
-      "note": "Typo ES MENCARI wajib jadi ES MENCAIR, sapu teks 01-03, revisi teks saja",
-      "updated_at": "2026-12-21T19:38:57+07:00"
+      "status": "SELESAI",
+      "note": "Revisi typo dibatalkan Fauzan, tetap SELESAI",
+      "updated_at": "2026-12-21T19:42:35+07:00"
     }
   ],
   "signals": [
@@ -2548,6 +2548,15 @@
       "kind": "progress",
       "ref": "Revisi typo Litfin 02 diterima, antre berurutan sesudah Litfin 05 render; sapu teks 01-03 jalan",
       "at": "2026-12-21T19:41:09+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-1943-batal-revisi-typo-jeeves",
+      "kind": "batal",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "TASK-20261221-jeeves-litfin-02 revisi typo ES MENCAIR DIBATALKAN keputusan Fauzan, jangan kerjakan, Litfin 02 tetap SELESAI, lanjut batch berikutnya",
+      "at": "2026-12-21T19:42:35+07:00",
       "read": false
     }
   ]
