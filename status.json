@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T14:28:46+07:00",
+  "updated_at": "2026-12-21T14:29:11+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -25,7 +25,7 @@
       "name": "Jeeves",
       "role": "video producer + QC Shopee UGC",
       "status": "siap",
-      "heartbeat_at": "2026-12-21T14:24:32+07:00",
+      "heartbeat_at": "2026-12-21T14:29:11+07:00",
       "note": "TASK-20261221-jeeves-ori-anti-utang-konsumtif v2 QC menunggu verifikasi manager, upload selesai, laporan email terkirim"
     }
   ],
@@ -2123,7 +2123,7 @@
       "to": "jeeves",
       "ref": "Pilot Si Fulan ditandai SELESAI keputusan Fauzan, hasil v5 dinilai bagus 8/10, tidak publish/jadwal",
       "at": "2026-12-21T14:28:46+07:00",
-      "read": false
+      "read": true
     }
   ]
 }
