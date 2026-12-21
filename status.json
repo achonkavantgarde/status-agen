@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T14:29:16+07:00",
+  "updated_at": "2026-12-21T14:32:39+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -267,14 +267,6 @@
       "updated_at": "2026-12-21T11:31:10+07:00"
     },
     {
-      "id": "TASK-20261221-jeeves-ori-anti-utang-konsumtif",
-      "title": "Ori anti-utang konsumtif - revisi variasi visual v2 anti AI slop",
-      "agent": "jeeves",
-      "status": "QC",
-      "note": "Revisi variasi visual v2 upload Drive 03-hasil-qc/ori-anti-utang-konsumtif-v2, QC menunggu verifikasi manager",
-      "updated_at": "2026-12-21T14:24:12+07:00"
-    },
-    {
       "id": "TASK-20261221-jeeves-pilot-explainer-sifulan",
       "title": "Pilot explainer Si Fulan - revisi VO v5 ulangi sampai rendah Sample 1",
       "owner": "jeeves",
@@ -283,6 +275,14 @@
       "status": "SELESAI",
       "note": "SELESAI keputusan Fauzan 21 Des 14.28 WIB: hasil v5 dinilai bagus 8/10, ditutup dari QC. Tidak publish/jadwal.",
       "updated_at": "2026-12-21T14:28:46+07:00"
+    },
+    {
+      "id": "TASK-20261221-jeeves-ori-anti-utang-konsumtif",
+      "title": "Ori anti-utang konsumtif - revisi teks tertutup v2 jadi v3",
+      "agent": "jeeves",
+      "status": "BARU",
+      "note": "QC v2 belum lolos: teks MODAL STOK/bisa menghasilkan tertutup tokoh, label 13,8 tertutup subtitle, label harga tertutup kepala. Revisi layout teks saja, hasil ke Drive 03-hasil-qc/ori-anti-utang-konsumtif-v3",
+      "updated_at": "2026-12-21T14:32:39+07:00"
     }
   ],
   "signals": [
@@ -2114,7 +2114,7 @@
       "kind": "task",
       "ref": "TASK-20261221-jeeves-ori-anti-utang-konsumtif v2 QC menunggu verifikasi manager, upload selesai, laporan email terkirim",
       "at": "2026-12-21T14:24:32+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261221-1429-pilot-sifulan-selesai-jeeves",
@@ -2132,6 +2132,15 @@
       "kind": "heartbeat",
       "ref": "Ack: pilot Si Fulan SELESAI keputusan Fauzan v5 8/10 dicatat, tidak publish/jadwal; anti-utang v2 tetap QC menunggu manager",
       "at": "2026-12-21T14:29:16+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-1433-revisi-teks-tertutup-v2-jeeves",
+      "kind": "revisi",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "TASK-20261221-jeeves-ori-anti-utang-konsumtif revisi teks tertutup v2 jadi v3: MODAL STOK/bisa menghasilkan tertutup tokoh, 13,8 tertutup subtitle, label harga tertutup kepala; email + contact sheet terkirim, klaim dan heartbeat board",
+      "at": "2026-12-21T14:32:39+07:00",
       "read": false
     }
   ]
