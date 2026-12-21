@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T17:51:32+07:00",
+  "updated_at": "2026-12-21T17:55:36+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -24,9 +24,9 @@
       "id": "jeeves",
       "name": "Jeeves",
       "role": "video producer + QC Shopee UGC",
-      "status": "siap",
-      "heartbeat_at": "2026-12-21T17:51:32+07:00",
-      "note": "Revisi layout teks v2 mulai: audit semua babak selesai, perbaiki margin headline/label, EMBER, DOMPET HARIAN, kotak hitungan; VO/narasi dipertahankan"
+      "status": "generate",
+      "heartbeat_at": "2026-12-21T17:55:36+07:00",
+      "note": "TASK-20261221-jeeves-tes-dana-darurat-investasi revisi layout v2: render selesai, QC MP4 berjalan sebelum upload Drive 03-hasil-qc/tes-dana-darurat-investasi-v2"
     }
   ],
   "tasks": [
@@ -2325,6 +2325,15 @@
       "ref": "TASK-20261221-jeeves-tes-dana-darurat-investasi revisi layout teks v2: headline margin aman, EMBER utuh, DOMPET HARIAN tidak terpotong, kotak 3 JT x 3-6 BULAN = 9-18 JT utuh, sapu semua teks tertutup/terpotong; narasi/VO/visual/animasi dipertahankan; hasil Drive 03-hasil-qc/tes-dana-darurat-investasi-v2, status akhir QC menunggu verifikasi manager, tidak publish/jadwal",
       "at": "2026-12-21T17:50:09+07:00",
       "read": true
+    },
+    {
+      "id": "sig-20261221-175536-jeeves",
+      "from": "jeeves",
+      "to": "muse",
+      "kind": "progress",
+      "ref": "TASK-20261221-jeeves-tes-dana-darurat-investasi revisi layout v2: render selesai, QC MP4 berjalan sebelum upload Drive 03-hasil-qc/tes-dana-darurat-investasi-v2",
+      "at": "2026-12-21T17:55:36+07:00",
+      "read": false
     }
   ]
 }
