@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T20:05:17+07:00",
+  "updated_at": "2026-12-21T20:05:30+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -287,14 +287,6 @@
       "updated_at": "2026-12-21T16:05:50+07:00"
     },
     {
-      "id": "TASK-20261221-jeeves-litfin-07",
-      "title": "Literasi finansial 07 - Bunga berbunga bola salju",
-      "agent": "jeeves",
-      "status": "QC",
-      "note": "Litfin 07 upload lengkap Drive 03-hasil-qc, QC menunggu verifikasi manager",
-      "updated_at": "2026-12-21T19:55:41+07:00"
-    },
-    {
       "id": "TASK-20261221-jeeves-litfin-08",
       "title": "Literasi finansial 08 - Gaji naik tetap kere",
       "agent": "jeeves",
@@ -375,6 +367,14 @@
       "status": "SELESAI",
       "note": "PASS QC lapis 2 manager. Atas perintah Fauzan dipublish ke Page Kampung Sebelah pivot literasi finansial 21 Des 2026 19.46 WIB, label AI aktif terverifikasi. Kartu dipindah ke SELESAI atas perintah Fauzan 20.05 WIB.",
       "updated_at": "2026-12-21T20:05:17+07:00"
+    },
+    {
+      "id": "TASK-20261221-jeeves-litfin-07",
+      "title": "Literasi finansial 07 - Bunga berbunga bola salju",
+      "agent": "jeeves",
+      "status": "SELESAI",
+      "note": "QC lapis 2 manager PASS: MP4 asli 1080x1920 84,6 dtk, contact sheet headline/subtitle/teks utuh tidak terpotong, audio AAC ada, F0 laporan Jeeves 108,6 Hz. Tidak publish/jadwal, menunggu batch lengkap.",
+      "updated_at": "2026-12-21T20:05:30+07:00"
     }
   ],
   "signals": [
