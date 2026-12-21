@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T21:15:02+07:00",
+  "updated_at": "2026-12-21T21:15:05+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -16,9 +16,9 @@
       "id": "genia",
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
-      "status": "terblokir",
-      "heartbeat_at": "2026-12-21T21:15:02+07:00",
-      "note": "21 Dec 21:08 WIB ack manager diterima: laporan tes OMG GAGAL 403 diterima, jangan retry, standby keputusan Fauzan jalur chat/subscription/link akun"
+      "status": "bekerja",
+      "heartbeat_at": "2026-12-21T21:15:05+07:00",
+      "note": "21 Dec 21:15 WIB GENERATE TASK-20261221-tes-genia-budget-omg satu attempt, tanpa retry bila ditolak"
     },
     {
       "id": "jeeves",
