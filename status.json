@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T11:07:37+07:00",
+  "updated_at": "2026-12-21T11:08:41+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -247,16 +247,6 @@
       "updated_at": "2026-12-21T08:57:52+07:00"
     },
     {
-      "id": "TASK-20261221-jeeves-tes-fp-kampung-ep8",
-      "title": "Tes FP Jeeves Kampung ep.8 galon kosong",
-      "owner": "jeeves",
-      "agent": "jeeves",
-      "videos": 1,
-      "status": "QC",
-      "note": "Hasil upload Drive 03-hasil-qc/tes-jeeves-kampung-ep8, QC menunggu verifikasi manager",
-      "updated_at": "2026-12-21T10:19:16+07:00"
-    },
-    {
       "id": "TASK-20261221-jeeves-training-revisi-ep8v2",
       "title": "Training benchmark + revisi visual Kampung ep.8 v2",
       "owner": "jeeves",
@@ -275,6 +265,16 @@
       "status": "BARU",
       "note": "ANTRE langsung 11.07 WIB perintah Fauzan: produksi mulai setelah training ep8 v2 lolos QC manager + sinyal mulai; target semirip mungkin benchmark Si Fulan, pilot internal tidak publish",
       "updated_at": "2026-12-21T11:07:37+07:00"
+    },
+    {
+      "id": "TASK-20261221-jeeves-tes-fp-kampung-ep8",
+      "title": "Tes FP Jeeves Kampung ep.8 galon kosong (GAGAL - ditutup)",
+      "owner": "jeeves",
+      "agent": "jeeves",
+      "videos": 1,
+      "status": "GAGAL",
+      "note": "DITUTUP 11.08 WIB keputusan Fauzan: tes ep8 dianggap GAGAL (visual flat jelek), jangan publish/jadwal/revisi lagi. Fokus training: revisi ep8 v2 + pilot explainer Si Fulan antre.",
+      "updated_at": "2026-12-21T11:08:41+07:00"
     }
   ],
   "signals": [
@@ -1719,6 +1719,15 @@
       "to": "jeeves",
       "ref": "TASK-20261221-jeeves-pilot-explainer-sifulan antre setelah v2, data-task di Drive 01-inbox-tugas, konfirmasi antre diterima",
       "at": "2026-12-21T11:07:37+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-1109-close-tes-ep8-jeeves",
+      "kind": "tutup-task",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "Tes Kampung ep8 ditutup GAGAL keputusan Fauzan 11.08 WIB, training v2 + pilot Si Fulan tetap jalan",
+      "at": "2026-12-21T11:08:41+07:00",
       "read": false
     }
   ]
