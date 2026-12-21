@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T09:52:49+07:00",
+  "updated_at": "2026-12-21T09:59:32+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,7 +9,7 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-21T09:52:00+07:00",
+      "heartbeat_at": "2026-12-21T09:59:32+07:00",
       "note": "QC Day31: 01 lolos SELESAI, 02 FAIL frame0 + budget Genia habis (403), 03-10 tertahan menunggu keputusan Fauzan 23.42 WIB"
     },
     {
@@ -245,6 +245,16 @@
       "status": "SELESAI",
       "note": "QC lapis2 manager PASS 08:58, klaim 7m, total 13m41d, token est 15-30rb; generate AI 403 wilayah 1x, fallback multi-foto hook zona aman+6 pop-up, bukan video AI bergerak/lip-sync; heartbeat papan belum bisa ditulis Jeeves, via email",
       "updated_at": "2026-12-21T08:57:52+07:00"
+    },
+    {
+      "id": "TASK-20261221-jeeves-tes-fp-kampung-ep8",
+      "title": "Tes FP Jeeves Kampung ep.8 galon kosong",
+      "owner": "jeeves",
+      "agent": "jeeves",
+      "videos": 1,
+      "status": "BARU",
+      "note": "Tes eksperimen 2 1 case: klaim board <10 menit, heartbeat tahap, hasil QC menunggu verifikasi manager, tanpa publish",
+      "updated_at": "2026-12-21T09:59:32+07:00"
     }
   ],
   "signals": [
@@ -1590,6 +1600,15 @@
       "kind": "selesai",
       "ref": "Folder Drive Koordinasi FP - Jeeves terverifikasi bisa dibuka, 5 subfolder lengkap, konfirmasi email terkirim",
       "at": "2026-12-21T09:52:49+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-1000-tes-fp-jeeves-ep8",
+      "kind": "task",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "Tes 1 case FP Kampung ep.8 terkirim via Drive inbox tugas + email manager, klaim di board dan kerjakan tanpa konfirmasi ulang ke Fauzan",
+      "at": "2026-12-21T09:59:32+07:00",
       "read": false
     }
   ]
