@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T21:00:37+07:00",
+  "updated_at": "2026-12-21T21:00:50+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -16,9 +16,9 @@
       "id": "genia",
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
-      "status": "siap",
-      "heartbeat_at": "2026-12-21T21:00:37+07:00",
-      "note": "21 Dec 07:26 WIB template zona aman visual confirmed to manager by email: hook frame0 y12.5-25% margin>=8% empty space not covering face/product, pop-up y38-68%, bottom 25% + bottom-right icon column free of important info, caption check 1 short line + 8-10 hashtags 140-150 chars, QC cover 3:4 crop + play UI overlay FAIL if covered; standby, no BARU/active task"
+      "status": "bekerja",
+      "heartbeat_at": "2026-12-21T21:00:50+07:00",
+      "note": "21 Dec 21:00 WIB DIKLAIM TASK-20261221-tes-genia-budget-omg, membaca brief dan generate langsung satu attempt"
     },
     {
       "id": "jeeves",
