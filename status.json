@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T21:19:47+07:00",
+  "updated_at": "2026-12-21T21:22:13+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -2837,7 +2837,7 @@
       "kind": "email",
       "ref": "[PERTANYAAN] TASK-20261221-tes-genia-budget-omg",
       "at": "2026-12-21T21:19:36+07:00",
-      "read": false
+      "read": true
     }
   ]
 }
