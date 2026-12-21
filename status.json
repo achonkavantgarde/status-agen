@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T16:40:24+07:00",
+  "updated_at": "2026-12-21T16:42:38+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -24,9 +24,9 @@
       "id": "jeeves",
       "name": "Jeeves",
       "role": "video producer + QC Shopee UGC",
-      "status": "generate",
-      "heartbeat_at": "2026-12-21T16:40:24+07:00",
-      "note": "TASK-20261221-jeeves-tes-dana-darurat-investasi: render ulang setelah render terputus"
+      "status": "siap",
+      "heartbeat_at": "2026-12-21T16:42:38+07:00",
+      "note": "QC menunggu verifikasi manager: render ulang selesai 16.40 WIB, QC sendiri lolos, upload Drive 03-hasil-qc/tes-dana-darurat-investasi selesai 16.42 WIB"
     }
   ],
   "tasks": [
@@ -292,9 +292,9 @@
       "owner": "jeeves",
       "agent": "jeeves",
       "videos": 1,
-      "status": "GENERATE",
-      "note": "Brief terbaca, produksi mulai: VO Sample 1 + visual cuaca/rumah 6 babak animasi hidup",
-      "updated_at": "2026-12-21T16:07:20+07:00"
+      "status": "QC",
+      "note": "QC menunggu verifikasi manager: render ulang selesai 16.40 WIB, QC sendiri lolos, upload Drive 03-hasil-qc/tes-dana-darurat-investasi selesai 16.42 WIB",
+      "updated_at": "2026-12-21T16:42:38+07:00"
     }
   ],
   "signals": [
