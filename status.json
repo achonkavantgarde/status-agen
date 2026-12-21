@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T10:09:47+07:00",
+  "updated_at": "2026-12-21T10:12:42+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -24,9 +24,9 @@
       "id": "jeeves",
       "name": "Jeeves",
       "role": "video producer + QC Shopee UGC",
-      "status": "siap",
-      "heartbeat_at": "2026-12-21T09:52:49+07:00",
-      "note": "Folder Drive Koordinasi FP - Jeeves terverifikasi bisa dibuka, 5 subfolder lengkap, konfirmasi email terkirim"
+      "status": "bekerja",
+      "heartbeat_at": "2026-12-21T10:12:42+07:00",
+      "note": "Tes FP Kampung ep.8 diklaim Jeeves, membaca brief"
     }
   ],
   "tasks": [
@@ -252,9 +252,9 @@
       "owner": "jeeves",
       "agent": "jeeves",
       "videos": 1,
-      "status": "BARU",
-      "note": "Tes eksperimen 2 1 case: klaim board <10 menit, heartbeat tahap, hasil QC menunggu verifikasi manager, tanpa publish",
-      "updated_at": "2026-12-21T09:59:32+07:00"
+      "status": "DIKLAIM",
+      "note": "Tes FP Kampung ep.8 diklaim Jeeves, membaca brief",
+      "updated_at": "2026-12-21T10:12:42+07:00"
     }
   ],
   "signals": [
