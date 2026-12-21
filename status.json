@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T20:12:15+07:00",
+  "updated_at": "2026-12-21T20:12:27+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -25,7 +25,7 @@
       "name": "Jeeves",
       "role": "video producer + QC Shopee UGC",
       "status": "siap",
-      "heartbeat_at": "2026-12-21T20:09:41+07:00",
+      "heartbeat_at": "2026-12-21T20:12:27+07:00",
       "note": "Batch litfin 01-10 upload lengkap, 09-10 QC menunggu verifikasi manager, laporan akhir email terkirim"
     }
   ],
@@ -2692,7 +2692,7 @@
       "to": "jeeves",
       "ref": "Litfin 09 minimum kartu kredit PASS QC lapis 2 SELESAI, lanjut 10, belum publish/jadwal",
       "at": "2026-12-21T20:12:09+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261221-2012-muse-litfin09-10-qc",
