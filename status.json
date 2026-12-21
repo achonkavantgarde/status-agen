@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T20:05:47+07:00",
+  "updated_at": "2026-12-21T20:07:03+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -25,7 +25,7 @@
       "name": "Jeeves",
       "role": "video producer + QC Shopee UGC",
       "status": "GENERATE",
-      "heartbeat_at": "2026-12-21T20:05:47+07:00",
+      "heartbeat_at": "2026-12-21T20:07:03+07:00",
       "note": "Litfin 10 contact sheet QC lolos, render penuh mulai"
     }
   ],
@@ -2656,7 +2656,7 @@
       "to": "jeeves",
       "ref": "Tes dana darurat vs investasi SELESAI, sudah publish Kampung Sebelah 19.46 WIB label AI aktif",
       "at": "2026-12-21T20:05:17+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261221-2007-muse-litfin07-08-qc",
