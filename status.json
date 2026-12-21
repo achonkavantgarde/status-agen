@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T11:16:52+07:00",
+  "updated_at": "2026-12-21T11:17:38+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -272,9 +272,9 @@
       "owner": "jeeves",
       "agent": "jeeves",
       "videos": 1,
-      "status": "GENERATE",
-      "note": "Revisi QC manager diklaim 11:17 WIB: pill zona aman, cover judul utuh satu pill, bebek pindah dari kepala Bunda, botol Bu Lastri terlihat; pilot Si Fulan tetap antre",
-      "updated_at": "2026-12-21T11:16:52+07:00"
+      "status": "GAGAL",
+      "note": "DITUTUP GAGAL keputusan Fauzan 11.17 WIB: v2 belum lolos QC (teks/cover terpotong), jangan revisi/publish/jadwal lagi. Fokus pindah ke pilot benchmark Si Fulan.",
+      "updated_at": "2026-12-21T11:17:38+07:00"
     }
   ],
   "signals": [
@@ -1791,6 +1791,15 @@
       "kind": "task",
       "ref": "TASK-20261221-jeeves-training-revisi-ep8v2 revisi QC diterima 11:15, perbaiki 4 cacat, mulai render",
       "at": "2026-12-21T11:16:44+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-1118-close-v2-gagal-jeeves",
+      "kind": "tutup_task",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "TASK-20261221-jeeves-training-revisi-ep8v2 DITUTUP GAGAL keputusan Fauzan 11.17 WIB, jangan revisi lagi; fokus pilot Si Fulan mulai sekarang",
+      "at": "2026-12-21T11:17:38+07:00",
       "read": false
     }
   ]
