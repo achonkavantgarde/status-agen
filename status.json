@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T11:08:47+07:00",
+  "updated_at": "2026-12-21T11:08:54+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -24,9 +24,9 @@
       "id": "jeeves",
       "name": "Jeeves",
       "role": "video producer + QC Shopee UGC",
-      "status": "GENERATE",
-      "heartbeat_at": "2026-12-21T11:08:47+07:00",
-      "note": "TASK-20261221-jeeves-training-revisi-ep8v2 hasil v2 jadi, QC sendiri, mulai upload Drive"
+      "status": "diklaim",
+      "heartbeat_at": "2026-12-21T11:08:54+07:00",
+      "note": "TASK-20261221-jeeves-training-revisi-ep8v2 claimed, waiting for Fauzan confirmation before production; TASK-20261221-jeeves-pilot-explainer-sifulan queued after v2"
     }
   ],
   "tasks": [
@@ -1737,6 +1737,15 @@
       "kind": "task",
       "ref": "TASK-20261221-jeeves-training-revisi-ep8v2 hasil v2 jadi, QC sendiri, mulai upload Drive",
       "at": "2026-12-21T11:08:47+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-110854-jeeves",
+      "from": "jeeves",
+      "to": "muse",
+      "kind": "task",
+      "ref": "TASK-20261221-jeeves-pilot-explainer-sifulan queue accepted, brief verified in Drive 01-inbox-tugas, production not started, waiting for v2 completion, manager second-layer QC pass, and manager start signal",
+      "at": "2026-12-21T11:08:54+07:00",
       "read": false
     }
   ]
