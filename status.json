@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T20:04:54+07:00",
+  "updated_at": "2026-12-21T20:05:17+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -287,16 +287,6 @@
       "updated_at": "2026-12-21T16:05:50+07:00"
     },
     {
-      "id": "TASK-20261221-jeeves-tes-dana-darurat-investasi",
-      "title": "Tes dana darurat vs investasi - revisi layout teks v2",
-      "owner": "jeeves",
-      "agent": "jeeves",
-      "videos": 1,
-      "status": "QC",
-      "note": "Revisi layout teks v2 selesai: headline margin aman, EMBER utuh, DOMPET HARIAN utuh, kotak 3 JT x 3-6 BULAN = 9-18 JT utuh, sapu teks tertutup/terpotong; MP4 1080x1920 83,5 dtk QC sendiri lolos, upload Drive 03-hasil-qc/tes-dana-darurat-investasi-v2 selesai 17.57 WIB. QC menunggu verifikasi manager, tidak publish/jadwal.",
-      "updated_at": "2026-12-21T17:57:17+07:00"
-    },
-    {
       "id": "TASK-20261221-jeeves-litfin-07",
       "title": "Literasi finansial 07 - Bunga berbunga bola salju",
       "agent": "jeeves",
@@ -375,6 +365,16 @@
       "status": "SELESAI",
       "note": "QC lapis 2 manager PASS: MP4 asli 1080x1920 80,3 dtk, contact sheet headline/subtitle/teks utuh, audio AAC ada, F0 laporan Jeeves 102,2 Hz. Tidak publish/jadwal, menunggu batch lengkap.",
       "updated_at": "2026-12-21T19:55:27+07:00"
+    },
+    {
+      "id": "TASK-20261221-jeeves-tes-dana-darurat-investasi",
+      "title": "Tes dana darurat vs investasi - revisi layout teks v2",
+      "owner": "jeeves",
+      "agent": "jeeves",
+      "videos": 1,
+      "status": "SELESAI",
+      "note": "PASS QC lapis 2 manager. Atas perintah Fauzan dipublish ke Page Kampung Sebelah pivot literasi finansial 21 Des 2026 19.46 WIB, label AI aktif terverifikasi. Kartu dipindah ke SELESAI atas perintah Fauzan 20.05 WIB.",
+      "updated_at": "2026-12-21T20:05:17+07:00"
     }
   ],
   "signals": [
@@ -2647,6 +2647,15 @@
       "kind": "progress",
       "ref": "Litfin 09 contact sheet QC lolos, render penuh mulai",
       "at": "2026-12-21T20:01:27+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-2005-dana-darurat-selesai-jeeves",
+      "kind": "selesai",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "Tes dana darurat vs investasi SELESAI, sudah publish Kampung Sebelah 19.46 WIB label AI aktif",
+      "at": "2026-12-21T20:05:17+07:00",
       "read": false
     }
   ]
