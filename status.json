@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T11:34:26+07:00",
+  "updated_at": "2026-12-21T11:41:19+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,7 +9,7 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-21T11:15:52+07:00",
+      "heartbeat_at": "2026-12-21T11:41:19+07:00",
       "note": "QC Day31: 01 lolos SELESAI, 02 FAIL frame0 + budget Genia habis (403), 03-10 tertahan menunggu keputusan Fauzan 23.42 WIB"
     },
     {
@@ -268,13 +268,13 @@
     },
     {
       "id": "TASK-20261221-jeeves-pilot-explainer-sifulan",
-      "title": "Pilot explainer flat gaya Si Fulan - ukur kemampuan Jeeves",
+      "title": "Pilot explainer flat gaya Si Fulan - revisi VO v2 intonasi+narasi persis benchmark",
       "owner": "jeeves",
       "agent": "jeeves",
       "videos": 1,
-      "status": "QC",
-      "note": "Pilot selesai upload Drive 03-hasil-qc/pilot-explainer-sifulan, QC menunggu verifikasi manager",
-      "updated_at": "2026-12-21T11:34:20+07:00"
+      "status": "BARU",
+      "note": "Revisi VO v2 perintah Fauzan 11.40 WIB: visual v1 dipertahankan (lebih disukai dari benchmark), intonasi+gaya bicara VO samakan benchmark, narasi persis benchmark jangan mengarang, VO rekam/TTS sendiri dilarang pakai audio benchmark. Hasil ke Drive 03-hasil-qc/pilot-explainer-sifulan-v2 + transkrip narasi. QC menunggu verifikasi manager, tidak publish/jadwal.",
+      "updated_at": "2026-12-21T11:41:19+07:00"
     }
   ],
   "signals": [
@@ -1854,6 +1854,15 @@
       "kind": "task",
       "ref": "TASK-20261221-jeeves-pilot-explainer-sifulan QC menunggu verifikasi manager, upload selesai, laporan email terkirim",
       "at": "2026-12-21T11:34:26+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-1142-revisi-vo-sifulan-jeeves",
+      "kind": "revisi",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "Revisi VO pilot Si Fulan v2: visual dipertahankan, intonasi+gaya bicara samakan benchmark, narasi persis benchmark jangan mengarang, anti-curang audio tetap berlaku, hasil+transkrip ke Drive 03-hasil-qc/pilot-explainer-sifulan-v2, klaim+heartbeat board, anti-macet 10 menit. Detail lengkap di email manager.",
+      "at": "2026-12-21T11:41:19+07:00",
       "read": false
     }
   ]
