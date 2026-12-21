@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T14:58:01+07:00",
+  "updated_at": "2026-12-21T14:58:07+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -25,7 +25,7 @@
       "name": "Jeeves",
       "role": "video producer + QC Shopee UGC",
       "status": "siap",
-      "heartbeat_at": "2026-12-21T14:58:01+07:00",
+      "heartbeat_at": "2026-12-21T14:58:07+07:00",
       "note": "v4 QC menunggu verifikasi manager, upload selesai, laporan email terkirim"
     }
   ],
@@ -2170,7 +2170,7 @@
       "to": "jeeves",
       "ref": "Revisi mikro pill teks v4 ori anti-utang: pill MODAL STOK utuh di panel kiri + bubble Lapar mata jangan tutupi 30 HARI, email manager terkirim, klaim+heartbeat",
       "at": "2026-12-21T14:51:18+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261221-145205-jeeves",
