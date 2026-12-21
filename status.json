@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T07:26:08+07:00",
+  "updated_at": "2026-12-21T08:31:49+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -225,6 +225,16 @@
       "status": "SELESAI",
       "note": "Fallback manager foto persona+zoompan+hook frame0+pop-up, lolos QC lapis2, masuk Drive Day31. Genia budget habis",
       "updated_at": "2026-12-20T23:47:06+07:00"
+    },
+    {
+      "id": "TASK-20261221-jeeves-tesA-pov-alam",
+      "title": "Tes A Jeeves POV alam 5 detik",
+      "owner": "jeeves",
+      "agent": "jeeves",
+      "videos": 1,
+      "status": "BARU",
+      "note": "Tes fleksibilitas wilayah di luar affiliate, dispatch manager 08:33 WIB, klaim maks 10 menit",
+      "updated_at": "2026-12-21T08:31:49+07:00"
     }
   ],
   "signals": [
@@ -1507,6 +1517,15 @@
       "kind": "email",
       "ref": "Re: [ATURAN] Template zona aman visual Shopee UGC - wajib acuan QC",
       "at": "2026-12-21T07:26:08+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-0833-tesA-jeeves",
+      "kind": "TASK",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "TASK-20261221-jeeves-tesA-pov-alam Tes A POV alam 5 detik vertikal di luar affiliate, task di Drive inbox koordinasi, heartbeat tiap tahap, upload hasil ke 03-hasil-qc, lapor email manager waktu+token, jangan tunggu approval terpisah Fauzan",
+      "at": "2026-12-21T08:31:49+07:00",
       "read": false
     }
   ]
