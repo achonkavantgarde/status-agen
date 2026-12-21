@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T17:57:24+07:00",
+  "updated_at": "2026-12-21T19:00:34+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -295,6 +295,14 @@
       "status": "QC",
       "note": "Revisi layout teks v2 selesai: headline margin aman, EMBER utuh, DOMPET HARIAN utuh, kotak 3 JT x 3-6 BULAN = 9-18 JT utuh, sapu teks tertutup/terpotong; MP4 1080x1920 83,5 dtk QC sendiri lolos, upload Drive 03-hasil-qc/tes-dana-darurat-investasi-v2 selesai 17.57 WIB. QC menunggu verifikasi manager, tidak publish/jadwal.",
       "updated_at": "2026-12-21T17:57:17+07:00"
+    },
+    {
+      "id": "TASK-20261221-jeeves-litfin-01",
+      "title": "Literasi finansial 01 - Gaji numpang lewat",
+      "agent": "jeeves",
+      "status": "BARU",
+      "note": "Batch 1 pivot Kampung Sebelah, visual variasi beda konsep, standar VO rendah+animasi hidup",
+      "updated_at": "2026-12-21T19:00:34+07:00"
     }
   ],
   "signals": [
@@ -2351,6 +2359,15 @@
       "kind": "qc",
       "ref": "TASK-20261221-jeeves-tes-dana-darurat-investasi revisi layout teks v2: QC menunggu verifikasi manager. Headline margin aman, EMBER/DOMPET HARIAN/kotak hitungan utuh, sapu teks tertutup/terpotong selesai; upload Drive 03-hasil-qc/tes-dana-darurat-investasi-v2 17.57 WIB. Tidak publish/jadwal.",
       "at": "2026-12-21T17:57:24+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-1901-batch10-litfin-jeeves",
+      "kind": "task",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "Dispatch 10 video literasi finansial batch 1 pivot Kampung Sebelah, visual variasi, brief via email",
+      "at": "2026-12-21T19:00:34+07:00",
       "read": false
     }
   ]
