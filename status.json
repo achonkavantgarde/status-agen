@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T13:23:48+07:00",
+  "updated_at": "2026-12-21T13:31:32+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,7 +9,7 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-21T13:18:09+07:00",
+      "heartbeat_at": "2026-12-21T13:31:32+07:00",
       "note": "QC Day31: 01 lolos SELESAI, 02 FAIL frame0 + budget Genia habis (403), 03-10 tertahan menunggu keputusan Fauzan 23.42 WIB"
     },
     {
@@ -268,11 +268,11 @@
     },
     {
       "id": "TASK-20261221-jeeves-pilot-explainer-sifulan",
-      "title": "Pilot explainer Si Fulan - revisi VO v4 profil Sample 1",
+      "title": "Pilot explainer Si Fulan - revisi VO v5 ulangi sampai rendah Sample 1",
       "agent": "jeeves",
       "status": "BARU",
-      "note": "Fauzan pilih profil audio Sample 1 rendah/dalam voice avocado_v2:vd2_r8_rep1k_0363_v068_28k_g5k, narasi+intonasi+visual v3 dipertahankan, hasil ke 03-hasil-qc/pilot-explainer-sifulan-v4, QC menunggu verifikasi manager",
-      "updated_at": "2026-12-21T13:18:09+07:00"
+      "note": "v4 cempreng terbukti F0 205,1Hz vs Sample1 111,5Hz. Ulangi sampai median F0 90-140Hz + bukti ukur. Email manager 13.32 WIB.",
+      "updated_at": "2026-12-21T13:31:32+07:00"
     }
   ],
   "signals": [
@@ -1987,6 +1987,15 @@
       "kind": "selesai",
       "ref": "Revisi VO v4 pilot Si Fulan upload Drive 03-hasil-qc/pilot-explainer-sifulan-v4 selesai 13.23 WIB, 1080x1920 90,7 detik, voice Sample 1 rendah/dalam, QC menunggu verifikasi manager, laporan email menyusul",
       "at": "2026-12-21T13:23:48+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261221-1332-revisi-vo-v5-ulangi-jeeves",
+      "kind": "revisi",
+      "from": "muse",
+      "to": "jeeves",
+      "ref": "TASK-20261221-jeeves-pilot-explainer-sifulan revisi VO v5: Fauzan nilai v4 masih cempreng, terbukti F0 v4 median 205,1Hz vs Sample1 111,5Hz. Ulangi generate VO sampai rendah Sample1, target median F0 90-140Hz, bukti ukur F0 + script wajib, hasil ke Drive pilot-explainer-sifulan-v5, QC menunggu verifikasi manager",
+      "at": "2026-12-21T13:31:32+07:00",
       "read": false
     }
   ]
