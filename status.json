@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T21:17:07+07:00",
+  "updated_at": "2026-12-21T21:18:35+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "bekerja",
-      "heartbeat_at": "2026-12-21T21:17:07+07:00",
+      "heartbeat_at": "2026-12-21T21:18:35+07:00",
       "note": "21 Dec 21:17 WIB submission pertama gagal sebelum render karena typo path referensi 03 (bukan budget/403, tidak ada render); path dikoreksi, satu attempt generate sebenarnya dijalankan, tanpa retry bila ditolak budget"
     },
     {
@@ -382,9 +382,9 @@
       "owner": "genia",
       "agent": "genia",
       "videos": 1,
-      "status": "GENERATE",
-      "note": "21 Dec 21:15 WIB generate dimulai satu attempt tes budget OMG; jeda klaim ke generate karena approval pindah folder Drive",
-      "updated_at": "2026-12-21T21:15:02+07:00"
+      "status": "GAGAL",
+      "note": "21 Dec 21:18 WIB satu attempt render ditolak 403 video_not_available region, tanpa retry sesuai brief, laporan+email ke manager menyusul",
+      "updated_at": "2026-12-21T21:18:35+07:00"
     }
   ],
   "signals": [
