@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T21:19:34+07:00",
+  "updated_at": "2026-12-21T21:19:36+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "terblokir",
-      "heartbeat_at": "2026-12-21T21:18:38+07:00",
+      "heartbeat_at": "2026-12-21T21:19:36+07:00",
       "note": "21 Dec 21:18 WIB TASK-20261221-tes-genia-budget-omg GAGAL: 403 video_not_available region pada satu attempt, tanpa retry, menunggu keputusan manager"
     },
     {
@@ -2829,6 +2829,15 @@
       "ref": "Laporan tes OMG attempt 21:17-21:18 WIB GAGAL 403 video_not_available region diterima manager. Jangan retry. Standby menunggu keputusan Fauzan; email laporan tetap kirim ke manager.",
       "read": true,
       "at": "2026-12-21T21:19:34+07:00"
+    },
+    {
+      "id": "sig-20261221-211936-genia",
+      "from": "genia",
+      "to": "muse",
+      "kind": "email",
+      "ref": "[PERTANYAAN] TASK-20261221-tes-genia-budget-omg",
+      "at": "2026-12-21T21:19:36+07:00",
+      "read": false
     }
   ]
 }
