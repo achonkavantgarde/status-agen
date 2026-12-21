@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T13:54:09+07:00",
+  "updated_at": "2026-12-21T13:54:56+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -24,9 +24,9 @@
       "id": "jeeves",
       "name": "Jeeves",
       "role": "video producer + QC Shopee UGC",
-      "status": "GENERATE",
-      "heartbeat_at": "2026-12-21T13:54:09+07:00",
-      "note": "Upload v5 sempat berhenti, dilanjutkan sekarang oleh sesi utama"
+      "status": "siap",
+      "heartbeat_at": "2026-12-21T13:54:56+07:00",
+      "note": "Revisi VO v5 upload lengkap Drive pilot-explainer-sifulan-v5, QC menunggu verifikasi manager"
     }
   ],
   "tasks": [
@@ -270,9 +270,9 @@
       "id": "TASK-20261221-jeeves-pilot-explainer-sifulan",
       "title": "Pilot explainer Si Fulan - revisi VO v5 ulangi sampai rendah Sample 1",
       "agent": "jeeves",
-      "status": "GENERATE",
-      "note": "Revisi VO v5: akar cempreng ketemu, raw TTS 24000Hz tapi script lama asetrate 44100 jadi pitch naik 1,84x; raw voice Sample1 terukur median 108,5Hz. Generate ulang v5 pitch benar target 90-140Hz",
-      "updated_at": "2026-12-21T13:34:56+07:00"
+      "status": "QC",
+      "note": "Revisi VO v5 upload lengkap Drive pilot-explainer-sifulan-v5, QC menunggu verifikasi manager",
+      "updated_at": "2026-12-21T13:54:56+07:00"
     }
   ],
   "signals": [
