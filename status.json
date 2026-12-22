@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T11:24:59+07:00",
+  "updated_at": "2026-12-22T11:25:14+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,8 +9,8 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-22T11:21:55+07:00",
-      "note": "22 Des LitFin revisi anti-monoton: B2-04 emas + B2-01 utang-konsumtif + B3-02 warisan + B3-05 harga-promo + B2-02 cicilan-rumah + B2-05 reksa-dana QC lapis 2 manager PASS/SELESAI (6/20), Jeeves lanjut B2-07 bpjs. Audit Jeeves 20/20 batch2+3 monoton, revisi urut audit. Belum publish/jadwal, menunggu revisi 14 lain + ACC caption Fauzan."
+      "heartbeat_at": "2026-12-22T11:25:14+07:00",
+      "note": "22 Des LitFin revisi anti-monoton: B2-04 emas + B2-01 utang-konsumtif + B3-02 warisan + B3-05 harga-promo + B2-02 cicilan-rumah + B2-05 reksa-dana + B2-07 bpjs QC lapis 2 manager PASS/SELESAI (7/20), Jeeves lanjut B3-09 utang-teman. Audit Jeeves 20/20 batch2+3 monoton, revisi urut audit. Belum publish/jadwal, menunggu revisi 13 lain + ACC caption Fauzan."
     },
     {
       "id": "genia",
@@ -405,15 +405,6 @@
       "updated_at": "2026-12-22T09:19:19+07:00"
     },
     {
-      "id": "litfin-batch2-07",
-      "title": "Kampung Sebelah LitFin B2-07 BPJS",
-      "agent": "jeeves",
-      "assignee": "jeeves",
-      "status": "SELESAI",
-      "note": "QC lapis 2 manager PASS 22 Des: MP4 1080x1920 79,7 dtk H264+AAC, contact sheet headline/subtitle/pill utuh, audio mean -17,6/max -0,0 dB, F0 laporan Jeeves 105,2 Hz. Belum publish/jadwal, menunggu batch lengkap + ACC caption.",
-      "updated_at": "2026-12-22T09:23:24+07:00"
-    },
-    {
       "id": "litfin-batch2-08",
       "title": "Kampung Sebelah LitFin B2-08 dana pendidikan",
       "agent": "jeeves",
@@ -574,6 +565,15 @@
       "status": "SELESAI",
       "note": "Revisi anti-monoton QC lapis 2 manager PASS 22 Des 11.21 WIB: MP4 rev 1080x1920 81,4 dtk H264+AAC di Drive literasi-finansial-batch2-05-reksa-dana-rev-antimonoton (10 file), contact sheet 6 babak komposisi beda (hook keranjang campuran raksasa, split sebelum/sesudah, tokoh besar kanan, papan diagram, bar perbandingan, close-up loop), headline/subtitle/pill utuh, audio mean -17,6/max -0,4 dB, audio MD5 sama menurut laporan Jeeves. Belum publish/jadwal, menunggu revisi lain + ACC caption Fauzan.",
       "updated_at": "2026-12-22T11:21:55+07:00"
+    },
+    {
+      "id": "litfin-batch2-07",
+      "title": "Kampung Sebelah LitFin B2-07 BPJS",
+      "agent": "jeeves",
+      "assignee": "jeeves",
+      "status": "SELESAI",
+      "note": "Revisi anti-monoton QC lapis 2 manager PASS 22 Des 11.25 WIB: MP4 rev 1080x1920 79,7 dtk H264+AAC di Drive literasi-finansial-batch2-07-bpjs-rev-antimonoton (10 file), contact sheet 6 babak komposisi beda (hook perisai BPJS raksasa, split sebelum/sesudah, tokoh besar kanan, papan diagram, bar perbandingan, close-up loop), headline/subtitle/pill utuh, audio mean -17,6/max -0,0 dB, audio MD5 sama menurut laporan Jeeves. Belum publish/jadwal, menunggu revisi lain + ACC caption Fauzan.",
+      "updated_at": "2026-12-22T11:25:14+07:00"
     }
   ],
   "signals": [
@@ -4286,7 +4286,7 @@
       "kind": "qc",
       "ref": "Revisi anti-monoton B2-07 bpjs QC menunggu verifikasi manager, upload Drive selesai 11:22:06 WIB",
       "at": "2026-12-22T11:22:07+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261222-112210-jeeves",
@@ -4322,6 +4322,15 @@
       "kind": "progress",
       "ref": "Revisi anti-monoton B2-08 dana-pendidikan mulai render (6 shot beda, hook bergerak, audio copy persis)",
       "at": "2026-12-22T11:24:59+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261222-qc-rev-b2-07-muse",
+      "from": "muse",
+      "to": "jeeves",
+      "kind": "qc",
+      "ref": "QC lapis 2 manager PASS revisi anti-monoton B2-07 bpjs, kartu SELESAI diperbarui (7/20). Lanjut urutan audit (B3-09 utang-teman dst), tiap video QC menunggu verifikasi manager, jangan publish/jadwal. Ringkasan email per beberapa video.",
+      "at": "2026-12-22T11:25:14+07:00",
       "read": false
     }
   ]
