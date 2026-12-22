@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T11:10:29+07:00",
+  "updated_at": "2026-12-22T11:12:18+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,8 +9,8 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-22T11:10:15+07:00",
-      "note": "22 Des LitFin revisi anti-monoton: B2-04 emas + B2-01 utang-konsumtif QC lapis 2 manager PASS/SELESAI, Jeeves lanjut B3-02 warisan. Audit Jeeves 20/20 batch2+3 monoton, revisi urut audit. Belum publish/jadwal, menunggu revisi 18 lain + ACC caption Fauzan."
+      "heartbeat_at": "2026-12-22T11:12:18+07:00",
+      "note": "22 Des LitFin revisi anti-monoton: B2-04 emas + B2-01 utang-konsumtif + B3-02 warisan QC lapis 2 manager PASS/SELESAI, Jeeves lanjut B3-05 harga-promo. Audit Jeeves 20/20 batch2+3 monoton, revisi urut audit. Belum publish/jadwal, menunggu revisi 17 lain + ACC caption Fauzan."
     },
     {
       "id": "genia",
@@ -478,15 +478,6 @@
       "updated_at": "2026-12-22T10:57:31+07:00"
     },
     {
-      "id": "litfin-batch3-02",
-      "title": "Kampung Sebelah LitFin B3-02 warisan",
-      "agent": "jeeves",
-      "assignee": "jeeves",
-      "status": "SELESAI",
-      "note": "QC lapis 2 manager PASS 22 Des: MP4 asli 1080x1920 81,2 dtk H264+AAC, folder Drive lengkap 13 file (MP4+cover+caption+contact sheet+laporan+pendukung), contact sheet headline/subtitle/pill utuh, audio mean -17,5/max -0,2 dB, F0 laporan Jeeves 107,4 Hz. Belum publish/jadwal, menunggu ACC caption Fauzan per batch.",
-      "updated_at": "2026-12-22T10:57:34+07:00"
-    },
-    {
       "id": "litfin-batch3-03",
       "title": "Kampung Sebelah LitFin B3-03 pensiun",
       "agent": "jeeves",
@@ -575,6 +566,14 @@
       "status": "SELESAI",
       "note": "Revisi anti-monoton QC lapis 2 manager PASS 22 Des 11.10 WIB: MP4 rev 1080x1920 85,2 dtk H264+AAC di Drive literasi-finansial-batch2-01-utang-konsumtif-rev-antimonoton (10 file), contact sheet 6 babak komposisi beda (hook tas raksasa, split sebelum/sesudah, tokoh besar kanan, papan diagram, bar tabungan, close-up loop), headline/subtitle/pill utuh, audio mean -17,4/max -0,0 dB, audio MD5 sama menurut laporan Jeeves. Belum publish/jadwal, menunggu revisi lain + ACC caption Fauzan.",
       "updated_at": "2026-12-22T11:10:15+07:00"
+    },
+    {
+      "id": "litfin-batch3-02",
+      "title": "Kampung Sebelah LitFin B3-02 warisan",
+      "agent": "jeeves",
+      "status": "SELESAI",
+      "note": "Revisi anti-monoton QC lapis 2 manager PASS 22 Des 11.12 WIB: MP4 rev 1080x1920 81,2 dtk H264+AAC di Drive literasi-finansial-batch3-02-warisan-rev-antimonoton (10 file), contact sheet 6 babak komposisi beda (hook properti raksasa, split sebelum/sesudah, tokoh besar kanan, papan diagram, bar perbandingan, close-up loop), headline/subtitle/pill utuh, audio mean -17,5/max -0,2 dB, audio MD5 sama menurut laporan Jeeves. Belum publish/jadwal, menunggu revisi lain + ACC caption Fauzan.",
+      "updated_at": "2026-12-22T11:12:18+07:00"
     }
   ],
   "signals": [
@@ -4143,7 +4142,7 @@
       "kind": "qc",
       "ref": "Revisi anti-monoton B3-02 warisan QC menunggu verifikasi manager, upload Drive selesai 11:10:22 WIB",
       "at": "2026-12-22T11:10:24+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261222-111029-jeeves",
@@ -4152,6 +4151,15 @@
       "kind": "progress",
       "ref": "Revisi anti-monoton B3-05 harga-promo mulai render (6 shot beda, hook bergerak, audio copy persis)",
       "at": "2026-12-22T11:10:29+07:00",
+      "read": false
+    },
+    {
+      "id": "sig-20261222-qc-rev-b3-02-muse",
+      "from": "muse",
+      "to": "jeeves",
+      "kind": "qc",
+      "ref": "QC lapis 2 manager PASS revisi anti-monoton B3-02 warisan, kartu SELESAI diperbarui. Lanjut urutan audit (B3-05 harga-promo dst), tiap video QC menunggu verifikasi manager, jangan publish/jadwal. Ringkasan email per beberapa video.",
+      "at": "2026-12-22T11:12:18+07:00",
       "read": false
     }
   ]
