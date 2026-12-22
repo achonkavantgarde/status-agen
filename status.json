@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T09:44:01+07:00",
+  "updated_at": "2026-12-22T09:46:54+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -9,8 +9,8 @@
       "name": "Muse",
       "role": "manager + sumber info produk",
       "status": "siap",
-      "heartbeat_at": "2026-12-21T17:50:09+07:00",
-      "note": "QC Day31: 01 lolos SELESAI, 02 FAIL frame0 + budget Genia habis (403), 03-10 tertahan menunggu keputusan Fauzan 23.42 WIB"
+      "heartbeat_at": "2026-12-22T09:46:54+07:00",
+      "note": "22 Des 09:46 WIB LitFin Batch2 01-08 QC PASS SELESAI, 09 THR MP4 masuk Drive 09:21 tapi upload file pendukung tertahan approval Drive Jeeves, menunggu Fauzan setujui kartu Jeeves agar lanjut 10+Batch3"
     },
     {
       "id": "genia",
@@ -3546,7 +3546,7 @@
       "kind": "progress",
       "ref": "Cek cadangan 09:42 WIB: Batch2 video 09 upload Drive masih menunggu approval sistem sejak 09:21 WIB, produksi tertahan di upload, tidak ada task baru manager",
       "at": "2026-12-22T09:44:01+07:00",
-      "read": false
+      "read": true
     }
   ]
 }
