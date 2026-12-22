@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T09:23:24+07:00",
+  "updated_at": "2026-12-22T09:23:26+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -387,14 +387,6 @@
       "updated_at": "2026-12-21T21:18:35+07:00"
     },
     {
-      "id": "litfin-batch2-08",
-      "title": "Kampung Sebelah LitFin B2-08 dana pendidikan",
-      "assignee": "jeeves",
-      "status": "assigned",
-      "note": "Produksi explainer, QC manager",
-      "updated_at": "2026-12-22T08:13:52+07:00"
-    },
-    {
       "id": "litfin-batch2-09",
       "title": "Kampung Sebelah LitFin B2-09 THR",
       "assignee": "jeeves",
@@ -562,6 +554,15 @@
       "status": "SELESAI",
       "note": "QC lapis 2 manager PASS 22 Des: MP4 1080x1920 79,7 dtk H264+AAC, contact sheet headline/subtitle/pill utuh, audio mean -17,6/max -0,0 dB, F0 laporan Jeeves 105,2 Hz. Belum publish/jadwal, menunggu batch lengkap + ACC caption.",
       "updated_at": "2026-12-22T09:23:24+07:00"
+    },
+    {
+      "id": "litfin-batch2-08",
+      "title": "Kampung Sebelah LitFin B2-08 dana pendidikan",
+      "agent": "jeeves",
+      "assignee": "jeeves",
+      "status": "SELESAI",
+      "note": "QC lapis 2 manager PASS 22 Des: MP4 1080x1920 76,9 dtk H264+AAC, contact sheet headline/subtitle/pill utuh, audio mean -17,7/max -0,4 dB, F0 laporan Jeeves 104,0 Hz. Belum publish/jadwal, menunggu batch lengkap + ACC caption.",
+      "updated_at": "2026-12-22T09:23:26+07:00"
     }
   ],
   "signals": [
