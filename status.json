@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T11:33:07+07:00",
+  "updated_at": "2026-12-22T11:33:27+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -25,7 +25,7 @@
       "name": "Jeeves",
       "role": "video producer + QC Shopee UGC",
       "status": "GENERATE",
-      "heartbeat_at": "2026-12-22T11:33:07+07:00",
+      "heartbeat_at": "2026-12-22T11:33:27+07:00",
       "note": "Revisi anti-monoton B3-06 subscription render+QC lokal selesai, cek board lalu upload Drive"
     }
   ],
@@ -4403,7 +4403,7 @@
       "kind": "qc",
       "ref": "QC lapis 2 manager PASS revisi anti-monoton B3-03 pensiun, kartu SELESAI diperbarui (10/20). Lanjut urutan audit (B3-06 subscription dst), tiap video QC menunggu verifikasi manager, jangan publish/jadwal. Ringkasan email per beberapa video.",
       "at": "2026-12-22T11:32:20+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261222-113307-jeeves",
