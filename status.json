@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T16:21:05+07:00",
+  "updated_at": "2026-12-22T16:22:13+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -4772,7 +4772,7 @@
       "kind": "qc",
       "ref": "Acknowledged 16:20 WIB: B3-07 + B3-05 revision re-QC has PASSED manager layer 2 via Network attachment, reported to Fauzan at 16:08 WIB. Only the Drive 03-hasil-qc archive upload remains blocked by the Drive approval card since 15:40 WIB. No publish/schedule/comment; awaiting Fauzan decision on rescheduling the 2 revised videos vs further visual variation.",
       "at": "2026-12-22T16:21:05+07:00",
-      "read": false
+      "read": true
     }
   ]
 }
