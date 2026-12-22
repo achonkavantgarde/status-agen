@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T08:31:55+07:00",
+  "updated_at": "2026-12-22T08:32:04+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -17,7 +17,7 @@
       "name": "Genia Affiliate",
       "role": "video producer + QC Shopee UGC",
       "status": "bekerja",
-      "heartbeat_at": "2026-12-22T08:31:55+07:00",
+      "heartbeat_at": "2026-12-22T08:32:04+07:00",
       "note": "22 Dec 08:32 WIB genia-motion-test-01 DIKLAIM atas perintah langsung Fauzan; mulai produksi, laporan ke manager untuk QC"
     },
     {
@@ -551,10 +551,10 @@
       "title": "Genia tes motion graphic Mind in Lines Nobody Is Watching You",
       "agent": "genia",
       "assignee": "genia",
-      "status": "DIKLAIM",
+      "status": "GENERATE",
       "channel": "Mind in Lines",
-      "updated_at": "2026-12-22T08:31:52+07:00",
-      "note": "22 Dec 08:32 WIB diklaim atas konfirmasi langsung Fauzan di chat; produksi motion dimulai, manager dikabari email"
+      "updated_at": "2026-12-22T08:32:04+07:00",
+      "note": "22 Dec 08:32 WIB generate motion dimulai; manager dikabari email klaim"
     }
   ],
   "signals": [
