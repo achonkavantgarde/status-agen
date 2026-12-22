@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T09:23:26+07:00",
+  "updated_at": "2026-12-22T09:23:29+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -483,16 +483,6 @@
       "updated_at": "2026-12-22T08:14:23+07:00"
     },
     {
-      "id": "genia-motion-test-01",
-      "title": "Genia tes motion graphic Mind in Lines Nobody Is Watching You",
-      "agent": "genia",
-      "assignee": "genia",
-      "status": "QC",
-      "channel": "Mind in Lines",
-      "updated_at": "2026-12-22T09:15:31+07:00",
-      "note": "22 Dec 09:15 WIB hasil+QC terupload Drive 03-hasil-qc, menunggu verifikasi manager"
-    },
-    {
       "id": "litfin-batch2-01",
       "title": "Kampung Sebelah LitFin B2-01 utang konsumtif",
       "agent": "jeeves",
@@ -563,6 +553,16 @@
       "status": "SELESAI",
       "note": "QC lapis 2 manager PASS 22 Des: MP4 1080x1920 76,9 dtk H264+AAC, contact sheet headline/subtitle/pill utuh, audio mean -17,7/max -0,4 dB, F0 laporan Jeeves 104,0 Hz. Belum publish/jadwal, menunggu batch lengkap + ACC caption.",
       "updated_at": "2026-12-22T09:23:26+07:00"
+    },
+    {
+      "id": "genia-motion-test-01",
+      "title": "Genia tes motion graphic Mind in Lines Nobody Is Watching You",
+      "agent": "genia",
+      "assignee": "genia",
+      "status": "SELESAI",
+      "channel": "Mind in Lines",
+      "note": "QC lapis 2 manager PASS 22 Des: MP4 720x1280 30fps 32,2 dtk H264+AAC, hook frame0 zona aman utuh, contact sheet alur spotlight+kerumunan+CTA utuh, audio mean -21,3/max -1,0 dB, script/caption aman tanpa diagnosis. Catatan: upload Drive telat dari target 10 menit (diakui Genia). Belum publish, menunggu keputusan Fauzan.",
+      "updated_at": "2026-12-22T09:23:29+07:00"
     }
   ],
   "signals": [
