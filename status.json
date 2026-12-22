@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T10:57:28+07:00",
+  "updated_at": "2026-12-22T10:57:31+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -387,14 +387,6 @@
       "updated_at": "2026-12-21T21:18:35+07:00"
     },
     {
-      "id": "litfin-batch3-01",
-      "title": "Kampung Sebelah LitFin B3-01 pajak",
-      "assignee": "jeeves",
-      "status": "assigned",
-      "note": "Produksi explainer, QC manager",
-      "updated_at": "2026-12-22T08:13:59+07:00"
-    },
-    {
       "id": "litfin-batch3-02",
       "title": "Kampung Sebelah LitFin B3-02 warisan",
       "assignee": "jeeves",
@@ -565,6 +557,15 @@
       "status": "SELESAI",
       "note": "QC lapis 2 manager PASS 22 Des: MP4 asli 1080x1920 80,4 dtk H264+AAC, folder Drive lengkap 13 file (MP4+cover+caption+contact sheet+laporan+pendukung), contact sheet headline/subtitle/pill utuh, audio mean -17,4/max -0,0 dB, F0 laporan Jeeves 107,2 Hz; catatan minor label DESEMBER tertutup sebagian di babak 4 dan bulan kalender gaji ke-13 perlu dicek Fauzan saat ACC caption. Belum publish/jadwal, menunggu ACC caption Fauzan per batch.",
       "updated_at": "2026-12-22T10:57:28+07:00"
+    },
+    {
+      "id": "litfin-batch3-01",
+      "title": "Kampung Sebelah LitFin B3-01 pajak",
+      "agent": "jeeves",
+      "assignee": "jeeves",
+      "status": "SELESAI",
+      "note": "QC lapis 2 manager PASS 22 Des: MP4 asli 1080x1920 78,7 dtk H264+AAC, folder Drive lengkap 13 file (MP4+cover+caption+contact sheet+laporan+pendukung), contact sheet headline/subtitle/pill utuh, audio mean -17,5/max -0,0 dB, F0 laporan Jeeves 104,2 Hz. Belum publish/jadwal, menunggu ACC caption Fauzan per batch.",
+      "updated_at": "2026-12-22T10:57:31+07:00"
     }
   ],
   "signals": [
