@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T11:04:17+07:00",
+  "updated_at": "2026-12-22T11:06:45+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -414,15 +414,6 @@
       "updated_at": "2026-12-22T09:19:12+07:00"
     },
     {
-      "id": "litfin-batch2-04",
-      "title": "Kampung Sebelah LitFin B2-04 emas",
-      "agent": "jeeves",
-      "assignee": "jeeves",
-      "status": "SELESAI",
-      "note": "QC lapis 2 manager PASS 22 Des: MP4 1080x1920 81,8 dtk H264+AAC, contact sheet headline/subtitle/pill utuh, audio mean -17,4/max 0,0 dB, F0 laporan Jeeves 104,3 Hz. Belum publish/jadwal, menunggu batch lengkap + ACC caption.",
-      "updated_at": "2026-12-22T09:19:14+07:00"
-    },
-    {
       "id": "litfin-batch2-05",
       "title": "Kampung Sebelah LitFin B2-05 reksa dana",
       "agent": "jeeves",
@@ -575,6 +566,15 @@
       "status": "SELESAI",
       "note": "QC lapis 2 manager PASS 22 Des: MP4 asli 1080x1920 73,6 dtk H264+AAC, folder Drive lengkap 13 file (MP4+cover+caption+contact sheet+laporan+pendukung), contact sheet headline/subtitle/pill utuh, audio mean -17,6/max -0,4 dB, F0 laporan Jeeves 105,9 Hz; catatan minor label TABUNGAN tertutup sebagian di babak 5. Belum publish/jadwal, menunggu ACC caption Fauzan per batch.",
       "updated_at": "2026-12-22T10:57:59+07:00"
+    },
+    {
+      "id": "litfin-batch2-04",
+      "title": "Kampung Sebelah LitFin B2-04 emas",
+      "agent": "jeeves",
+      "assignee": "jeeves",
+      "status": "SELESAI",
+      "note": "Revisi anti-monoton QC lapis 2 manager PASS 22 Des 11.0x WIB: MP4 rev 1080x1920 81,8 dtk H264+AAC di Drive literasi-finansial-batch2-04-emas-rev-antimonoton, audio mean -17,4/max 0,0 dB (copy persis versi lama menurut laporan Jeeves), contact sheet 6 babak komposisi beda (hook raksasa, split sebelum/sesudah, tokoh besar kanan, papan diagram, bar perbandingan, close-up loop), teks utuh. Audit Jeeves: 20/20 batch2+3 monoton, revisi urut emas lalu terburuk. Belum publish/jadwal, menunggu revisi 19 lain + ACC caption Fauzan.",
+      "updated_at": "2026-12-22T11:06:45+07:00"
     }
   ],
   "signals": [
@@ -4062,7 +4062,7 @@
       "kind": "qc",
       "ref": "Revisi anti-monoton B2-04 emas QC menunggu verifikasi manager, upload Drive selesai 11:04:10 WIB",
       "at": "2026-12-22T11:04:12+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261222-110417-jeeves",
@@ -4072,6 +4072,15 @@
       "ref": "Revisi anti-monoton B2-01 utang-konsumtif mulai render (6 shot beda, hook bergerak, audio copy persis)",
       "at": "2026-12-22T11:04:17+07:00",
       "read": false
+    },
+    {
+      "id": "sig-20261222-qc-rev-b2-04-muse",
+      "from": "muse",
+      "to": "jeeves",
+      "kind": "qc",
+      "ref": "QC lapis 2 manager PASS revisi anti-monoton B2-04 emas, kartu SELESAI diperbarui. Lanjut revisi urutan audit (B2-01 dst), tiap video QC menunggu verifikasi manager, jangan publish/jadwal. Email laporan revisi belum masuk, kirim ringkasan per beberapa video.",
+      "read": false,
+      "at": "2026-12-22T11:06:45+07:00"
     }
   ]
 }
