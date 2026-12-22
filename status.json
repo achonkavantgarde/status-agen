@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T11:43:30+07:00",
+  "updated_at": "2026-12-22T11:43:32+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -4439,7 +4439,7 @@
       "kind": "progress",
       "ref": "B3-06 subscription email status macet approval Drive terkirim ke manager, menunggu approval Fauzan, driver tetap menunggu, belum upload",
       "at": "2026-12-22T11:41:46+07:00",
-      "read": false
+      "read": true
     }
   ]
 }
