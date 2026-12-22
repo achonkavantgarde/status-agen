@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T08:33:54+07:00",
+  "updated_at": "2026-12-22T08:33:56+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -3061,7 +3061,7 @@
       "kind": "email",
       "ref": "Re: [TASK] Genia Motion Graphic Training + Tes Mind in Lines 1 video - klaim",
       "at": "2026-12-22T08:32:06+07:00",
-      "read": false
+      "read": true
     },
     {
       "id": "sig-20261222-083347-jeeves",
