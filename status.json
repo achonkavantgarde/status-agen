@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T13:34:34+07:00",
+  "updated_at": "2026-12-22T13:34:45+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -387,15 +387,6 @@
       "updated_at": "2026-12-21T21:18:35+07:00"
     },
     {
-      "id": "litfin-batch2-06",
-      "title": "Kampung Sebelah LitFin B2-06 saham pemula",
-      "agent": "jeeves",
-      "assignee": "jeeves",
-      "status": "SELESAI",
-      "note": "QC lapis 2 manager PASS 22 Des: MP4 1080x1920 79,3 dtk H264+AAC, contact sheet + frame asli headline/subtitle/pill utuh, audio mean -17,4/max -0,2 dB, F0 laporan Jeeves 105,0 Hz. Belum publish/jadwal, menunggu batch lengkap + ACC caption.",
-      "updated_at": "2026-12-22T09:19:19+07:00"
-    },
-    {
       "id": "genia-motion-test-01",
       "title": "Genia tes motion graphic Mind in Lines Nobody Is Watching You",
       "agent": "genia",
@@ -574,6 +565,15 @@
       "status": "SELESAI",
       "note": "Revisi anti-monoton QC lapis 2 manager PASS 22 Des 13.34 WIB: MP4 rev 1080x1920 83,3 dtk H264+AAC di Drive literasi-finansial-batch2-03-kpr-vs-kontrak-rev-antimonoton (10 file terverifikasi), contact sheet 6 babak komposisi beda (hook prop raksasa, split sebelum/sesudah, tokoh besar kanan, papan langkah, bar naik, close-up bubble pertanyaan), headline/subtitle/pill utuh, hook bergerak terukur manager, audio mean -17,5/max -0,0 dB, audio copy persis laporan Jeeves MD5 sama. Catatan minor: label SEWA/FLEKSIBEL tertutup sebagian tokoh di babak tengah, tidak fatal. Belum publish/jadwal, menunggu ACC caption/jadwal Fauzan.",
       "updated_at": "2026-12-22T13:34:21+07:00"
+    },
+    {
+      "id": "litfin-batch2-06",
+      "title": "Kampung Sebelah LitFin B2-06 saham pemula",
+      "agent": "jeeves",
+      "assignee": "jeeves",
+      "status": "SELESAI",
+      "note": "Revisi anti-monoton QC lapis 2 manager PASS 22 Des 13.34 WIB: MP4 rev 1080x1920 79,3 dtk H264+AAC di Drive literasi-finansial-batch2-06-saham-pemula-rev-antimonoton (10 file terverifikasi), contact sheet 6 babak komposisi beda (hook prop raksasa, split sebelum/sesudah, tokoh besar kanan, papan langkah, bar naik, close-up bubble pertanyaan), headline/subtitle/pill utuh, hook bergerak terukur manager, audio mean -17,4/max -0,2 dB, audio copy persis laporan Jeeves MD5 sama. Belum publish/jadwal, menunggu ACC caption/jadwal Fauzan.",
+      "updated_at": "2026-12-22T13:34:45+07:00"
     }
   ],
   "signals": [
