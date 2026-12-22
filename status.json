@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T08:14:10+07:00",
+  "updated_at": "2026-12-22T08:14:12+07:00",
   "manager": "Muse",
   "purpose": "Papan status + bel pemicu antar-agen. status.json menggantikan status-board.csv di Drive sebagai sumber status. File, prompt, caption tetap di Drive. Repo publik: hanya sinyal status, tanpa data sensitif.",
   "agents": [
@@ -505,6 +505,14 @@
       "status": "assigned",
       "note": "Produksi explainer, QC manager",
       "updated_at": "2026-12-22T08:14:10+07:00"
+    },
+    {
+      "id": "litfin-batch3-06",
+      "title": "Kampung Sebelah LitFin B3-06 subscription",
+      "assignee": "jeeves",
+      "status": "assigned",
+      "note": "Produksi explainer, QC manager",
+      "updated_at": "2026-12-22T08:14:12+07:00"
     }
   ],
   "signals": [
